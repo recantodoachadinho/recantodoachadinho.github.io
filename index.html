@@ -20,10 +20,12 @@ header p{font-size:15px;margin-top:4px}
 header a{color:inherit}
 #busca{width:100%;margin-top:18px;padding:14px 18px;font:inherit;font-size:16px;border:3px solid var(--ouro);border-radius:999px;background:var(--creme);color:var(--marrom)}
 #busca:focus{outline:3px solid var(--rosa);outline-offset:2px}
-#cats{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 4px;scrollbar-width:none}
-#cats button{flex:none;font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:2px solid var(--marrom);background:var(--creme);color:var(--marrom);cursor:pointer}
+#cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:14px 2px 4px}
+#cats button{font:inherit;font-size:13px;padding:7px 13px;border-radius:999px;border:2px solid var(--marrom);background:var(--creme);color:var(--marrom);cursor:pointer}
 #cats button[aria-pressed=true]{background:var(--marrom);color:#fff}
-#lista{display:grid;gap:14px;margin-top:12px}
+#lista,#ofertas{display:grid;gap:14px;margin-top:12px}
+.grupo{font:400 21px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin:12px 4px -4px}
+.mais{font:inherit;font-size:14px;padding:10px;border-radius:999px;border:2px solid var(--marrom);background:transparent;color:var(--marrom);cursor:pointer}
 .card{display:grid;grid-template-columns:112px 1fr;gap:14px;background:var(--creme);border:3px solid var(--ouro);border-radius:24px;padding:12px;box-shadow:0 8px 20px #7a304022}
 .card img{width:112px;height:112px;object-fit:cover;border-radius:16px;background:#fff}
 .tag{display:inline-block;font-size:11px;background:#fbe3e0;border-radius:999px;padding:2px 10px}
@@ -45,14 +47,14 @@ footer{text-align:center;font-size:12px;margin-top:28px;font-family:system-ui,sa
   <header>
     <img src="img/logo.jpg" alt="Logo do Recanto dos Achadinhos">
     <h1>Recanto dos Achadinhos</h1>
-    <p>Os achadinhos dos vídeos do <a href="https://www.instagram.com/recanto.do.achadinho/">@recanto.do.achadinho</a></p>
+    <p>Os achadinhos dos vídeos e do WhatsApp do <a href="https://www.instagram.com/recanto.do.achadinho/">@recanto.do.achadinho</a></p>
     <a class="zap" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener">📲 Receba as ofertas no WhatsApp</a>
   </header>
   <input id="busca" type="search" placeholder="🔎 Procure o produto" aria-label="Procurar produto">
   <nav id="cats" aria-label="Categorias"></nav>
   <h2 class="secao" id="t-videos">🎬 Dos vídeos</h2>
   <section id="lista" aria-live="polite"></section>
-  <h2 class="secao" id="t-ofertas">🔥 Ofertas do dia<small>As que mandamos no WhatsApp. O preço pode mudar, confira na loja.</small></h2>
+  <h2 class="secao" id="t-ofertas">🔥 Ofertas do WhatsApp<small>As que mandamos no canal e no grupo. O preço pode mudar, confira na loja.</small></h2>
   <section id="ofertas" aria-live="polite"></section>
   <p id="vazio">Não achei esse aqui. Comente a palavra no vídeo que eu te mando o link no direct 💖</p>
   <footer>Os links são de afiliado: posso ganhar uma comissão, sem custo extra para você. #publi</footer>
@@ -62,44 +64,68 @@ footer{text-align:center;font-size:12px;margin-top:28px;font-family:system-ui,sa
 <script>
 const sem = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const slug = s => sem(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const produtos = [...PRODUTOS].sort((a, b) => b.data.localeCompare(a.data));
-const ofertas = window.OFERTAS || [];  // as enviadas ao WhatsApp, gravadas pelo envio.py
-const cats = ["Todos", ...new Set([...produtos, ...ofertas].map(p => p.categoria).filter(Boolean))];
+// Categorias do site, nesta ordem. Os apelidos são nomes antigos do envio.py e dos vídeos que caem nela.
+const CATS = [["Natal", "🎄"], ["Eletrônicos", "🎧", "Eletrônicos e informática"], ["Celular", "📱"], ["Informática", "💻"],
+  ["Casa", "🏠", "Casa e cozinha", "Casa e limpeza"], ["Cozinha", "🍳"], ["Ferramentas", "🔧"], ["Beleza", "💄", "Cosméticos", "Beleza e saúde"],
+  ["Roupas femininas", "👗"], ["Roupas masculinas", "👕"], ["Moda e calçados", "👟"], ["Acessórios de moda", "👜"],
+  ["Fitness", "💪"], ["Kids", "🧸"], ["Petshop", "🐾"], ["Mercado", "🛒"]];
+const nomeDe = {}, emoji = {};
+CATS.forEach(([n, e, ...ap]) => { emoji[n] = e; [n, ...ap].forEach(a => nomeDe[slug(a)] = n); });
+const catDe = c => nomeDe[slug(c || "")] || c || "Outros";
+const produtos = [...PRODUTOS].sort((a, b) => b.data.localeCompare(a.data)).map(p => ({...p, cat: catDe(p.categoria)}));
+const ofertas = (window.OFERTAS || []).map(o => ({...o, cat: catDe(o.categoria)}));  // as enviadas ao WhatsApp, gravadas pelo envio.py
+const todas = [...produtos, ...ofertas];
+const usadas = [...CATS.map(c => c[0]), ...new Set(todas.map(p => p.cat))].filter((c, i, a) => a.indexOf(c) === i && todas.some(p => p.cat === c));
 const busca = document.getElementById("busca"), nav = document.getElementById("cats"), lista = document.getElementById("lista");
 const listaOf = document.getElementById("ofertas");
 const dia = em => em.slice(8, 10) + "/" + em.slice(5, 7);
-let cat = cats.find(c => slug(c) === location.hash.slice(1)) || "Todos";  // #eletronicos abre direto na categoria (link do destaque)
+const daHash = () => nomeDe[location.hash.slice(1)] || usadas.find(c => slug(c) === location.hash.slice(1)) || "Todos";  // #eletronicos: link do destaque
+let cat = daHash();
 
 function el(tag, props = {}, ...filhos) { const e = Object.assign(document.createElement(tag), props); e.append(...filhos); return e; }
+function escolher(c) { cat = c; history.replaceState(null, "", c === "Todos" ? location.pathname : "#" + slug(c)); mostrar(); scrollTo({top: nav.offsetTop - 8}); }
+
+const cartaoVideo = p => el("article", {className: "card"},
+  el("img", {src: p.imagem, alt: p.nome, loading: "lazy"}),
+  el("div", {},
+    el("span", {className: "tag", textContent: emoji[p.cat] + " " + p.cat}),
+    el("h2", {textContent: p.nome}),
+    el("p", {textContent: p.descricao}),
+    el("p", {className: "palavra", textContent: "No vídeo: comente " + p.palavra}),
+    el("a", {href: p.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})));
+const cartaoOferta = o => el("article", {className: "card"},
+  el("img", {src: o.imagem, alt: o.titulo, loading: "lazy", referrerPolicy: "no-referrer", onerror() { this.src = "img/logo.jpg"; }}),
+  el("div", {},
+    el("span", {className: "tag", textContent: (emoji[o.cat] || "🛍️") + " " + o.cat}),
+    el("h2", {className: "longo", textContent: o.titulo}),
+    el("p", {className: "palavra", textContent: (o.desconto ? `🏷️ ${o.desconto}% OFF em ` : "Enviada em ") + dia(o.em)}),
+    el("a", {href: o.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})));
 
 function mostrar() {
-  nav.replaceChildren(...cats.map(c => el("button", {textContent: c, onclick: () => { cat = c; history.replaceState(null, "", c === "Todos" ? location.pathname : "#" + slug(c)); mostrar(); }})));
-  [...nav.children].forEach(b => b.setAttribute("aria-pressed", b.textContent === cat));
+  nav.replaceChildren(...["Todos", ...usadas].map(c => el("button", {
+    textContent: (c === "Todos" ? "✨ Todos " + todas.length : `${emoji[c] || "🛍️"} ${c} ${todas.filter(p => p.cat === c).length}`),
+    ariaPressed: c === cat, onclick: () => escolher(c)})));
   const q = sem(busca.value.trim());
-  const passa = (p, ...txt) => (cat === "Todos" || p.categoria === cat) && (!q || sem(txt.join(" ")).includes(q));
-  const achados = produtos.filter(p => passa(p, p.nome, p.categoria, p.descricao, p.palavra));
-  const achadasOf = ofertas.filter(o => passa(o, o.titulo, o.categoria));
-  lista.replaceChildren(...achados.map(p => el("article", {className: "card"},
-    el("img", {src: p.imagem, alt: p.nome, loading: "lazy"}),
-    el("div", {},
-      el("span", {className: "tag", textContent: p.categoria}),
-      el("h2", {textContent: p.nome}),
-      el("p", {textContent: p.descricao}),
-      el("p", {className: "palavra", textContent: "No vídeo: comente " + p.palavra}),
-      el("a", {href: p.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})))));
-  listaOf.replaceChildren(...achadasOf.map(o => el("article", {className: "card"},
-    el("img", {src: o.imagem, alt: o.titulo, loading: "lazy", referrerPolicy: "no-referrer"}),
-    el("div", {},
-      el("span", {className: "tag", textContent: o.categoria || "Oferta"}),
-      el("h2", {className: "longo", textContent: o.titulo}),
-      el("p", {className: "palavra", textContent: (o.desconto ? `🏷️ ${o.desconto}% OFF em ` : "Enviada em ") + dia(o.em)}),
-      el("a", {href: o.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})))));
+  const passa = (p, ...txt) => (cat === "Todos" || p.cat === cat) && (!q || sem(txt.join(" ")).includes(q));
+  const achados = produtos.filter(p => passa(p, p.nome, p.cat, p.categoria, p.descricao, p.palavra));
+  const achadasOf = ofertas.filter(o => passa(o, o.titulo, o.cat, o.categoria));
+  lista.replaceChildren(...achados.map(cartaoVideo));
+  if (cat === "Todos" && !q) {  // tudo junto fica comprido: 4 por categoria e um botão para ver o resto
+    listaOf.replaceChildren(...usadas.flatMap(c => {
+      const daqui = achadasOf.filter(o => o.cat === c);
+      if (!daqui.length) return [];
+      return [el("h3", {className: "grupo", textContent: `${emoji[c] || "🛍️"} ${c}`}), ...daqui.slice(0, 4).map(cartaoOferta),
+        ...(daqui.length > 4 ? [el("button", {className: "mais", textContent: `Ver as ${daqui.length} de ${c}`, onclick: () => escolher(c)})] : [])];
+    }));
+  } else {
+    listaOf.replaceChildren(...achadasOf.map(cartaoOferta));
+  }
   document.getElementById("t-videos").hidden = !achados.length;
   document.getElementById("t-ofertas").hidden = !achadasOf.length;
   document.getElementById("vazio").style.display = achados.length || achadasOf.length ? "none" : "block";
 }
 busca.addEventListener("input", mostrar);
-addEventListener("hashchange", () => { cat = cats.find(c => slug(c) === location.hash.slice(1)) || "Todos"; mostrar(); });
+addEventListener("hashchange", () => { cat = daHash(); mostrar(); });
 mostrar();
 </script>
 </body>

@@ -38,5 +38,1653 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_944970-MLA99949674111_112025-O.webp",
 "desconto": "",
 "em": "2026-12-17T13:06:28"
+},
+{
+"titulo": "Caminha De Cachorro Cama Pet Cama Para Cachorro Colchonete Pet Cama Para Gatos e Cães",
+"link": "https://s.shopee.com.br/50bSD3RyPq",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-9qcs89wfohjvee",
+"desconto": "",
+"em": "2026-12-17T12:55:33"
+},
+{
+"titulo": "Kit De Ferramentas 46 Peças Jogo De Soquetes Chave Catraca Reversível Com Maleta Jogo De Ferramentas Completo",
+"link": "https://s.shopee.com.br/9AQzi3GqUB",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4d-ltzo0tubjqx355",
+"desconto": "",
+"em": "2026-12-17T12:24:11"
+},
+{
+"titulo": "HUB 7 em 1 Tipo C USB HDTV 4K 30Hz Vídeo USB 3.0 USB 2.0 SD TF Cartão Slot Leitor de Dados USB-C",
+"link": "https://s.shopee.com.br/6AnPOr6yMc",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7reou-m887g2jwc2dx3f",
+"desconto": "",
+"em": "2026-12-17T11:58:11"
+},
+{
+"titulo": "Foxbox Relógio digital masculino Marca Masculino Ouro Inoxidável Relógio À Prova D 'Água Relógio Masculino Dual Display",
+"link": "https://s.shopee.com.br/AKcyUjik0Z",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zud-mmjv3a0isirmb0",
+"desconto": "",
+"em": "2026-12-17T11:09:12"
+},
+{
+"titulo": "Caixa de Som LG XBOOM GO XG2T-BK Bluetooth, 10W, Som Compacto e Potente, à prova d'água (IP67), Bateria de Longa Duração, Ideal para Uso ao Ar Livre",
+"link": "https://meli.la/2UozxwS",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_815477-MLA99984689331_112025-V.webp",
+"desconto": "",
+"em": "2026-12-17T11:01:11"
+},
+{
+"titulo": "4 Peças Sutiã Com Bojo Básico Sutiã Feminino Sutian Com Bojo Sutiã",
+"link": "https://s.shopee.com.br/4VfBa9vhWP",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms90xjajo6x098",
+"desconto": "",
+"em": "2026-12-17T10:33:12"
+},
+{
+"titulo": "Caneleira Tornozeleira de Peso UNIDADE de 500G 1KG 2KG 3KG 4KG 5KG Preta Rosa Exercício Musculação Fisioterapia Academia",
+"link": "https://s.shopee.com.br/3B9nvY8CaL",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2kklpwdfk75c",
+"desconto": "",
+"em": "2026-12-17T10:26:11"
+},
+{
+"titulo": "Boneca Bebê Reborn Menina 100% Silicone Realista Princesa Reborn",
+"link": "https://s.shopee.com.br/5AutdZSIol",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mrqmdjps44jq16",
+"desconto": "",
+"em": "2026-12-17T10:05:19"
+},
+{
+"titulo": "Bastão Tripé 1.75m  para Celular Live Video + Controle Bluetooth Para Gravar Video Clips Ml",
+"link": "https://s.shopee.com.br/AUwOnDuvbW",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
+"desconto": "",
+"em": "2026-12-17T09:12:11"
+},
+{
+"titulo": "Pacotão 300g  Biscoito Mineiro Amenteigado Vários Sabores - P&P Biscoitos de Minas Gerais",
+"link": "https://s.shopee.com.br/60TzN3HYcJ",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mumglhu2ttdv64",
+"desconto": "",
+"em": "2026-12-17T08:40:12"
+},
+{
+"titulo": "Chinelo Infantil Com Elástico - Chinelo Bebê - Chinelo Baby Menino E Menina Do 17 Ao 24 Envio Full",
+"link": "https://s.shopee.com.br/5VXfaD05CB",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moo6pdxqwydc9d",
+"desconto": "",
+"em": "2026-12-17T08:35:32"
+},
+{
+"titulo": "Kit Cozinha Infantil Comidinhas Frutas Legumes de Cortar Cestinha Bolo Brinquedo Educativo Cozinha",
+"link": "https://s.shopee.com.br/3LTEEKYhgs",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9m7kfkxgxv8c",
+"desconto": "",
+"em": "2026-12-16T16:07:11"
+},
+{
+"titulo": "BLUSA FEMININA OVERSIZED DE RENDA BLUSA ASSIMÉTRICA BLUSA FEMININA ESTILOSA T SHIRT FEMININA ALGODÃO",
+"link": "https://s.shopee.com.br/9KkRErhwRO",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqzh3lw8btvo53",
+"desconto": "",
+"em": "2026-12-16T15:30:23"
+},
+{
+"titulo": "Kit Cobre Leito Colcha King 3 Peças Boutis Dupla Face Porta Travesseiro Aba Americana - Sofia Rose",
+"link": "https://meli.la/2eCbNe6",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_600929-MLA107442530491_022026-V.webp",
+"desconto": "",
+"em": "2026-12-16T15:26:10"
+},
+{
+"titulo": "Kit Chaves Ferramentas Jogo Fenda Philips Catraca Soquete Allen 46 Peças Com Maleta Completa Manual Ideal Mecânico Manutenção Casa Carro Profissional Resistente Portátil Compacto Marca Vermelho Vlx",
+"link": "https://meli.la/1ejSjzV",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_624385-MLA112570760021_062026-V.webp",
+"desconto": "",
+"em": "2026-12-16T15:15:24"
+},
+{
+"titulo": "Ração para Cachorro Cães Adultos Salt Pet 15kg Sabor Carne e Frango Saborosa Premium cães",
+"link": "https://s.shopee.com.br/7VIn5WMMjs",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msy9abrehvk73b",
+"desconto": "",
+"em": "2026-12-16T15:05:21"
+},
+{
+"titulo": "Boné Básico Unissex Aba Curva com Regulagem Ajustável fivela em Metal  Boné Clássico para Qualquer Momento",
+"link": "https://s.shopee.com.br/5fr8s7IIq5",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/b0f997c71276628769bc31ead6a09b9f",
+"desconto": "",
+"em": "2026-12-16T14:55:13"
+},
+{
+"titulo": "H'maston Carregador Veicular Turbo 87.5W Duas Entrada USB-C USB-A Carregamento Super rápido Promoção",
+"link": "https://s.shopee.com.br/1CmDyF4iU",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtu8ahdbfpxe40",
+"desconto": "",
+"em": "2026-12-16T14:45:15"
+},
+{
+"titulo": "Kit com 6 Energético Zero Açúcar Monster 473ml",
+"link": "https://s.shopee.com.br/70MWNR5dPO",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261l-ml4wiiro9t6ybc",
+"desconto": "",
+"em": "2026-12-16T14:40:13"
+},
+{
+"titulo": "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
+"link": "https://meli.la/1x1vk8z",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-V.webp",
+"desconto": "",
+"em": "2026-12-16T14:30:13"
+},
+{
+"titulo": "Kit 3 Samba Canção Pijama Masculino Short Bermudas Masculinas Cueca Confortável",
+"link": "https://s.shopee.com.br/2qWxIu03pO",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mslbe8985xc5f9",
+"desconto": "",
+"em": "2026-12-16T14:20:13"
+},
+{
+"titulo": "Tenis Calçado Infantil de Menina Branco Listra Rosa Escolar Confortável tênis infantil menina tênis infantil tênis bebê",
+"link": "https://s.shopee.com.br/3qPTBwvLJN",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-821ga-mgicgpnogb2jbc",
+"desconto": "",
+"em": "2026-12-16T14:15:12"
+},
+{
+"titulo": "Garrafa Bebedouro Pet Garrafinha 500ml p/ Cachorro Pet Squeeze Passeio Hidratação",
+"link": "https://s.shopee.com.br/5AusBnO1BD",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmn-lpie12tw6xht4b",
+"desconto": "",
+"em": "2026-12-16T14:05:13"
+},
+{
+"titulo": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
+"link": "https://s.shopee.com.br/70MQ54wzzi",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
+"desconto": "",
+"em": "2026-12-16T14:00:12"
+},
+{
+"titulo": "Porta Detergente com Dispenser Xplast 550ml Organizador de Pia para Detergente e Esponja Multiuso",
+"link": "https://s.shopee.com.br/1qeQDoxKif",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu2ww01vkvlvde",
+"desconto": "",
+"em": "2026-12-16T13:50:12"
+},
+{
+"titulo": "Saia Envelope Feminina Saia Transpassada Saia Envelope Longa Saia feminina Longa Saia Feminino",
+"link": "https://s.shopee.com.br/6L6pTOKJD6",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mo7dhh4ony1050",
+"desconto": "",
+"em": "2026-12-16T13:45:13"
+},
+{
+"titulo": "Kit 3 Coolers Rgb Hayom, 120mm, Controladora, Preto, Fc1308",
+"link": "https://meli.la/1c1nFg5",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_714081-MLA100079441801_122025-V.webp",
+"desconto": "",
+"em": "2026-12-16T13:40:12"
+},
+{
+"titulo": "Celular Smartphone Xiaomi Poco C71 128GB / 64GB Dual Sim Global",
+"link": "https://s.shopee.com.br/4B2L3Eksae",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mmqs1m8ud79de8",
+"desconto": "",
+"em": "2026-12-16T13:30:12"
+},
+{
+"titulo": "Kit 3 Faixas Elásticas De Exercício Hip Resistance Bands Para Malhar em Casa Faixa Elástica De Exercícios",
+"link": "https://s.shopee.com.br/30qNV04fyu",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825zr-mmg1hdm7py4l32",
+"desconto": "",
+"em": "2026-12-16T13:25:12"
+},
+{
+"titulo": "Truss Uso Obrigatório Tratamento Reconstrutor 260ml",
+"link": "https://meli.la/1GW6FQw",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_810494-MLA123044351917_122026-V.webp",
+"desconto": "",
+"em": "2026-12-16T13:15:12"
+},
+{
+"titulo": "Carteira Ultra-Fina Masculina, Estilo Vertical, Carteira Pequena, Carteira de Motorista, Adequada para Jovens e Estudant",
+"link": "https://s.shopee.com.br/4LLl5Vy3Ma",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mjo1y3276i2pe7",
+"desconto": "",
+"em": "2026-12-16T13:10:14"
+},
+{
+"titulo": "Fogão a Gás 5 Bocas Itatiaia Star Preto com Forno e Tampa de Vidro",
+"link": "https://meli.la/2H1dTya",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_917070-MLA100054773093_122025-V.webp",
+"desconto": "",
+"em": "2026-12-16T13:00:17"
+},
+{
+"titulo": "Parafusadeira e Furadeira de Impacto 3/8\" WAP K21 ID02 2000 mAh",
+"link": "https://meli.la/2zpCN3p",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621555-MLA114663974288_082026-V.webp",
+"desconto": "",
+"em": "2026-12-16T12:55:13"
+},
+{
+"titulo": "Pijama Adulto Masculino Regata / Super Heróis / Roupa de Dormir / Pijama Masculino",
+"link": "https://s.shopee.com.br/60Tz4iEOUY",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu8-mmkotx3fd3wj3a",
+"desconto": "",
+"em": "2026-12-16T12:50:14"
+},
+{
+"titulo": "Aço Inoxidável Fonte para Gatos com Filtro 3.2L Dispensador de água para Cães Bebedouro Gato Automático Super Silencioso",
+"link": "https://s.shopee.com.br/A007pxg0If",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-m59rwtb0098g4e",
+"desconto": "",
+"em": "2026-12-16T12:45:12"
+},
+{
+"titulo": "Barra Fixa de Porta Ajustável 64-100cm para Exercícios, Calistenia, Crossfit, Musculação e Fitness",
+"link": "https://s.shopee.com.br/80F3S907a0",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mpko6kc2obuq45",
+"desconto": "",
+"em": "2026-12-16T12:40:12"
+},
+{
+"titulo": "Escova Secadora Elétrica Alisadora de Cabelo Prancha Multiuso Ondula Alisa Seca 3 em 1 Alisador 220V",
+"link": "https://s.shopee.com.br/W8xvrdUWi",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95d1z7h4s8y6e",
+"desconto": "",
+"em": "2026-12-16T12:30:15"
+},
+{
+"titulo": "Kit 10 ou 24 Cuecas Boxer Masculina de Microfibra Cueca MEN de Microfibra Confortável Cueca Box",
+"link": "https://s.shopee.com.br/6AnPHLNchh",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8p4ye7cq5qp9c",
+"desconto": "",
+"em": "2026-12-16T12:25:12"
+},
+{
+"titulo": "Kit 10 Peças Infantil Menina Blusa Shorts Verão Estampado",
+"link": "https://meli.la/1FwtHpW",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_801758-MLB92130112595_092025-V-kit-10-pecas-infantil-menina-blusa-shorts-vero-estampado.webp",
+"desconto": "",
+"em": "2026-12-16T12:15:13"
+},
+{
+"titulo": "Macacão Feminino Longo com alça Elegante moda feminina tendência Veste do P ao G",
+"link": "https://s.shopee.com.br/9V3rFCV4KZ",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlwtvmhcwxza1b",
+"desconto": "",
+"em": "2026-12-16T12:10:12"
+},
+{
+"titulo": "kit 2,4,6,8 Nécessaire Transparente Plastico Grosso Espessura 0.15 Nécessaire Enfermagem Plástico Cristal",
+"link": "https://s.shopee.com.br/3qPUUY9pZo",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvkwf8u1ix2db",
+"desconto": "",
+"em": "2026-12-16T12:00:13"
+},
+{
+"titulo": "Parafusadeira furadeira elétrica 1200W furadeira de impacto martelete rompedor bosch 220V/127V Original",
+"link": "https://s.shopee.com.br/7pvYplRsGD",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msf9ormjint054",
+"desconto": "",
+"em": "2026-12-16T11:40:12"
+},
+{
+"titulo": "Smartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”",
+"link": "https://s.shopee.com.br/6q365rEp8y",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mmiyo9lcvjeof1",
+"desconto": "",
+"em": "2026-12-16T11:25:19"
+},
+{
+"titulo": "Webcam com Microfone Full HD 1080p Giratória 360° Ajuste de Ângulo Livre para PC Notebook e Home Office",
+"link": "https://s.shopee.com.br/4LLiWZRs65",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82618-mk4ye2ybngudc3",
+"desconto": "",
+"em": "2026-12-16T11:15:13"
+},
+{
+"titulo": "Varão Extensível Inox Cortina Pia de Cozinha, Cortina Box Banheiro, Cortina de Porta Retrátil",
+"link": "https://s.shopee.com.br/8KrqciNzl2",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134201-820lb-mr7om7a8kkck4e",
+"desconto": "",
+"em": "2026-12-16T11:05:13"
+},
+{
+"titulo": "Achocolatado Pirakids Piracanjuba 200ml | Bebida Láctea Sabor Chocolate Pronta para Beber Lancheira",
+"link": "https://s.shopee.com.br/6AnPHBA8He",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mqdmtop5v2maa8",
+"desconto": "",
+"em": "2026-12-16T10:55:13"
+},
+{
+"titulo": "Camiseta Americana Canelada Ribana Algodão Justa Premium",
+"link": "https://meli.la/2g84fGK",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764765-MLB121938874517_112026-V-camiseta-americana-canelada-ribana-algodo-justa-premium.webp",
+"desconto": "",
+"em": "2026-12-16T10:45:12"
+},
+{
+"titulo": "60 Unidades Tapete Higiênico Ultra Pad KIT 60 un 80x60cm Lavanda Cães Tapete Higienico - Cachorro",
+"link": "https://s.shopee.com.br/2Vu6u9QY9p",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn0zqj0pxxh63",
+"desconto": "",
+"em": "2026-12-16T10:40:12"
+},
+{
+"titulo": "Café Aromatizado Cafe Torrado e Moido Café Italle Sabores Aroma 250g",
+"link": "https://s.shopee.com.br/8VBK3RoWWA",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-msk4rn9veubr65",
+"desconto": "",
+"em": "2026-12-16T10:35:47"
+},
+{
+"titulo": "Bermuda Tactel Masculina Short Mauricinho Masculino Praia Verão Lisa Com Bolsos Short Tactel Masculino",
+"link": "https://s.shopee.com.br/9fNHRPjzKg",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnmiset3m495d",
+"desconto": "",
+"em": "2026-12-16T10:30:13"
+},
+{
+"titulo": "Cooktop 4 Bocas Atlas Agile Up Mesa Vidro Mega Chama Bivolt",
+"link": "https://meli.la/1KR7ZZC",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_662369-MLA99422748970_112025-V.webp",
+"desconto": "",
+"em": "2026-12-16T10:00:53"
+},
+{
+"titulo": "Cabo USB C para USB C Turbo P A71 Note 10 Note 20 A70 A80 S10 S20 Cabo Super Rápido Tipo C para Tipo C",
+"link": "https://s.shopee.com.br/8AYTeoGW7R",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4n-m77812nhwln6b1",
+"desconto": "",
+"em": "2026-12-16T09:45:13"
+},
+{
+"titulo": "Organizador Bolsas Acrílico Transparente Multiuso 3 Divisórias",
+"link": "https://s.shopee.com.br/6L6ksUfhpX",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mraarnmbun7r2d",
+"desconto": "",
+"em": "2026-12-16T09:20:30"
+},
+{
+"titulo": "Fone Ouvido Akg K414p Retorno Profissional Mini Headphone",
+"link": "https://meli.la/1957AXc",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_715127-MLA99993935381_112025-V.webp",
+"desconto": "",
+"em": "2026-12-15T20:45:15"
+},
+{
+"titulo": "Kit Mouse Gamer + Mouse Pad Led Kit Gamer LED Iluminado RGB Para Jogos 1200DPI",
+"link": "https://s.shopee.com.br/6q35CLJiFo",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-moy8ifkag4cg98",
+"desconto": "",
+"em": "2026-12-15T20:35:12"
+},
+{
+"titulo": "JIOYE Smartwatch Relogio Chamada Bluetooth à Prova d'Água Fitness Esporte Relógio Smartwatch Redondo",
+"link": "https://s.shopee.com.br/1qeNcE1HPA",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrv0axfwypza99",
+"desconto": "",
+"em": "2026-12-15T20:15:12"
+},
+{
+"titulo": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
+"link": "https://meli.la/2PaPigD",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_993199-MLA99451678190_112025-V.webp",
+"desconto": "",
+"em": "2026-12-15T19:55:12"
+},
+{
+"titulo": "Pc Gamer Completo Setup Ninja Shadow Ii, Intel Core I5, 16gb Ram, Ssd 240gb, Placa De Vídeo 4gb, Monitor 19 , Kit Periféricos",
+"link": "https://meli.la/17KsiBf",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_873573-MLA99453655932_112025-V.webp",
+"desconto": "",
+"em": "2026-12-15T19:00:12"
+},
+{
+"titulo": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
+"link": "https://s.shopee.com.br/8po6DqKz0A",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
+"desconto": "",
+"em": "2026-12-15T18:31:51"
+},
+{
+"titulo": "Impressora multifuncional cor Epson EcoTank L3250",
+"link": "https://meli.la/1EnnaA6",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_827740-MLA99943629541_112025-V.webp",
+"desconto": "",
+"em": "2026-12-15T18:15:12"
+},
+{
+"titulo": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
+"link": "https://meli.la/1xXAnGJ",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_750767-MLA120880534596_112026-V.webp",
+"desconto": "",
+"em": "2026-12-15T18:05:12"
+},
+{
+"titulo": "Refratômetro Digital Medidor Brix 0 A 32%",
+"link": "https://meli.la/2fw7SuR",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_856835-CBT119673183212_112026-V.webp",
+"desconto": "",
+"em": "2026-12-15T17:55:11"
+},
+{
+"titulo": "Lavadora De Alta Pressão Kärcher Prática Black 1500 Psi 1400w 300l/h Com Aplicador De Detergente E Lança Regulável",
+"link": "https://meli.la/2v2HjMW",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894333-MLA115546000124_082026-V.webp",
+"desconto": "",
+"em": "2026-12-15T17:35:11"
+},
+{
+"titulo": "Kit Jogo Ferramentas 46 Peças Com Soquetes Bits e Chaves Para Uso Domestico e Profissional Carro e Casa Hexon",
+"link": "https://meli.la/22Rv4Z7",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699480-MLA113536583531_062026-V.webp",
+"desconto": "",
+"em": "2026-12-15T17:15:47"
+},
+{
+"titulo": "Furadeira parafusadeira 48V furadeira de impacto 2 Baterias Bosch Original GSB 6-115 elétrica",
+"link": "https://s.shopee.com.br/7fc8dSSVbA",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msgne2ylk93956",
+"desconto": "",
+"em": "2026-12-15T17:05:12"
+},
+{
+"titulo": "Pulverizador Borrifador Alta Pressão Snow Foam 2L Manual Profissional Com 2 Bicos Espuma Ativa Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Híbrido 2 Em 1 Cor Preto Drop Shopy",
+"link": "https://meli.la/2UpGVhd",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_789465-MLA117424750853_092026-V.webp",
+"desconto": "",
+"em": "2026-12-15T16:55:12"
+},
+{
+"titulo": "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Completo Multifuncional Led Eixo Flexível Vários Níveis Torque Para Parafusos Telhados Manutenção Pc - Mackie ferramentas",
+"link": "https://meli.la/21exVRv",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_762863-MLA117647627322_102026-V.webp",
+"desconto": "",
+"em": "2026-12-15T16:45:12"
+},
+{
+"titulo": "Pulverizador Snow Foam Pressão Manual 2l Profissional Preto Lavagem Lavar Carro Regar Horta Arisca",
+"link": "https://meli.la/1jzKCAq",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_745672-MLA116507195440_092026-V.webp",
+"desconto": "",
+"em": "2026-12-15T16:25:12"
+},
+{
+"titulo": "Trena Métrica 5 metros Profissional Emborrachada com Trava Fita de Aço",
+"link": "https://s.shopee.com.br/4Vf8Yc2Dpa",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwnh8jslkn0yc4",
+"desconto": "",
+"em": "2026-12-15T16:10:14"
+},
+{
+"titulo": "Kit 8 Chaveiros De Pelúcia Stray Kids Skzoo Kpop",
+"link": "https://meli.la/2VdEnN4",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673085-CBT116010742368_092026-V.webp",
+"desconto": "",
+"em": "2026-12-15T15:55:47"
+},
+{
+"titulo": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
+"link": "https://meli.la/2nDhpLu",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_637374-MLB118786785999_102026-V-calca-jeans-feminina-wide-leg-reta-cintura-alta.webp",
+"desconto": "",
+"em": "2026-12-15T15:45:12"
+},
+{
+"titulo": "Vestido Feminino Curto Alfaiataria Elegante Com Cinto Muscle",
+"link": "https://meli.la/1hNRKrE",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_845677-MLB121249366366_122026-V-vestido-feminino-curto-alfaiataria-elegante-com-cinto-muscle.webp",
+"desconto": "",
+"em": "2026-12-15T15:30:48"
+},
+{
+"titulo": "Tênis Flyer Runner Mesh Bdp Puma",
+"link": "https://meli.la/12Kobnc",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
+"desconto": "",
+"em": "2026-12-15T15:15:12"
+},
+{
+"titulo": "Suporte para relógio Caixa para armazenamento de relógio Caixa para relógio Caixa para relógio unissex",
+"link": "https://s.shopee.com.br/BW5wbpn7c",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-mdhm964tzzl03d",
+"desconto": "",
+"em": "2026-12-15T15:00:12"
+},
+{
+"titulo": "Shorts Jeans Feminino Cordão Cintura Alta Levanta Bumbum",
+"link": "https://meli.la/2EjadJC",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_926089-MLB117273011854_102026-V-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum.webp",
+"desconto": "",
+"em": "2026-12-15T14:35:30"
+},
+{
+"titulo": "Kit 2 Camisa Polo Piquet Masculina Casual Premium",
+"link": "https://meli.la/1N9BZ8b",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_807882-MLB89806143762_082025-V-kit-2-camisa-polo-piquet-masculina-casual-premium.webp",
+"desconto": "",
+"em": "2026-12-15T14:00:36"
+},
+{
+"titulo": "Chinelo Anatômico Feminino Macio Leve Chinelo Feminino Ortopédico Chinelo Para Idoso Confortável",
+"link": "https://s.shopee.com.br/5LEAZ983J7",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mt8vo4rg3cw216",
+"desconto": "",
+"em": "2026-12-15T13:30:51"
+},
+{
+"titulo": "Smart TV PRO LG 55'' 4K Ultra HD AI 55UN85C",
+"link": "https://meli.la/1JpnZiX",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_646395-MLA116823736237_082026-V.webp",
+"desconto": "",
+"em": "2026-12-14T20:40:12"
+},
+{
+"titulo": "Caixa De Som Amplificada Mondial Cm-220-n Bluetooth",
+"link": "https://meli.la/2jLvziM",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_674559-MLA114054123735_072026-V.webp",
+"desconto": "",
+"em": "2026-12-14T19:40:12"
+},
+{
+"titulo": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado  Com 68 Teclados Mecânicos",
+"link": "https://s.shopee.com.br/1BOf5sFj8j",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbazbekcn5d9",
+"desconto": "",
+"em": "2026-12-14T19:25:12"
+},
+{
+"titulo": "Computador Completo Intel Core I5, 8gb Ram, Ssd 240gb, Monitor 19 Led, Windows 10 Pro - Bluepc Plus Cdbp-plu101",
+"link": "https://meli.la/1kD8Nx7",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
+"desconto": "",
+"em": "2026-12-14T18:55:12"
+},
+{
+"titulo": "Mini Power Bank 10000mAh para Viagens Recarga Sem Fio e Cabo iPhone e Tipo-C 2em1",
+"link": "https://s.shopee.com.br/2LaaouOHp3",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825b4-mq6qbwwggglo23",
+"desconto": "",
+"em": "2026-12-14T18:45:12"
+},
+{
+"titulo": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
+"link": "https://meli.la/1q8bu3c",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_829406-MLA116062248430_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T18:25:12"
+},
+{
+"titulo": "Carregador de Pilhas AA AAA e Bateria 9V Universal Bivolt Recarregável",
+"link": "https://s.shopee.com.br/3B9hoSGnAD",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwm-mifxwd3dxvr8ea",
+"desconto": "",
+"em": "2026-12-14T18:05:11"
+},
+{
+"titulo": "Alicate Desencapador Multifuncional 12 Em 1 Para Eletricista",
+"link": "https://meli.la/1d7S2ba",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736058-CBT117305129419_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T18:00:12"
+},
+{
+"titulo": "Kit Chave Impacto 2 Baterias 48v 10 Células Com Maleta",
+"link": "https://meli.la/2DbeGMD",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_779142-MLB119138431781_102026-V-kit-chave-impacto-2-baterias-48v-10-celulas-com-maleta.webp",
+"desconto": "",
+"em": "2026-12-14T17:40:11"
+},
+{
+"titulo": "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável",
+"link": "https://meli.la/2d2WcrH",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-V.webp",
+"desconto": "",
+"em": "2026-12-14T17:30:12"
+},
+{
+"titulo": "Furadeira Parafusadeira bosch 48V Parafusadeira 2 baterias Furadeira de Impacto bosch Original 100%",
+"link": "https://s.shopee.com.br/1Li3WwA0Lt",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mv8ndqlqhcld4c",
+"desconto": "",
+"em": "2026-12-14T17:00:12"
+},
+{
+"titulo": "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo",
+"link": "https://meli.la/1NNDqtd",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_981459-MLA117136184907_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T16:45:47"
+},
+{
+"titulo": "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Simake",
+"link": "https://meli.la/2GfSYmR",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_835659-MLA116548375638_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T16:35:12"
+},
+{
+"titulo": "Parafusadeira Furadeira BOSCH 48V Brushless Kit Completo Com 2 Baterias Profissional Furadeira de Impacto",
+"link": "https://s.shopee.com.br/7VIdeOlqgO",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mukh1qbq2gw8df",
+"desconto": "",
+"em": "2026-12-14T16:20:11"
+},
+{
+"titulo": "Máquina de Assentar Piso Porcelanato Ventosa Suporta 150cm e Até 80kg Assentador De Piso Eletrico a Bateria 21V Portátil 600W 5 Níveis de Vibração 2 Baterias + Kit Completo Com Bolsa de Transporte",
+"link": "https://meli.la/2zr2PYz",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_869896-MLA118977542836_112026-V.webp",
+"desconto": "",
+"em": "2026-12-14T16:05:12"
+},
+{
+"titulo": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
+"link": "https://meli.la/28YoQad",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-V-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
+"desconto": "",
+"em": "2026-12-14T16:00:12"
+},
+{
+"titulo": "Generic Folding Plastic Fans 30 Pcs Wedding Favors",
+"link": "https://meli.la/2Cy6VHC",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_860155-CBT117168162753_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T15:45:30"
+},
+{
+"titulo": "Bolsa Feminina Baguete Transversal Tiracolo Pequena Festa",
+"link": "https://meli.la/1HESTac",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_676505-MLB114897655807_072026-V-bolsa-feminina-baguete-transversal-tiracolo-pequena-festa.webp",
+"desconto": "",
+"em": "2026-12-14T14:40:17"
+},
+{
+"titulo": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
+"link": "https://meli.la/1WUfzM6",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_843124-MLB93304054552_092025-V-vestido-longo-casual-festa-alca-grossa-fenda-moda-elegante.webp",
+"desconto": "",
+"em": "2026-12-14T14:25:28"
+},
+{
+"titulo": "Mochila Viagem Executiva Grande Notebook Feminina Masculina",
+"link": "https://meli.la/2zYujx1",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_682529-MLB114508614713_072026-V-mochila-viagem-executiva-grande-notebook-feminina-masculina.webp",
+"desconto": "",
+"em": "2026-12-14T14:05:30"
+},
+{
+"titulo": "POEDAGAR Relógio Masculino Casual Esportivo Para Homens Relógio De Quartzo De Couro Negócios Moda Relógios De Pulso Impermeável Luminoso Data Cronógrafo Relógios Masculinos De Alta Qualidade",
+"link": "https://s.shopee.com.br/W8wLDoWRi",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lu62lss4zvxv83",
+"desconto": "",
+"em": "2026-12-14T13:35:20"
+},
+{
+"titulo": "Relógio Masculino Relogio Pulseira Em Aço 8 UNIDADES Relógio Dourado Relógio Prata de Pulso Qualidad",
+"link": "https://s.shopee.com.br/115Cw8mcQl",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyzdz9eipv6t09",
+"desconto": "",
+"em": "2026-12-14T13:20:14"
+},
+{
+"titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
+"link": "https://meli.la/2nkn3MV",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_878043-MLB99141729548_112025-V-bolsa-feminina-baguete-de-ombro-com-detalhes-em-dourado.webp",
+"desconto": "",
+"em": "2026-12-14T13:05:12"
+},
+{
+"titulo": "Ez Silver Essence - Eau De Parfum 100ml Exclusivo",
+"link": "https://meli.la/1DofDTf",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_601521-MLA95794149872_102025-V.webp",
+"desconto": "",
+"em": "2026-12-14T12:35:13"
+},
+{
+"titulo": "Gel de Limpeza Facial Pele Oleosa 3 Ceramidas e Niacinamida CeraVe 454g",
+"link": "https://meli.la/1gMGuDa",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_774939-MLA118798395997_102026-V.webp",
+"desconto": "",
+"em": "2026-12-14T12:20:13"
+},
+{
+"titulo": "Kit Glow Kokeshi Colágeno Anti Olheiras Hidratação Completa",
+"link": "https://meli.la/1xdHU4G",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874552-MLA112631499862_062026-V.webp",
+"desconto": "",
+"em": "2026-12-14T12:10:11"
+},
+{
+"titulo": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
+"link": "https://meli.la/2cRofQo",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-V.webp",
+"desconto": "",
+"em": "2026-12-14T11:55:12"
+},
+{
+"titulo": "Shampoo Tonalizante Grecin Control GX Reduz Grisalho 118ml",
+"link": "https://meli.la/1Sk8QPr",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_631595-MLA99350047876_112025-V.webp",
+"desconto": "",
+"em": "2026-12-14T11:45:11"
+},
+{
+"titulo": "Cabelo African Beauty Crochet Fibra Organica Cacheado 75cm",
+"link": "https://meli.la/2v9P8yp",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_945873-MLB121140805611_112026-V-cabelo-african-beauty-crochet-fibra-organica-cacheado-75cm.webp",
+"desconto": "",
+"em": "2026-12-14T11:30:11"
+},
+{
+"titulo": "Perfume Árabe Fakhar Rose EDP 100ml Perfume da Sereia Feminino, perfume de mulherão envolvente e sedutor",
+"link": "https://s.shopee.com.br/3B9j6ltjkW",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mufej0g59o8w1f",
+"desconto": "",
+"em": "2026-12-14T11:20:12"
+},
+{
+"titulo": "Máscara de Reconstrução Profunda para Cabelos Danificados, Força e Elasticidade Résistance Thérapiste Kérastase 200ml",
+"link": "https://meli.la/2vWrTj1",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_753132-MLA99450295832_112025-V.webp",
+"desconto": "",
+"em": "2026-12-14T11:05:12"
+},
+{
+"titulo": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB",
+"link": "https://meli.la/1B3jiJA",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_830395-MLA104870269405_012026-V.webp",
+"desconto": "",
+"em": "2026-12-14T10:55:11"
+},
+{
+"titulo": "Placa De Potência Lavadora Lt12f Electrolux 70201326 A99035153 A30556701",
+"link": "https://meli.la/283dD2s",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_983545-MLA99938837383_112025-V.webp",
+"desconto": "",
+"em": "2026-12-14T10:40:12"
+},
+{
+"titulo": "Watersy Garrafa térmica de aço inoxidável 316 Copo Térmico Com Tampa Pop-up garrafa 500ml Quente e Frio copo térmico",
+"link": "https://s.shopee.com.br/5LEDgcomxq",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvpvjh5gqlmp07",
+"desconto": "",
+"em": "2026-12-14T10:10:12"
+},
+{
+"titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+"link": "https://meli.la/23KZXaP",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-V.webp",
+"desconto": "",
+"em": "2026-12-14T09:55:11"
+},
+{
+"titulo": "Cafeteira Espresso Luna Preta - TRES 3 Corações",
+"link": "https://meli.la/2WMk4b8",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_703837-MLU72885258074_112023-V.webp",
+"desconto": "",
+"em": "2026-12-14T09:45:13"
+},
+{
+"titulo": "Aspirador De Pó E Água Wap Gtw Inox 12 1400w 127v Q11 Aço Inoxidável/preto/amar",
+"link": "https://meli.la/1sYs6mn",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_933991-MLA99990557667_112025-V.webp",
+"desconto": "",
+"em": "2026-12-14T08:50:18"
+},
+{
+"titulo": "Luminária Solar 100 Led Com Sensor Prova D'Água Refletor Solar Parede Luz Led Solar Luminaria para Jardim Solar",
+"link": "https://s.shopee.com.br/9AQwFWzlGZ",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0smusv8pvp61",
+"desconto": "",
+"em": "2026-12-14T08:35:35"
+},
+{
+"titulo": "Tanquinho Colormaq 15kg Prateado",
+"link": "https://meli.la/29LaLwo",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617549-MLA99451837846_112025-V.webp",
+"desconto": "",
+"em": "2026-12-14T08:09:09"
+},
+{
+"titulo": "Fone de Ouvido Bluetooth Dapon H02D, Bluetooth 5.1, Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
+"link": "https://meli.la/1fRfmC3",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-V.webp",
+"desconto": "",
+"em": "2026-12-13T20:35:28"
+},
+{
+"titulo": "Fone De Ouvido Gamer Headset Led Rgb Computador Microfone Pc Preto",
+"link": "https://meli.la/1iE4CxP",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_822880-MLA117527276721_092026-V.webp",
+"desconto": "",
+"em": "2026-12-13T18:45:22"
+},
+{
+"titulo": "Bettdow Teclado Mágico para ipad A16 2025 Pro 11 Air 4 5 6 10th Gen  Caso Teclado Bluetooth Sem Fio iPad não incluíd",
+"link": "https://s.shopee.com.br/4fySPOBLbB",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
+"desconto": "",
+"em": "2026-12-13T18:30:11"
+},
+{
+"titulo": "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega",
+"link": "https://s.shopee.com.br/9KkMSiyq6z",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-823oq-mopm4jtwcu8cd6",
+"desconto": "",
+"em": "2026-12-13T18:20:11"
+},
+{
+"titulo": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
+"link": "https://meli.la/2aWgk5d",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_684905-MLA106055190360_022026-V.webp",
+"desconto": "",
+"em": "2026-12-13T18:00:12"
+},
+{
+"titulo": "Ajazz-Ak820, Keyboard Gaming,Teclado 75%,Teclado Com Fio,Compatível Com Hot-Swap",
+"link": "https://s.shopee.com.br/3VmV1FFmxo",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mv5vo8g52z9f88",
+"desconto": "",
+"em": "2026-12-13T17:50:32"
+},
+{
+"titulo": "Tv 24 Polegadas Hd Digital Hdmi Usb Av Rf Controle",
+"link": "https://meli.la/2MsfCTr",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_855879-MLB119531999820_112026-V.webp",
+"desconto": "",
+"em": "2026-12-13T16:05:12"
+},
+{
+"titulo": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
+"link": "https://meli.la/1VESynu",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_746691-MLA118789821329_102026-V.webp",
+"desconto": "",
+"em": "2026-12-13T16:00:12"
+},
+{
+"titulo": "Kit Parafusadeira/Furadeira A Bateria 12V 3/8 Polegadas 10Mm + Jogo De Ferramentas 169 Peças Com Maleta The Black Tools",
+"link": "https://meli.la/22kXLfo",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_854053-MLA116500660104_092026-V.webp",
+"desconto": "",
+"em": "2026-12-13T15:45:16"
+},
+{
+"titulo": "Parafusadeira e Furadeira c 2 Baterias + Maleta ou Parafusadeira c Jogo de Ferramentas Profissional",
+"link": "https://s.shopee.com.br/2Laaim6CK3",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95035ynuhvmda",
+"desconto": "",
+"em": "2026-12-13T15:35:13"
+},
+{
+"titulo": "Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessórios E Maleta TB-21PZW The Black Tools",
+"link": "https://meli.la/2vKqizS",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_660718-MLA99503122958_112025-V.webp",
+"desconto": "",
+"em": "2026-12-13T15:25:12"
+},
+{
+"titulo": "Parafusadeira Furadeira Impacto Sem Fio 2 Baterias Recarregável 48v Bivolt Velocidade Ajustavel Com Travas Mandril Resistente Woosh",
+"link": "https://meli.la/1J1g591",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_956285-MLA115392782062_082026-V.webp",
+"desconto": "",
+"em": "2026-12-13T15:05:12"
+},
+{
+"titulo": "Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Oficina Profissional ajustes e reparos diversos montagens",
+"link": "https://meli.la/1a9nSZ6",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636676-MLA116721406480_092026-V.webp",
+"desconto": "",
+"em": "2026-12-13T14:45:12"
+},
+{
+"titulo": "GM Bear Multímetro Digital Com Iluminação Bip Profissional Portátil,Multimetro Digital Lcd Display, Para Teste Medição",
+"link": "https://s.shopee.com.br/AKcsBHomsm",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mscfys9bl6o4fc",
+"desconto": "",
+"em": "2026-12-13T14:25:12"
+},
+{
+"titulo": "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 220V",
+"link": "https://meli.la/1YKm6Uy",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_969245-MLA99639655414_122025-V.webp",
+"desconto": "",
+"em": "2026-12-13T14:05:13"
+},
+{
+"titulo": "Tenis Infantil Masculino Led Menino Aranha Tenis De Menino Masculino Tenis Infantil Menino",
+"link": "https://s.shopee.com.br/6q2zslxdKf",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrinmyko7pc401",
+"desconto": "",
+"em": "2026-12-13T13:55:12"
+},
+{
+"titulo": "Calça Jeans Masculina Tradicional Corte Reto",
+"link": "https://meli.la/1gaTYpw",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_996599-MLB88495135003_072025-V-calca-jeans-masculina-tradicional-corte-reto.webp",
+"desconto": "",
+"em": "2026-12-13T13:45:12"
+},
+{
+"titulo": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
+"link": "https://meli.la/1tEbxiX",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
+"desconto": "",
+"em": "2026-12-13T13:25:13"
+},
+{
+"titulo": "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43",
+"link": "https://meli.la/2mJusjx",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_963872-MLB113955789959_062026-V-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43.webp",
+"desconto": "",
+"em": "2026-12-13T12:50:17"
+},
+{
+"titulo": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+"link": "https://meli.la/2a5bZ3x",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
+"desconto": "",
+"em": "2026-12-13T12:41:00"
+},
+{
+"titulo": "Havaianas Top Branca Original Em Promoção",
+"link": "https://meli.la/2NT1K86",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
+"desconto": "",
+"em": "2026-12-13T12:30:33"
+},
+{
+"titulo": "Sandalia Feminina Slide Laço Ortopedico Sola Antiderrapante",
+"link": "https://meli.la/1HVvfWs",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_946400-MLB121221004094_122026-V-sandalia-feminina-slide-laco-ortopedico-sola-antiderrapante.webp",
+"desconto": "",
+"em": "2026-12-13T12:20:55"
+},
+{
+"titulo": "camiseta tática  camiseta caveira  camiseta masculina caveira   camiseta militar   camiseta estilo militar",
+"link": "https://s.shopee.com.br/70MOU1IjuO",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mug5t2077dogd0",
+"desconto": "",
+"em": "2026-12-13T12:05:50"
+},
+{
+"titulo": "Deo Colônia Natura Hoje Masculino 100ml",
+"link": "https://meli.la/2UVuHvh",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_809219-MLU72675777427_112023-V.webp",
+"desconto": "",
+"em": "2026-12-13T12:01:02"
+},
+{
+"titulo": "Caixa De Som Led Bluetooth E Nfc Carregador Sem Fio Indução",
+"link": "https://meli.la/1bH4ehK",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_688458-MLB121467017415_112026-V-caixa-de-som-led-bluetooth-e-nfc-carregador-sem-fio-induco.webp",
+"desconto": "",
+"em": "2026-12-12T18:30:19"
+},
+{
+"titulo": "Fones De Ouvido Tipo C Intra Auricular Com Microfone Controle Volume Som Estéreo Grave Forte Cabo Nylon Resistente Compatível Android Samsung Xiaomi iPhone 15 16 17 Usb-c Premium Eletric Teck",
+"link": "https://meli.la/1Vhbjep",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_657199-MLA109111927843_032026-V.webp",
+"desconto": "",
+"em": "2026-12-12T17:50:16"
+},
+{
+"titulo": "BASIKE Fone bluetooth barato Fones de ouvido sem fio Bluetooth com clipe para cancelamento de ruído e ganchos de orelha",
+"link": "https://s.shopee.com.br/gSMpuBlDZ",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mmk4b0te89hcc3",
+"desconto": "",
+"em": "2026-12-12T17:40:18"
+},
+{
+"titulo": "Filamento Petg 1,75mm 1kg Para Impressora 3d Branco Ou Preto",
+"link": "https://meli.la/1iw6m1J",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906130-MLB117708016986_102026-V-filamento-petg-175mm-1kg-para-impressora-3d-branco-ou-preto.webp",
+"desconto": "",
+"em": "2026-12-12T17:20:16"
+},
+{
+"titulo": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
+"link": "https://meli.la/1i1Vsfr",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_722710-MLA116718642433_082026-V.webp",
+"desconto": "",
+"em": "2026-12-12T17:10:18"
+},
+{
+"titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
+"link": "https://meli.la/1vuUCrk",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_774002-MLA99575745486_122025-V.webp",
+"desconto": "",
+"em": "2026-12-12T16:45:18"
+},
+{
+"titulo": "Mouse Pad Gamer Rhead Red High End Studios Grande 80x30cm, Speed com Borda Costurada e Base Antiderrapante",
+"link": "https://meli.la/2dmTpP5",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_972975-MLA119492766682_112026-V.webp",
+"desconto": "",
+"em": "2026-12-12T16:35:18"
+},
+{
+"titulo": "ZL02 Relógio Inteligente Smartwatch Relogio Relógio Smartwatch Feminino à Prova d'Água Frete Grátis",
+"link": "https://s.shopee.com.br/9AQtOb4wuQ",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjezcx59qtc355",
+"desconto": "",
+"em": "2026-12-12T16:25:18"
+},
+{
+"titulo": "Jogo De Chave Boca E Estrela Combinada 12 Pçs Aço 6-22 Mm Cromada Profissional Tkch12 The Black Tools",
+"link": "https://meli.la/2ZaYFVv",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610242-MLA107057310600_022026-V.webp",
+"desconto": "",
+"em": "2026-12-12T15:55:18"
+},
+{
+"titulo": "Parafusadeira E Furadeira De Impacto Wap Wf 700k10",
+"link": "https://meli.la/24HZ2Ei",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_897805-MLA99406580550_112025-V.webp",
+"desconto": "",
+"em": "2026-12-12T15:45:18"
+},
+{
+"titulo": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
+"link": "https://meli.la/2M2jfgD",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610931-MLA121520695252_122026-V.webp",
+"desconto": "",
+"em": "2026-12-12T15:20:17"
+},
+{
+"titulo": "Kit Maleta de Ferramentas Caixa de Ferramenta Maleta Grande Reforçada Organizador MONTE SEU KIT!",
+"link": "https://s.shopee.com.br/9KkKzVHmUK",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mleieo1zr75z8f",
+"desconto": "",
+"em": "2026-12-12T15:10:31"
+},
+{
+"titulo": "Kit Brocas Furadeira Jogo Brocas 16 peças furadeira Madeira Ferro Concreto",
+"link": "https://s.shopee.com.br/7AfnFmn7MI",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824gu-mplnzq2abbbf3c",
+"desconto": "",
+"em": "2026-12-12T14:55:17"
+},
+{
+"titulo": "Suporte Para Lixadeira Furadeira + 20 Lixas Com Adaptador Vermelho/amarelo",
+"link": "https://meli.la/1yVNEWq",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_690841-MLA107661404837_022026-V.webp",
+"desconto": "",
+"em": "2026-12-12T14:30:17"
+},
+{
+"titulo": "Chave De Impacto A Bateria 21V 1/2\" Pol 2400 Rpm Bivolt Com Acessórios E Maleta The Black Tools",
+"link": "https://meli.la/13PJthM",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652182-MLA113971474078_072026-V.webp",
+"desconto": "",
+"em": "2026-12-12T14:15:17"
+},
+{
+"titulo": "Trena Fita Métrica Aço Inoxidável 7.5/10m carbono Medição De Alta Precisão trena Profissional Obra Fluorescente Trava 7M",
+"link": "https://s.shopee.com.br/9AQrbMnsjV",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-muunk7a2dxc2d7",
+"desconto": "",
+"em": "2026-12-12T14:00:17"
+},
+{
+"titulo": "Conjunto Linho Feminino Camisa E Short Linha Premium",
+"link": "https://meli.la/1eHyasJ",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_920709-MLB84522482709_052025-V-conjunto-linho-feminino-camisa-e-short-linha-premium.webp",
+"desconto": "",
+"em": "2026-12-12T13:50:17"
+},
+{
+"titulo": "Conjunto Plus Size Calça E Blusa Feminino Alfaiataria Duna",
+"link": "https://meli.la/33ZxyAd",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_967487-MLB117416577051_092026-V-conjunto-plus-size-calca-e-blusa-feminino-alfaiataria-duna.webp",
+"desconto": "",
+"em": "2026-12-12T13:25:17"
+},
+{
+"titulo": "Bolsa Tote Daily Clear Gocase - Leve, Moderna E Minimalista",
+"link": "https://meli.la/2ZBX273",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_863681-MLB100006494572_122025-V-bolsa-tote-daily-clear-gocase-leve-moderna-e-minimalista.webp",
+"desconto": "",
+"em": "2026-12-12T13:10:19"
+},
+{
+"titulo": "Vestido Longo Feminino Elegante Duna Fenda Lateral Festa",
+"link": "https://meli.la/2bSQaph",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736417-MLB117036873113_092026-V-vestido-longo-feminino-elegante-duna-fenda-lateral-festa.webp",
+"desconto": "",
+"em": "2026-12-12T12:55:16"
+},
+{
+"titulo": "Chinelo Nuvem Ergonômico Unissex Slide Flexível Conforto",
+"link": "https://meli.la/2XE3Es4",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_929020-MLB120656851473_112026-V-chinelo-nuvem-ergonmico-unissex-slide-flexivel-conforto.webp",
+"desconto": "",
+"em": "2026-12-12T12:45:16"
+},
+{
+"titulo": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+"link": "https://meli.la/1ACWhuZ",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+"desconto": "",
+"em": "2026-12-12T12:35:17"
+},
+{
+"titulo": "Acessórios de moda óculos de sol retangulares masculinos, óculos de sol clássicos de marca de luxo, óculos de sol para d",
+"link": "https://s.shopee.com.br/50bIZdDY4a",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mp95u7itbnd8f5",
+"desconto": "",
+"em": "2026-12-12T12:20:16"
+},
+{
+"titulo": "Conjunto Alfaiataria Calça Pantalona E Cropped Linho",
+"link": "https://meli.la/1y3o5Md",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702440-MLB101659022807_122025-V-conjunto-alfaiataria-calca-pantalona-e-cropped-linho.webp",
+"desconto": "",
+"em": "2026-12-12T12:05:17"
+},
+{
+"titulo": "Escova Alisadora de Cabelos Multifuncional - Alisador: pente elétrico Aquecimento Durável Uso molhado e seco",
+"link": "https://s.shopee.com.br/AAJOWinsC2",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkyqn19jn56n8d",
+"desconto": "",
+"em": "2026-12-12T12:00:16"
+},
+{
+"titulo": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
+"link": "https://meli.la/1JJVJTS",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-V.webp",
+"desconto": "",
+"em": "2026-12-12T11:55:18"
+},
+{
+"titulo": "Mini Pistola Massageadora Recarregável Massageador Muscular Portátil para Corpo e Face",
+"link": "https://s.shopee.com.br/LpSwvp87c",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mq7vdbeyxclee7",
+"desconto": "",
+"em": "2026-12-12T11:45:17"
+},
+{
+"titulo": "Cetaphil Creme Hidratante Corporal Para Pele Seca E Sensível 453g Neutra",
+"link": "https://meli.la/2nUcuqp",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614856-MLA120686087680_112026-V.webp",
+"desconto": "",
+"em": "2026-12-12T11:35:18"
+},
+{
+"titulo": "Kit Hidrabene Linha Clareadora Sabonete Serum E Protetor 70",
+"link": "https://meli.la/1GAB39C",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874695-MLB117658328489_092026-V.webp",
+"desconto": "",
+"em": "2026-12-12T11:30:18"
+},
+{
+"titulo": "Sérum Facial Bakuchiol Barubt Óleo Firmador 30ml Lavanda",
+"link": "https://meli.la/1NSRMcS",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_705031-CBT116488668146_092026-V.webp",
+"desconto": "",
+"em": "2026-12-12T11:20:18"
+},
+{
+"titulo": "Aparelho Massageador de Ombro com Aquecimento, Alivia Dor e Tensão Muscular, Recarregável, Massageador Elétrico Portátil",
+"link": "https://s.shopee.com.br/40ilJfbAgE",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mtengfmmxwcj8d",
+"desconto": "",
+"em": "2026-12-12T11:10:25"
+},
+{
+"titulo": "Revlon Uniq One Tratamento 10 Em 1 Leave In 150ml - Selo",
+"link": "https://meli.la/2rucgTA",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_828955-MLU75239497013_032024-V.webp",
+"desconto": "",
+"em": "2026-12-12T11:05:56"
+},
+{
+"titulo": "Fone De Ouvido Bluetooth Sem Fio Wireless Tws Antirruído Tipo Gancho Esportivo Academia Bike Ciclismo Corrida Compatível IOS iPhone Android Samsumg Xiaomi Motorola Preto Hardline",
+"link": "https://meli.la/1tr6J4a",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
+"desconto": "",
+"em": "2026-12-11T18:40:16"
+},
+{
+"titulo": "Teclado, Mouse ou Kit Teclado + Mouse USB Com Fio ABNT2 Ergonômico Preto para PC e Notebook",
+"link": "https://s.shopee.com.br/30qEQKHgyh",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mrlocrs9xc0480",
+"desconto": "",
+"em": "2026-12-11T18:00:44"
+},
+{
+"titulo": "Fone de Ouvido Earbud AIWA EB-01-B Bluetooth IPX5 ANC Modo Ambiente",
+"link": "https://meli.la/2xerbJG",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_788007-MLA99849708961_112025-V-fone-de-ouvido-earbud-aiwa-eb-01-b-bluetooth-ipx5-anc-modo-ambiente-preto.webp",
+"desconto": "",
+"em": "2026-12-11T17:30:38"
+},
+{
+"titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
+"link": "https://s.shopee.com.br/2BH5ot5rZr",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
+"desconto": "",
+"em": "2026-12-11T16:55:48"
+},
+{
+"titulo": "CHENXIAOHONG Bolsa De Ombro Feminina Bolsa Transversal Bolsa De Ombro Bolsa Feminina Grande Bag Bolsas Mochilas Casual",
+"link": "https://s.shopee.com.br/BW2kdXQ3X",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-820oj-mnk3nh9vuubk40",
+"desconto": "",
+"em": "2026-12-11T13:20:37"
+},
+{
+"titulo": "Mochila jiesipote-9242 À Prova D'água Reforçada Expansível Cor Preto",
+"link": "https://meli.la/17rdenE",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_974980-MLA112776013576_062026-V.webp",
+"desconto": "",
+"em": "2026-12-11T12:50:52"
+},
+{
+"titulo": "POEDAGAR Relógio Masculino de Luxo Relógio de Ouro de Aço Inoxidável para Homens Relógios de Pulso de Quartzo Luminosos À Prova D 'Água Data Relógios Masculinos Original de Alta Qualidade Relógio Masculino",
+"link": "https://s.shopee.com.br/8AYIxhJxKW",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lu7n69hjs8zo57",
+"desconto": "",
+"em": "2026-12-11T12:15:46"
+},
+{
+"titulo": "Escova Secadora 110v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
+"link": "https://s.shopee.com.br/8AYK92vUFa",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf0m8f0gmhvo60",
+"desconto": "",
+"em": "2026-12-11T11:35:16"
+},
+{
+"titulo": "Base Líquida Bruna Tavares Bt Skin - 21 Tons",
+"link": "https://meli.la/1hA11WB",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_865789-MLB121844931909_112026-V-base-liquida-bruna-tavares-bt-skin-21-tons.webp",
+"desconto": "",
+"em": "2026-12-11T11:10:18"
+},
+{
+"titulo": "Perfume Billion Casino Royal Paris Elysees Masculino Intense 100ml Original",
+"link": "https://meli.la/2NB6fAp",
+"categoria": "Beleza e saúde",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_955210-MLA108585030461_032026-V.webp",
+"desconto": "",
+"em": "2026-12-11T10:45:38"
+},
+{
+"titulo": "Escova Alisadora  Secador, Prancha Alisadora e Modelador de Cachos Bivolt Anion Hair Pro 3 em 1",
+"link": "https://s.shopee.com.br/AUwEvKmbW4",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lm4we6bothd7e3",
+"desconto": "",
+"em": "2026-12-11T10:10:16"
+},
+{
+"titulo": "Cafeteira Espresso Lov Automática Vermelha 3 Corações Vermelho",
+"link": "https://meli.la/2eS3QyU",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_666032-MLA122817215123_112026-V.webp",
+"desconto": "",
+"em": "2026-12-11T10:00:16"
+},
+{
+"titulo": "Varão Extensível Cortina Pia de Cozinha, Cortina Box Banheiro, Cortina de Porta Retrátil e Ajustavel-SSG2",
+"link": "https://s.shopee.com.br/30qDtLpspv",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-820nm-mnpgq4rzck5c21",
+"desconto": "",
+"em": "2026-12-11T09:55:18"
+},
+{
+"titulo": "Máquina de Lavar Consul 10 kg Dosagem Econômica - CWB10BB Branca",
+"link": "https://meli.la/1ijFkNf",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_825901-MLA110283929053_042026-V.webp",
+"desconto": "",
+"em": "2026-12-11T09:40:20"
+},
+{
+"titulo": "Escorredor de Louças 12 Pratos Cozinha Plástico Preto Escorredor Louça Copos Talheres",
+"link": "https://s.shopee.com.br/9fN7nYG4YF",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m28rqkc6i06p45",
+"desconto": "",
+"em": "2026-12-11T09:30:46"
+},
+{
+"titulo": "Fones De Ouvido Usb-c Tipo C Com Microfone Integrado Som Estéreo Alta Qualidade Controle Chamadas Compatível Com iPhone 15 16 17 18 Android Samsung Xiaomi Motorola PLUG & PLAY Premium Eletric Teck",
+"link": "https://meli.la/1bUSz8B",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_693659-MLA113618776783_062026-V.webp",
+"desconto": "",
+"em": "2026-12-10T17:50:17"
+},
+{
+"titulo": "Kit Carregador De Pilhas AA/AAA/Bateria 9v Recarregáveis",
+"link": "https://s.shopee.com.br/1W1P1ceks3",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-munn9dm2khkz24",
+"desconto": "",
+"em": "2026-12-10T17:20:16"
+},
+{
+"titulo": "Fones De Ouvido Usb-c Tipo C Intra Auricular Com Microfone Borracha De Silicone Para Isolamento De Ruído Som Estéreo Alta Qualidade Compatível Com iPhone 15 16 17 Android Xiaomi Premium Eletrick Teck",
+"link": "https://meli.la/1tx1d1W",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_901093-MLA106749574534_022026-V.webp",
+"desconto": "",
+"em": "2026-12-10T16:50:17"
+},
+{
+"titulo": "SPOETRY M16 Fone de ouvido Bluetooth Fone de ouvido sem fio Fone de ouvido Bluetooth com redução de ruído estéreo",
+"link": "https://s.shopee.com.br/4LLaJoWTMd",
+"categoria": "Eletrônicos e informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwmirfsy483n54",
+"desconto": "",
+"em": "2026-12-10T16:35:44"
+},
+{
+"titulo": "Multímetro Digital Com Iluminação Bip Profissional Portátil,Multimetro Digital Lcd Display, Para Teste Medição E Tensão",
+"link": "https://s.shopee.com.br/4Vf0b5Uc9l",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mscevu1bm7t288",
+"desconto": "",
+"em": "2026-12-10T14:50:36"
+},
+{
+"titulo": "Parafusadeira E Furadeira Sem Fio Bateria 3/8 10mm Com Maleta E Acessorios The Black Tools",
+"link": "https://meli.la/249FERY",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_649121-MLA108633953017_032026-V.webp",
+"desconto": "",
+"em": "2026-12-10T14:25:19"
+},
+{
+"titulo": "Kit Parafusadeira 88 Peças Parafusadeira/Furadeira/Martelete 48V 2 Baterias + Jogo de Soquetes + Chave combinada 12 Peça",
+"link": "https://s.shopee.com.br/3g5tbUV0Ei",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mtzfhay8ipz414",
+"desconto": "",
+"em": "2026-12-10T14:05:17"
+},
+{
+"titulo": "Mochila Sem Gênero, Impermeável, Reforçada, Com Capacidade Ampliada De 30-42l, Adequada Para Portátil, Viagens Diárias, Cor Preta Preto",
+"link": "https://meli.la/2XSgrjY",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-V.webp",
+"desconto": "",
+"em": "2026-12-10T13:50:34"
+},
+{
+"titulo": "Sandalia infantil Menina Sandalia Infantil Feminina Sandalia De Menina",
+"link": "https://s.shopee.com.br/3VmTP4uX4s",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtr0gqmo8poh37",
+"desconto": "",
+"em": "2026-12-10T13:00:46"
+},
+{
+"titulo": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6  E À Prova D'água Preto Liso",
+"link": "https://meli.la/2FnSdE8",
+"categoria": "Moda e calçados",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680341-MLA118784298481_102026-V.webp",
+"desconto": "",
+"em": "2026-12-10T12:40:33"
+},
+{
+"titulo": "Camiseta Los Angeles, Camiseta casual, Camiseta com estampa, Camiseta Moderna, Camisa Los Angeles",
+"link": "https://s.shopee.com.br/2gDMPWopQ4",
+"categoria": "Moda e calçados",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261m-mk7fvlizk7wke9",
+"desconto": "",
+"em": "2026-12-10T12:05:20"
+},
+{
+"titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Hair 110V/220V+Volts Alisadora Profissional de Cabel",
+"link": "https://s.shopee.com.br/6fjWMI1CIB",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
+"desconto": "",
+"em": "2026-12-10T11:55:19"
+},
+{
+"titulo": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
+"link": "https://s.shopee.com.br/3VmTP2QXgu",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfrq33pidnuycd",
+"desconto": "",
+"em": "2026-12-10T11:15:33"
+},
+{
+"titulo": "GOKOCO secador de cabelo de alta velocidade secador de cabelo de íon negativo secador de cabelo profissional cuidado de",
+"link": "https://s.shopee.com.br/2gDMPTYmlU",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1",
+"desconto": "",
+"em": "2026-12-10T10:40:18"
+},
+{
+"titulo": "INOVA Massageador Elétrica Profissional Muscular De Tecido Profund Massagem Massageador Corporal Fisioterapia",
+"link": "https://s.shopee.com.br/5VXXmeBfzB",
+"categoria": "Beleza e saúde",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mlix50f8o1z94f",
+"desconto": "",
+"em": "2026-12-10T10:05:18"
+},
+{
+"titulo": "Ventilador de Mesa Arno Ultra Silence Force Bluetooth VDBT",
+"link": "https://meli.la/1GdhxaU",
+"categoria": "Casa e cozinha",
+"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_648907-MLA118752389118_102026-V.webp",
+"desconto": "",
+"em": "2026-12-10T09:50:17"
+},
+{
+"titulo": "Potes Herméticos Porta Mantimentos Pote Hermético Vidro MODELOS DIVERSOS Porta Temperos Cozinha",
+"link": "https://s.shopee.com.br/6AnEaLAYPJ",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muryju64qqdc2f",
+"desconto": "",
+"em": "2026-12-10T09:20:12"
+},
+{
+"titulo": "Cortina Box Banheiro - Cortina Box - Cortina de Box -Cortina para Box",
+"link": "https://s.shopee.com.br/9pgWwTPDId",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6yc7ljfp9j88",
+"desconto": "",
+"em": "2026-12-10T08:45:13"
+},
+{
+"titulo": "WATERSY Garrafa térmica em aço inoxidável 304 500ml Academia Garrafa térmica Copo de água Aço Inox Garrafa Portátil",
+"link": "https://s.shopee.com.br/6q2vMyrlBf",
+"categoria": "Casa e cozinha",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvfqe22ocnwjbe",
+"desconto": "",
+"em": "2026-12-10T08:10:24"
 }
 ];
