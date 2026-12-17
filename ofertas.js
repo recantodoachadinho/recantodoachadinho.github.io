@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jaqueta Couro Premium Feminina Zíper Elegante Couro Ecológico Jaquetinha Feminina Courino Jaqueta Moda Outono Inverno",
+"link": "https://s.shopee.com.br/2Vu8rjHk9p",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mng9r7dtwoaof7",
+"desconto": 50,
+"em": "2026-12-17T15:50:33"
+},
+{
 "titulo": "8/12/16 Linhas Nível a Laser Ajustável com Medição de Nível 360° e Medição de Linha com Auto-Nivelamento",
 "link": "https://s.shopee.com.br/1gL1nmQ4bo",
 "categoria": "Ferramentas",
