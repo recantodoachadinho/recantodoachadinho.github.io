@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mochila Infantil Escolar Menina e Menino De Animado Mochila Escolar Infantil Menino Menina Mochila Unissex Capivara Juve",
+"link": "https://s.shopee.com.br/8AYVJGG1UD",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-822xg-mo6jah3eqa6g41",
+"desconto": 59,
+"em": "2026-12-17T17:12:43"
+},
+{
 "titulo": "Jaqueta Couro Premium Feminina Zíper Elegante Couro Ecológico Jaquetinha Feminina Courino Jaqueta Moda Outono Inverno",
 "link": "https://s.shopee.com.br/2Vu8rjHk9p",
 "categoria": "Roupas femininas",
