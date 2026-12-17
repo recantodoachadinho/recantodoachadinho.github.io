@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Perfume Arabe Lattafa Al Noble Safeer Original Eau De Parfum 100ml",
+"link": "https://meli.la/1QZBwnF",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_882068-MLA115908784974_092026-O.webp",
+"desconto": 41,
+"em": "2026-12-17T20:00:14"
+},
+{
 "titulo": "Bolsa De Ombro Baguete Tiracolo Média Feminina Casual Cor Creme",
 "link": "https://meli.la/2Q3auWW",
 "categoria": "Acessórios de moda",
