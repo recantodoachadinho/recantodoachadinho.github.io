@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bolsa De Ombro Baguete Tiracolo Média Feminina Casual Cor Creme",
+"link": "https://meli.la/2Q3auWW",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_889997-MLA114598553008_082026-O.webp",
+"desconto": 61,
+"em": "2026-12-17T19:41:23"
+},
+{
 "titulo": "Kit  2  Regatas  Masculinas Dry Fitess Camisas DryFit  Masculino  Regata  Academia",
 "link": "https://s.shopee.com.br/60TzJ4g3Vl",
 "categoria": "Roupas masculinas",
