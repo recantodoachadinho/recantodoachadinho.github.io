@@ -1,5 +1,21 @@
 window.OFERTAS = [
 {
+"titulo": "Kit  2  Regatas  Masculinas Dry Fitess Camisas DryFit  Masculino  Regata  Academia",
+"link": "https://s.shopee.com.br/60TzJ4g3Vl",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2qife9i6th91",
+"desconto": 42,
+"em": "2026-12-17T19:23:17"
+},
+{
+"titulo": "Kit Abajur Luminária De Mdf Para Quarto/Sala Madeira Luminária Mesa",
+"link": "https://s.shopee.com.br/40iq62fQhN",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv664x89ea69e5",
+"desconto": 48,
+"em": "2026-12-17T19:03:34"
+},
+{
 "titulo": "Mochila Infantil Escolar Menina e Menino De Animado Mochila Escolar Infantil Menino Menina Mochila Unissex Capivara Juve",
 "link": "https://s.shopee.com.br/8AYVJGG1UD",
 "categoria": "Kids",
