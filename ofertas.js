@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Corda De Pular Velocidade Speed Rope 3 Metros Ajustável Pro",
+"link": "https://meli.la/34f3i1x",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_650195-MLB95958402279_102025-O-corda-de-pular-velocidade-speed-rope-3-metros-ajustavel-pro.webp",
+"desconto": 78,
+"em": "2026-12-17T20:21:37"
+},
+{
 "titulo": "Perfume Arabe Lattafa Al Noble Safeer Original Eau De Parfum 100ml",
 "link": "https://meli.la/1QZBwnF",
 "categoria": "Cosméticos",
