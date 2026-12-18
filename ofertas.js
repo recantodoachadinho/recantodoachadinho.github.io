@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Blocos de Montar Infantil Mini Brinquedos Brinquedo Educativo Animais de Brinquedo Anime Blocos de Montar",
+"link": "https://s.shopee.com.br/80F5UWOzMl",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4ftj4s3tt1le6",
+"desconto": 61,
+"em": "2026-12-18T12:48:34"
+},
+{
 "titulo": "Kettlebell Macio Antiderrapante Diversos Pesos para Treino Funcional, Fitness e Musculação",
 "link": "https://s.shopee.com.br/3LTEBukpWa",
 "categoria": "Fitness",
