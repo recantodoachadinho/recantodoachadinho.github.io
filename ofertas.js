@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cadeira Gamer c/ Massagem e Caixa De Som Bluetooth Massageador De Lombar Usb Reclinável Ergonômica Grande Altura Ajustável Apoio Para Pés Até 150kg Pro Pluggei Select Pluggplay Zenith T4M4 Cor Preto",
+"link": "https://meli.la/2D2kvcS",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_882643-MLA119375202383_102026-O.webp",
+"desconto": 52,
+"em": "2026-12-18T13:32:21"
+},
+{
 "titulo": "Granola 1kg Tradicional Crocante Granonutre Saudável Para Café da Manhã Açaí Iogurte Fitness",
 "link": "https://s.shopee.com.br/907cgGEo3b",
 "categoria": "Mercado",
