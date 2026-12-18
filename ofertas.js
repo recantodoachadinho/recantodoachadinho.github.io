@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Brinco Argola Coração Crav. Zircônia Feminino Prata 925",
+"link": "https://meli.la/2w7casM",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_733237-MLB122315914043_112026-O-kit-brinco-argola-coracao-crav-zirconia-feminino-prata-925.webp",
+"desconto": 53,
+"em": "2026-12-18T19:41:15"
+},
+{
 "titulo": "Basike 1.64m Pop Up Portátil Tripé Suporte Celular 360 Bastão Selfie Flexivel Recolhe ao levantar o bastão Corpo em alumínio com Controle Bluetooth, alta estabilidade, suporte robusto Para Tiktok Vlog",
 "link": "https://meli.la/11ENBtu",
 "categoria": "Celular",
