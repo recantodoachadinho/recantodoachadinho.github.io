@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Short Cargo Sarja Premium Bermuda Short Masculino Streetwear",
+"link": "https://meli.la/1g6FFkM",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_914162-MLB101583521844_122025-O-short-cargo-sarja-premium-bermuda-short-masculino-streetwear.webp",
+"desconto": 50,
+"em": "2026-12-18T09:37:22"
+},
+{
 "titulo": "Kit 3 pulseiras de luxo femininas: pulseira com nó de coração + pulseira com brilho + pulseira com zircônias",
 "link": "https://s.shopee.com.br/5VXis6AiqD",
 "categoria": "Acessórios de moda",
