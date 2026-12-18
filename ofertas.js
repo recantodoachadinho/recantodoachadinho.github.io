@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kits 10 kit 5 kit 3 Calcinha Cos Alto Fio Duplo e Cós Duplo Segura Barriga",
+"link": "https://s.shopee.com.br/3B9pjDwI6i",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb75cewxkxan7c",
+"desconto": 37,
+"em": "2026-12-18T08:14:34"
+},
+{
 "titulo": "Corda De Pular Velocidade Speed Rope 3 Metros Ajustável Pro",
 "link": "https://meli.la/34f3i1x",
 "categoria": "Fitness",
