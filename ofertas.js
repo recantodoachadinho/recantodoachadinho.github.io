@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Granola 1kg Tradicional Crocante Granonutre Saudável Para Café da Manhã Açaí Iogurte Fitness",
+"link": "https://s.shopee.com.br/907cgGEo3b",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mndbvyia4nwkd5",
+"desconto": 36,
+"em": "2026-12-18T12:56:15"
+},
+{
 "titulo": "Blocos de Montar Infantil Mini Brinquedos Brinquedo Educativo Animais de Brinquedo Anime Blocos de Montar",
 "link": "https://s.shopee.com.br/80F5UWOzMl",
 "categoria": "Kids",
