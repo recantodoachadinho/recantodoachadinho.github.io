@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
+"link": "https://meli.la/1QN1vKu",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_827032-MLA100010410071_122025-O.webp",
+"desconto": 60,
+"em": "2026-12-18T18:17:33"
+},
+{
 "titulo": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
 "link": "https://meli.la/1615j9S",
 "categoria": "Casa",
