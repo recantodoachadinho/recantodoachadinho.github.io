@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Gamer Teclado e Mouse - Teclado Semi Mecânico, Mouse 3200DPI e Iluminação RGB H8",
+"link": "https://s.shopee.com.br/7VIlzTWNvl",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-modmt97b5c7945",
+"desconto": 29,
+"em": "2026-12-18T08:51:37"
+},
+{
 "titulo": "Kits 10 kit 5 kit 3 Calcinha Cos Alto Fio Duplo e Cós Duplo Segura Barriga",
 "link": "https://s.shopee.com.br/3B9pjDwI6i",
 "categoria": "Roupas femininas",
