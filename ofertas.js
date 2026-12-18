@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Lava-roupas Líquido + Amaciante 5 Litros Chá Branco",
+"link": "https://meli.la/11j4WJy",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_852463-MLB121932425803_112026-O.webp",
+"desconto": 30,
+"em": "2026-12-18T20:55:35"
+},
+{
 "titulo": "Tabua De Corte Para Cortar Dupla Face Aço Inox 304 Livre Bpa",
 "link": "https://meli.la/1ktJ2or",
 "categoria": "Casa",
