@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tabua De Corte Para Cortar Dupla Face Aço Inox 304 Livre Bpa",
+"link": "https://meli.la/1ktJ2or",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_635962-MLB115896499289_082026-O-tabua-de-corte-para-cortar-dupla-face-aco-inox-304-livre-bpa.webp",
+"desconto": 71,
+"em": "2026-12-18T20:27:18"
+},
+{
 "titulo": "Tomara Que Caia Cropped Feminino Top Tube Casual Poliamida",
 "link": "https://meli.la/2LhjB64",
 "categoria": "Roupas femininas",
