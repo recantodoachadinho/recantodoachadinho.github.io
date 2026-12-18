@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sérum Facial Skinhealth - Cuidado Facial Skincare Alta Perfornance 30ml - Top 5 MELHORES SÉRUNS",
+"link": "https://s.shopee.com.br/70MWUxfmUo",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjzktsfruv6e2",
+"desconto": 35,
+"em": "2026-12-18T18:35:23"
+},
+{
 "titulo": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
 "link": "https://meli.la/1QN1vKu",
 "categoria": "Fitness",
