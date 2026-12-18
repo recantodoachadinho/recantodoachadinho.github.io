@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Maletas Jogo Kit de Ferramentas 53 Peças Maleta Serviços Gerais Multiuso Com Maleta Healer",
+"link": "https://s.shopee.com.br/1qeS4Ju40G",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6wh9y6z5bu8c4",
+"desconto": 64,
+"em": "2026-12-18T15:23:15"
+},
+{
 "titulo": "Chocolate Stikadinho Morango Display 32X12,3G",
 "link": "https://meli.la/11fQ9MU",
 "categoria": "Mercado",
