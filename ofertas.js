@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 2 Potes Tigela 900ml Grandes Gato Cachorro Comedouro Pet",
+"link": "https://meli.la/2ejoaza",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_934728-MLB109677316720_042026-O-kit-2-potes-tigela-900ml-grandes-gato-cachorro-comedouro-pet.webp",
+"desconto": 30,
+"em": "2026-12-18T19:57:19"
+},
+{
 "titulo": "Lustre Grande Luminaria Teto Pendente De Madeira Decoração Luminária De Teto Para Sala De Jantar - 1gmp",
 "link": "https://s.shopee.com.br/7fc8SmRTFo",
 "categoria": "Casa",
