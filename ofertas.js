@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Basike 1.64m Pop Up Portátil Tripé Suporte Celular 360 Bastão Selfie Flexivel Recolhe ao levantar o bastão Corpo em alumínio com Controle Bluetooth, alta estabilidade, suporte robusto Para Tiktok Vlog",
+"link": "https://meli.la/11ENBtu",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_813868-MLA118099813917_092026-O.webp",
+"desconto": 73,
+"em": "2026-12-18T19:17:18"
+},
+{
 "titulo": "Sérum Facial Skinhealth - Cuidado Facial Skincare Alta Perfornance 30ml - Top 5 MELHORES SÉRUNS",
 "link": "https://s.shopee.com.br/70MWUxfmUo",
 "categoria": "Cosméticos",
