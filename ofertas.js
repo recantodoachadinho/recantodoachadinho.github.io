@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lustre Grande Luminaria Teto Pendente De Madeira Decoração Luminária De Teto Para Sala De Jantar - 1gmp",
+"link": "https://s.shopee.com.br/7fc8SmRTFo",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/46ae91c185fc70560dfe2972bc49dac2",
+"desconto": 37,
+"em": "2026-12-18T19:49:21"
+},
+{
 "titulo": "Kit Brinco Argola Coração Crav. Zircônia Feminino Prata 925",
 "link": "https://meli.la/2w7casM",
 "categoria": "Acessórios de moda",
