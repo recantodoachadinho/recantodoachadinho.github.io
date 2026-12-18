@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kettlebell Macio Antiderrapante Diversos Pesos para Treino Funcional, Fitness e Musculação",
+"link": "https://s.shopee.com.br/3LTEBukpWa",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mqlcw6tdf9ql3e",
+"desconto": 62,
+"em": "2026-12-18T10:05:30"
+},
+{
 "titulo": "MecPet Caixa De Transporte N1 Cachorro Gato Pet Pequeno Porte Porta Com Trava MEC LINHA BLACK Produto Novo",
 "link": "https://s.shopee.com.br/1CmK3LFH7",
 "categoria": "Petshop",
