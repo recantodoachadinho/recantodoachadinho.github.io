@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fonte Bebedouro De Água 2.5l Filtro Cães E Gatos Premium Pet Cor Branco",
+"link": "https://meli.la/1D3MXx9",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_694168-MLA116429949040_092026-O.webp",
+"desconto": 62,
+"em": "2026-12-18T16:07:19"
+},
+{
 "titulo": "Maletas Jogo Kit de Ferramentas 53 Peças Maleta Serviços Gerais Multiuso Com Maleta Healer",
 "link": "https://s.shopee.com.br/1qeS4Ju40G",
 "categoria": "Ferramentas",
