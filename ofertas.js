@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tomara Que Caia Cropped Feminino Top Tube Casual Poliamida",
+"link": "https://meli.la/2LhjB64",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_992654-MLB121150828139_112026-O-tomara-que-caia-cropped-feminino-top-tube-casual-poliamida.webp",
+"desconto": 50,
+"em": "2026-12-18T20:21:19"
+},
+{
 "titulo": "Kit 2 Potes Tigela 900ml Grandes Gato Cachorro Comedouro Pet",
 "link": "https://meli.la/2ejoaza",
 "categoria": "Petshop",
