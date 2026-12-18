@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "MecPet Caixa De Transporte N1 Cachorro Gato Pet Pequeno Porte Porta Com Trava MEC LINHA BLACK Produto Novo",
+"link": "https://s.shopee.com.br/1CmK3LFH7",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mudyx27g75kxc0",
+"desconto": 45,
+"em": "2026-12-18T09:59:39"
+},
+{
 "titulo": "Short Cargo Sarja Premium Bermuda Short Masculino Streetwear",
 "link": "https://meli.la/1g6FFkM",
 "categoria": "Roupas masculinas",
