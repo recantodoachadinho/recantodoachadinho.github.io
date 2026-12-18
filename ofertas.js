@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 3 pulseiras de luxo femininas: pulseira com nó de coração + pulseira com brilho + pulseira com zircônias",
+"link": "https://s.shopee.com.br/5VXis6AiqD",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-mc9a4mau4pllf5",
+"desconto": 68,
+"em": "2026-12-18T09:22:41"
+},
+{
 "titulo": "Kit Gamer Teclado e Mouse - Teclado Semi Mecânico, Mouse 3200DPI e Iluminação RGB H8",
 "link": "https://s.shopee.com.br/7VIlzTWNvl",
 "categoria": "Informática",
