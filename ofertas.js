@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "2 Cinto Masculino Social Casual Preto Marrom Couro Sintético",
+"link": "https://meli.la/1LsEnHR",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_646053-MLB122322271647_112026-O-2-cinto-masculino-social-casual-preto-marrom-couro-sintetico.webp",
+"desconto": 60,
+"em": "2026-12-18T14:13:17"
+},
+{
 "titulo": "Cadeira Gamer c/ Massagem e Caixa De Som Bluetooth Massageador De Lombar Usb Reclinável Ergonômica Grande Altura Ajustável Apoio Para Pés Até 150kg Pro Pluggei Select Pluggplay Zenith T4M4 Cor Preto",
 "link": "https://meli.la/2D2kvcS",
 "categoria": "Informática",
