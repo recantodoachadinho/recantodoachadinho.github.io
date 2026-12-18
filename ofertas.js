@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "INOVA fone de ouvido bluetooth sem fio com microfone fone tws bluetooth 5.3 HiFi",
+"link": "https://s.shopee.com.br/AAJTSJGahe",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi9vnt1u6y2r8d",
+"desconto": 48,
+"em": "2026-12-18T17:04:16"
+},
+{
 "titulo": "Fonte Bebedouro De Água 2.5l Filtro Cães E Gatos Premium Pet Cor Branco",
 "link": "https://meli.la/1D3MXx9",
 "categoria": "Petshop",
