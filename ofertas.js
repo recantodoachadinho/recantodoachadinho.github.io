@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Chocolate Stikadinho Morango Display 32X12,3G",
+"link": "https://meli.la/11fQ9MU",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_805880-MLA120369579275_102026-O.webp",
+"desconto": 49,
+"em": "2026-12-18T14:53:16"
+},
+{
 "titulo": "Adeforte Turbo + Biotina 3ml Suplemento Alimentar Capilar",
 "link": "https://meli.la/241Uw9r",
 "categoria": "Cosméticos",
