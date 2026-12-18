@@ -1,5 +1,6 @@
 // Catálogo da bio. O mais novo fica em cima. Campos: nome, categoria, descricao (1 linha), palavra (a do vídeo), link (afiliado), imagem (em img/), data (aaaa-mm-dd).
 window.PRODUTOS = [
+  {nome: "Mini kart elétrico infantil", categoria: "Kids", descricao: "A criança pilota, dá ré, tem luz e música, e dobra para guardar.", palavra: "KART", link: "https://meli.la/2nKbAAH", imagem: "img/mini-kart.jpg", data: "2026-12-18"},
   {nome: "Relógio inteligente (smartwatch)", categoria: "Eletrônicos", descricao: "Atende ligação no pulso, troca o mostrador e tem mais de cem modos de esporte.", palavra: "RELÓGIO", link: "https://meli.la/1Nra8Rd", imagem: "img/relogio.jpg", data: "2026-12-17"},
   {nome: "Árvore de Natal completa", categoria: "Natal", descricao: "Um metro e meio, já vem com enfeites e pisca-pisca.", palavra: "ÁRVORE", link: "https://meli.la/2kSyMJV", imagem: "img/arvore.jpg", data: "2026-12-17"},
   {nome: "Aspirador de água e pó", categoria: "Casa e limpeza", descricao: "Compacto, aspira sujeira seca e molhada.", palavra: "ASPIRADOR", link: "https://meli.la/1RyK7FH", imagem: "img/aspirador.jpg", data: "2026-12-17"},
