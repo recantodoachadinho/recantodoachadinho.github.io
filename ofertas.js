@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Adeforte Turbo + Biotina 3ml Suplemento Alimentar Capilar",
+"link": "https://meli.la/241Uw9r",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_841928-MLA114246142355_072026-O.webp",
+"desconto": 20,
+"em": "2026-12-18T14:21:17"
+},
+{
 "titulo": "2 Cinto Masculino Social Casual Preto Marrom Couro Sintético",
 "link": "https://meli.la/1LsEnHR",
 "categoria": "Acessórios de moda",
