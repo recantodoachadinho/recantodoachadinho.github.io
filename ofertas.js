@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
+"link": "https://meli.la/1615j9S",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_945436-MLA100025553119_122025-O.webp",
+"desconto": 47,
+"em": "2026-12-18T17:17:24"
+},
+{
 "titulo": "INOVA fone de ouvido bluetooth sem fio com microfone fone tws bluetooth 5.3 HiFi",
 "link": "https://s.shopee.com.br/AAJTSJGahe",
 "categoria": "Celular",
