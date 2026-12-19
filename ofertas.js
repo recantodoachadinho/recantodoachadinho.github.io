@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive",
+"link": "https://s.shopee.com.br/7VIosiVRP3",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82625-mlpgnmk191c515",
+"desconto": 72,
+"em": "2026-12-19T13:50:19"
+},
+{
 "titulo": "Capinha Para Samsung A54 A55 A56 A34 A16 A35 A14 A15 A07 A16 A07 A17 S24 FE S24 S23 Plus Resistente A Quedas Capinha",
 "link": "https://s.shopee.com.br/6q386DKCYQ",
 "categoria": "Celular",
