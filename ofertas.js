@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Camisa Polo Masculina Canelada Sem Botão Tricot Texturizada",
+"link": "https://meli.la/1K7aeGX",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_800339-MLB118450670563_092026-O-camisa-polo-masculina-canelada-sem-botao-tricot-texturizada.webp",
+"desconto": 52,
+"em": "2026-12-19T18:44:16"
+},
+{
 "titulo": "Carrinho De Controle Remoto Infantil Acrobático Recarregável Led",
 "link": "https://meli.la/1ervvNg",
 "categoria": "Kids",
