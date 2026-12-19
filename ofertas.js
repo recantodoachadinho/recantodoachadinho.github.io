@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Escova Alisadora Sem Fio Portátil Mini Alisador de Cabelo Compacto para Viagem 3 Temperaturas",
+"link": "https://s.shopee.com.br/gSO8AcrBj",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8260b-mlqfdadp2ygw6a",
+"desconto": 47,
+"em": "2026-12-19T09:53:21"
+},
+{
 "titulo": "Bolinha Plástica para Piscina até 100 Unidades Bolinhas Super Coloridas Piscina Criança Infantil",
 "link": "https://s.shopee.com.br/1W1bpwxvbx",
 "categoria": "Kids",
