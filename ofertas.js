@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carteira Masculina Slim Porta Cartões Rfid Antifurto Fininha Porta Cartão de Credito",
+"link": "https://meli.la/2EPzV9u",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_781870-MLA114056787892_072026-O.webp",
+"desconto": 62,
+"em": "2026-12-19T18:56:18"
+},
+{
 "titulo": "Camisa Polo Masculina Canelada Sem Botão Tricot Texturizada",
 "link": "https://meli.la/1K7aeGX",
 "categoria": "Roupas masculinas",
