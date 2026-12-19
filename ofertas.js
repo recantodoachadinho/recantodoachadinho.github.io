@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bermuda Linho Masculino Praia Verão Short Curto Hugo Jobs",
+"link": "https://meli.la/2pmYt6d",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_616249-MLB83253099315_032025-O-bermuda-linho-masculino-praia-verao-short-curto-hugo-jobs.webp",
+"desconto": 51,
+"em": "2026-12-19T11:36:21"
+},
+{
 "titulo": "Pasta De Amendoim Integral Vários Sabores Maniforce",
 "link": "https://s.shopee.com.br/9V3tHEtcR9",
 "categoria": "Mercado",
