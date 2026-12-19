@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bolinha Plástica para Piscina até 100 Unidades Bolinhas Super Coloridas Piscina Criança Infantil",
+"link": "https://s.shopee.com.br/1W1bpwxvbx",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824hh-meqlquvbb2f6b8",
+"desconto": 30,
+"em": "2026-12-19T09:42:16"
+},
+{
 "titulo": "Barra Fixa Para Musculação Exercicios Costas De Porta Parede",
 "link": "https://meli.la/2mch8Un",
 "categoria": "Fitness",
