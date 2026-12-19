@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo De Talheres inox Faqueiro Porta Talher Com 25 Peças Preto Branco E Rosa Oliver Home",
+"link": "https://s.shopee.com.br/2Vu99xsBjy",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9zgwvc7w6ub7",
+"desconto": 58,
+"em": "2026-12-19T15:08:17"
+},
+{
 "titulo": "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive",
 "link": "https://s.shopee.com.br/7VIosiVRP3",
 "categoria": "Informática",
