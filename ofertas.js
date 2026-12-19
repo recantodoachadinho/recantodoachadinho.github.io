@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pasta De Amendoim Integral Vários Sabores Maniforce",
+"link": "https://s.shopee.com.br/9V3tHEtcR9",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554",
+"desconto": 34,
+"em": "2026-12-19T10:30:18"
+},
+{
 "titulo": "Escova Alisadora Sem Fio Portátil Mini Alisador de Cabelo Compacto para Viagem 3 Temperaturas",
 "link": "https://s.shopee.com.br/gSO8AcrBj",
 "categoria": "Cosméticos",
