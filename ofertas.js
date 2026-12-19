@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Blusinha Regata Feminina De Suplex Alcinha Decote Quadrado",
+"link": "https://meli.la/1591PrG",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_854736-MLB84468078676_052025-O-blusinha-regata-feminina-de-suplex-alcinha-decote-quadrado.webp",
+"desconto": 42,
+"em": "2026-12-19T16:45:22"
+},
+{
 "titulo": "Suporte impermeável para celular com alto-falante Bluetooth, suporte para celular, adequado para banheiros, cozinhas,",
 "link": "https://s.shopee.com.br/6AnRIyRXhu",
 "categoria": "Celular",
