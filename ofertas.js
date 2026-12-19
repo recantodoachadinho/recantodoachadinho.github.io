@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Conjunto Feminino Tricot PRIVERA Verão Regata e Shorts Trabalhado Roupa Feminina Conjunto Elegante Feminino",
+"link": "https://s.shopee.com.br/1CnxZhlcP",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mttov4gw543kdc",
+"desconto": 65,
+"em": "2026-12-19T15:39:21"
+},
+{
 "titulo": "Kit c/ Relógio masculino em aço dourado + corrente de 6mm  + pingente e pulseira relogio masculino varias  cores relógio",
 "link": "https://s.shopee.com.br/9V3tGRmbLK",
 "categoria": "Acessórios de moda",
