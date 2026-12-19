@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Suporte impermeável para celular com alto-falante Bluetooth, suporte para celular, adequado para banheiros, cozinhas,",
+"link": "https://s.shopee.com.br/6AnRIyRXhu",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mtrswvre5kao4b",
+"desconto": 76,
+"em": "2026-12-19T16:19:18"
+},
+{
 "titulo": "Calça Jeans Masculina Reta Com Elastano Trabalho Azul Lycra",
 "link": "https://meli.la/22BC32b",
 "categoria": "Roupas masculinas",
