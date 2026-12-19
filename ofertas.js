@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carrinho De Controle Remoto Infantil Acrobático Recarregável Led",
+"link": "https://meli.la/1ervvNg",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_916023-MLA114927658228_082026-O.webp",
+"desconto": 73,
+"em": "2026-12-19T17:38:19"
+},
+{
 "titulo": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
 "link": "https://s.shopee.com.br/1W1bjlqC7U",
 "categoria": "Ferramentas",
