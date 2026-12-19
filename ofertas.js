@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
+"link": "https://s.shopee.com.br/1W1bjlqC7U",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mqlbtynbb75tee",
+"desconto": 60,
+"em": "2026-12-19T17:25:26"
+},
+{
 "titulo": "Blusinha Regata Feminina De Suplex Alcinha Decote Quadrado",
 "link": "https://meli.la/1591PrG",
 "categoria": "Roupas femininas",
