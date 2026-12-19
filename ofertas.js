@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Barra Fixa Para Musculação Exercicios Costas De Porta Parede",
+"link": "https://meli.la/2mch8Un",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_868515-MLB117305938425_092026-O-barra-fixa-para-musculacao-exercicios-costas-de-porta-parede.webp",
+"desconto": 63,
+"em": "2026-12-19T08:31:46"
+},
+{
 "titulo": "Kit Lava-roupas Líquido + Amaciante 5 Litros Chá Branco",
 "link": "https://meli.la/11j4WJy",
 "categoria": "Mercado",
