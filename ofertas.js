@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo De Tabuleiro Galápagos Setup Recomendado 8+ Anos 2 A 4 Jogadores",
+"link": "https://meli.la/1ELREy9",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_968587-MLA99023167394_112025-O.webp",
+"desconto": 63,
+"em": "2026-12-19T13:22:39"
+},
+{
 "titulo": "Luva de Academia Meia Luva Antiderrapante Protege Calos Treino Musculação Crossfit Par de luva",
 "link": "https://s.shopee.com.br/50bV8M1NXi",
 "categoria": "Fitness",
