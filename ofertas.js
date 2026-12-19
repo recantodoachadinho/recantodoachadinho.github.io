@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Luva de Academia Meia Luva Antiderrapante Protege Calos Treino Musculação Crossfit Par de luva",
+"link": "https://s.shopee.com.br/50bV8M1NXi",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo8f50prm5fl69",
+"desconto": 41,
+"em": "2026-12-19T11:58:20"
+},
+{
 "titulo": "Bermuda Linho Masculino Praia Verão Short Curto Hugo Jobs",
 "link": "https://meli.la/2pmYt6d",
 "categoria": "Roupas masculinas",
