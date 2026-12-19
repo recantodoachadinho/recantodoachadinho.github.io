@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Torre Arranhador para Gatos 1.80m com Carpete e Prateleiras - Arranhador de Carpete e Prateleiras Espaçosas",
+"link": "https://s.shopee.com.br/3B9pirRa2y",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mlb9r1fpw4jqb8",
+"desconto": 22,
+"em": "2026-12-19T19:10:34"
+},
+{
 "titulo": "Carteira Masculina Slim Porta Cartões Rfid Antifurto Fininha Porta Cartão de Credito",
 "link": "https://meli.la/2EPzV9u",
 "categoria": "Acessórios de moda",
