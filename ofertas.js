@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Calça Jeans Masculina Reta Com Elastano Trabalho Azul Lycra",
+"link": "https://meli.la/22BC32b",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_631327-MLB119249499460_112026-O-calca-jeans-masculina-reta-com-elastano-trabalho-azul-lycra.webp",
+"desconto": 61,
+"em": "2026-12-19T16:07:23"
+},
+{
 "titulo": "Conjunto Feminino Tricot PRIVERA Verão Regata e Shorts Trabalhado Roupa Feminina Conjunto Elegante Feminino",
 "link": "https://s.shopee.com.br/1CnxZhlcP",
 "categoria": "Roupas femininas",
