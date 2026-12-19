@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Capinha Para Samsung A54 A55 A56 A34 A16 A35 A14 A15 A07 A16 A07 A17 S24 FE S24 S23 Plus Resistente A Quedas Capinha",
+"link": "https://s.shopee.com.br/6q386DKCYQ",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-msw34nh2g16wec",
+"desconto": 57,
+"em": "2026-12-19T13:33:15"
+},
+{
 "titulo": "Jogo De Tabuleiro Galápagos Setup Recomendado 8+ Anos 2 A 4 Jogadores",
 "link": "https://meli.la/1ELREy9",
 "categoria": "Kids",
