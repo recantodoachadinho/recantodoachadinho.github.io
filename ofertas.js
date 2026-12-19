@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Macacão Feminino Longo Acinturado Regata Bolsos Moda Social",
+"link": "https://meli.la/2myPicN",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_936436-MLB109367944904_042026-O-macacao-feminino-longo-acinturado-regata-bolsos-moda-social.webp",
+"desconto": 63,
+"em": "2026-12-19T20:38:24"
+},
+{
 "titulo": "Torre Arranhador para Gatos 1.80m com Carpete e Prateleiras - Arranhador de Carpete e Prateleiras Espaçosas",
 "link": "https://s.shopee.com.br/3B9pirRa2y",
 "categoria": "Petshop",
