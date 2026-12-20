@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Compressor De Ar Car Air Pump Digital Portátil Recarregável Usb-c Calibrador Pneus De Moto Carro Bike Bolas Infláveis",
+"link": "https://meli.la/2jnzppe",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_626500-MLA123272733337_122026-O.webp",
+"desconto": 65,
+"em": "2026-12-20T14:05:36"
+},
+{
 "titulo": "Carregador Veicular Turbo USB 3.0 USB-c USB 3.1A Carregamento Rapido 55w-Inclui cabo de carregamento",
 "link": "https://s.shopee.com.br/gSXnmgGvx",
 "categoria": "Celular",
