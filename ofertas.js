@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Corda De Pular Speed Rope Ajustável 2,8m Cabo De Aço Revestido PVC Com Rolamento, Pegador PP NBR Para Crossfit HIIT Boxe Academia Treino Fitness Exercício Em Casa",
+"link": "https://meli.la/2Lnn6s7",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_735803-MLA120766235836_112026-O.webp",
+"desconto": 66,
+"em": "2026-12-20T10:20:40"
+},
+{
 "titulo": "Toddler Arreios De Mochila Coleira Guia Mochila + Pulseira 2 Em1 C/cordão",
 "link": "https://s.shopee.com.br/AUwRgXDxD5",
 "categoria": "Petshop",
