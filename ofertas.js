@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Macarrão Italiano Rigatoni Grano Duro Don Ravello 500gr",
+"link": "https://meli.la/125FpTa",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_616285-MLB116975165103_082026-O-macarrao-italiano-rigatoni-grano-duro-don-ravello-500gr.webp",
+"desconto": 73,
+"em": "2026-12-20T20:51:35"
+},
+{
 "titulo": "Kokeshi Gota de Colágeno Creme Gel Regenerador Facial 45g",
 "link": "https://meli.la/2s743X2",
 "categoria": "Cosméticos",
