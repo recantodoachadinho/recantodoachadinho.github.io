@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Maxxi Cat Bio Areia Sanitária Mandioca Gatos 4kg Grãos Médio",
+"link": "https://meli.la/2yLChnN",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_862526-MLB115537073478_082026-O-maxxi-cat-bio-areia-sanitaria-mandioca-gatos-4kg-graos-medio.webp",
+"desconto": 56,
+"em": "2026-12-20T16:10:45"
+},
+{
 "titulo": "Kit 3 Camisetas Térmicas Masculina Térmica Proteção Solauv50",
 "link": "https://meli.la/1ZcWRvN",
 "categoria": "Roupas masculinas",
