@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Óculos De Sol Aviador Classico Finoti Uv400 Unissex Original",
+"link": "https://meli.la/2xe2RQR",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_868672-MLB114804475393_072026-O-oculos-de-sol-aviador-classico-finoti-uv400-unissex-original.webp",
+"desconto": 63,
+"em": "2026-12-20T14:38:14"
+},
+{
 "titulo": "Pijama Masculino Adulto Camiseta E Short Duomo Toque Gelado",
 "link": "https://meli.la/28ypaRo",
 "categoria": "Roupas masculinas",
