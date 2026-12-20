@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Toddler Arreios De Mochila Coleira Guia Mochila + Pulseira 2 Em1 C/cordão",
+"link": "https://s.shopee.com.br/AUwRgXDxD5",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mri8e4n0g74409",
+"desconto": 64,
+"em": "2026-12-20T10:05:36"
+},
+{
 "titulo": "Macacão Feminino Longo Acinturado Regata Bolsos Moda Social",
 "link": "https://meli.la/2myPicN",
 "categoria": "Roupas femininas",
