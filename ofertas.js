@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 5 Saco A Vácuo 40cmx60cm Com Bomba Organizador De Roupas Ideal Para Viagem Casa Mala Otimização De Espaço",
+"link": "https://meli.la/1TxWjF3",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_800207-MLA115045476394_082026-O.webp",
+"desconto": 53,
+"em": "2026-12-20T10:37:38"
+},
+{
 "titulo": "Corda De Pular Speed Rope Ajustável 2,8m Cabo De Aço Revestido PVC Com Rolamento, Pegador PP NBR Para Crossfit HIIT Boxe Academia Treino Fitness Exercício Em Casa",
 "link": "https://meli.la/2Lnn6s7",
 "categoria": "Fitness",
