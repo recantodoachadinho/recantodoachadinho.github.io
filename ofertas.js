@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carregador Veicular Turbo USB 3.0 USB-c USB 3.1A Carregamento Rapido 55w-Inclui cabo de carregamento",
+"link": "https://s.shopee.com.br/gSXnmgGvx",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mr62kjvxqzno23",
+"desconto": 27,
+"em": "2026-12-20T13:10:19"
+},
+{
 "titulo": "Memória Kingston RAM DDR4 8GB HYPERX 3200MHz HX432C16FB3/8",
 "link": "https://s.shopee.com.br/30qQeXhgxv",
 "categoria": "Informática",
