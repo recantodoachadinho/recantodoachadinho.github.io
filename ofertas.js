@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jaqueta Puffer Masculina Nylon Bobojaco Capuz Removível",
+"link": "https://meli.la/2Bbqriz",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_977543-MLB116705544205_082026-O-jaqueta-puffer-masculina-nylon-bobojaco-capuz-removivel.webp",
+"desconto": 69,
+"em": "2026-12-20T14:49:34"
+},
+{
 "titulo": "Óculos De Sol Aviador Classico Finoti Uv400 Unissex Original",
 "link": "https://meli.la/2xe2RQR",
 "categoria": "Acessórios de moda",
