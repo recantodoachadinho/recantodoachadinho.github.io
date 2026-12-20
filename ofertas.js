@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lanterna Tatica Militar Led Cree Ultra Potente 1km Zoom",
+"link": "https://meli.la/2dTc6Xr",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_826952-MLB119351161297_102026-O-lanterna-tatica-militar-led-cree-ultra-potente-1km-zoom.webp",
+"desconto": 61,
+"em": "2026-12-20T19:07:17"
+},
+{
 "titulo": "Pre Treino Venom Underground 300g Mango Loko Dark Lab",
 "link": "https://meli.la/2xpdjxy",
 "categoria": "Fitness",
