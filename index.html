@@ -18,59 +18,141 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo do Recanto dos Achadinhos">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d0b14">
 <style>
-@font-face{font-family:Anton;src:url(fontes/Anton-Regular.ttf)}
-@font-face{font-family:Poppins;src:url(fontes/Poppins-ExtraBold.ttf)}
-:root{--rosa:#d9577a;--ouro:#c8963e;--creme:#fffaf5;--marrom:#3b1f17;--fundo:#f9d9d5}
+@font-face{font-family:Poppins;src:url(fontes/Poppins-ExtraBold.ttf);font-display:swap}
+:root{--fundo:#1d0b14;--painel:#2e1421;--linha:#6b3349;--rosa:#ff8fae;--botao:#c93f66;--ouro:#ffd27a;--texto:#fff6f2;--fraco:#dcbcc4;--verde:#12823f;--forte:Poppins,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
-body{font-family:Poppins,system-ui,sans-serif;color:var(--marrom);background:linear-gradient(var(--fundo),#f3bfbd) fixed;min-height:100vh}
-main{max-width:560px;margin:auto;padding:24px 16px 40px}
-header{text-align:center}
-header img{width:104px;height:104px;border-radius:50%;border:5px solid var(--ouro);background:var(--creme)}
-h1{font:400 34px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin-top:10px;letter-spacing:.5px}
-header p{font-size:15px;margin-top:4px}
-header a{color:inherit}
-#busca{width:100%;margin-top:18px;padding:14px 18px;font:inherit;font-size:16px;border:3px solid var(--ouro);border-radius:999px;background:var(--creme);color:var(--marrom)}
-#busca:focus{outline:3px solid var(--rosa);outline-offset:2px}
-#cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:14px 2px 4px}
-#cats button{font:inherit;font-size:13px;padding:7px 13px;border-radius:999px;border:2px solid var(--marrom);background:var(--creme);color:var(--marrom);cursor:pointer}
-#cats button[aria-pressed=true]{background:var(--marrom);color:#fff}
-#lista,#ofertas{display:grid;gap:14px;margin-top:12px}
-.grupo{font:400 21px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin:12px 4px -4px}
-.mais{font:inherit;font-size:14px;padding:10px;border-radius:999px;border:2px solid var(--marrom);background:transparent;color:var(--marrom);cursor:pointer}
-.card{display:grid;grid-template-columns:112px 1fr;gap:14px;background:var(--creme);border:3px solid var(--ouro);border-radius:24px;padding:12px;box-shadow:0 8px 20px #7a304022}
-.card img{width:112px;height:112px;object-fit:cover;border-radius:16px;background:#fff}
-.tag{display:inline-block;font-size:11px;background:#fbe3e0;border-radius:999px;padding:2px 10px}
-.card h2{font-size:17px;line-height:1.2;margin:4px 0 2px}
-.card p{font-size:13px;line-height:1.35;font-family:system-ui,sans-serif;font-weight:500}
-.card .palavra{margin-top:4px;font-size:12px;opacity:.75}
-.card a{display:block;margin-top:8px;text-align:center;background:var(--rosa);color:#fff;text-decoration:none;padding:10px;border-radius:999px;font-size:15px}
-.card a:focus-visible{outline:3px solid var(--marrom);outline-offset:2px}
-#vazio{text-align:center;margin-top:24px;display:none}
-.zap{display:inline-block;margin-top:12px;background:#25d366;color:#fff;text-decoration:none;padding:10px 22px;border-radius:999px;font-size:15px}
-.secao{font:400 26px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin:22px 4px 0}
-.secao small{display:block;font:500 13px system-ui,sans-serif;text-transform:none;margin-top:2px}
-.card h2.longo{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-footer{text-align:center;font-size:12px;margin-top:28px;font-family:system-ui,sans-serif;line-height:1.5}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font:500 15px/1.45 system-ui,sans-serif;color:var(--texto);min-height:100vh;overflow-x:hidden;
+  background:radial-gradient(900px 620px at 12% 0,#6b1f3f,transparent 70%),radial-gradient(800px 560px at 95% 60px,#5c3a14,transparent 70%),var(--fundo);background-repeat:no-repeat}
+a,button{color:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:2px}
+.miolo{max-width:1080px;margin:auto;padding:0 16px}
+
+/* faixa e vitrine que andam: o conteúdo vai duas vezes, e a animação anda metade */
+.anda{overflow:hidden}
+.trilho{display:flex;width:max-content;animation:anda var(--t,40s) linear infinite}
+.anda:hover .trilho,.anda:focus-within .trilho{animation-play-state:paused}
+@keyframes anda{to{transform:translateX(-50%)}}
+#faixa{background:var(--botao);font-size:13px;font-weight:700;padding:6px 0}
+#faixa span{padding-right:34px;white-space:nowrap}
+#faixa b{color:#ffe3a3}
+
+.topo{text-align:center;padding-top:20px}
+.marca{display:inline-flex;align-items:center;gap:12px;text-align:left}
+.marca img{width:60px;height:60px;border-radius:50%;border:2px solid var(--ouro);box-shadow:0 0 24px #ff8fae66}
+.marca b{display:block;font:20px/1.15 var(--forte)}
+.marca a{font-size:13px;color:var(--rosa);text-decoration:none;font-weight:700}
+h1{font:clamp(34px,7.6vw,62px)/1.04 var(--forte);letter-spacing:-.03em;margin-top:20px;text-wrap:balance}
+.sub{font-size:clamp(15px,2.2vw,19px);color:var(--fraco);margin:10px auto 0;max-width:34em;text-wrap:balance}
+.olho{font-size:13px;color:var(--fraco);margin:20px 0 10px}
+.olho b{color:var(--rosa);letter-spacing:.06em;text-transform:uppercase}
+#vitrine{max-width:1080px;margin:auto;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mini{width:142px;margin-right:10px;background:var(--painel);border:1px solid var(--linha);border-radius:6px 18px 6px 18px;padding:5px;text-decoration:none;text-align:left;position:relative}
+.mini img{display:block;width:100%;height:92px;object-fit:contain;background:#fff;border-radius:4px 14px 4px 14px}
+.mini span{display:block;padding:6px 4px 3px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.off{position:absolute;top:5px;left:5px;z-index:1;background:var(--ouro);color:#3b1f17;font-size:12px;font-weight:800;padding:2px 8px;border-radius:4px 0 10px 0}
+
+.zap{display:flex;align-items:center;gap:14px;max-width:480px;margin:18px auto 0;padding:14px 18px;text-align:left;text-decoration:none;color:#fff;background:linear-gradient(100deg,#17934a,var(--verde));border:2px solid #7be8a5;border-radius:8px 24px 8px 24px;box-shadow:0 8px 34px #1db95455;transition:transform .15s}
+.zap:hover{transform:translateY(-2px)}
+.zap svg{width:34px;height:34px;flex:none;fill:#fff}
+.zap b{display:block;font:18px/1.2 var(--forte)}
+.zap small{font-size:14px}
+.zap i{margin-left:auto;font:26px/1 system-ui}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-size:13px;margin-top:12px}
+.atalho{display:flex;align-items:center;gap:12px;max-width:480px;margin:14px auto 0;padding:10px 16px;text-align:left;text-decoration:none;background:var(--painel);border:1px solid var(--linha);border-radius:8px 20px 8px 20px}
+.atalho b,.atalho small{display:block}
+.atalho small{color:var(--fraco);font-size:13px}
+.atalho i{margin-left:auto;font-style:normal;font-size:20px;color:var(--rosa)}
+
+#catalogo{padding-top:44px}
+.titulo{font:clamp(25px,4.4vw,38px)/1.1 var(--forte);letter-spacing:-.02em;text-align:center;text-wrap:balance}
+.barra{position:sticky;top:0;z-index:5;margin-top:14px;padding:10px 0;background:#1d0b14f2}
+#busca{display:block;width:100%;max-width:560px;margin:auto;padding:12px 18px;font:600 16px system-ui,sans-serif;border:2px solid var(--linha);border-radius:999px;background:var(--painel);color:var(--texto)}
+#busca::placeholder{color:var(--fraco);opacity:1}
+#cats{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 4px;scrollbar-width:none;max-width:1080px;margin:auto}
+#cats::-webkit-scrollbar{display:none}
+#cats button{flex:none;font:700 14px system-ui,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--linha);background:var(--painel);cursor:pointer}
+#cats button[aria-pressed=true]{background:var(--ouro);border-color:var(--ouro);color:#3b1f17}
+.secao{font:24px/1.2 var(--forte);margin-top:26px}
+.secao small{display:block;font:500 14px/1.4 system-ui,sans-serif;color:var(--fraco);margin-top:2px}
+#lista,#ofertas{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px;margin-top:14px}
+.grupo{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;font:19px/1.2 var(--forte);margin-top:14px}
+.mais{flex:none;font:700 13px system-ui,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--rosa);background:none;color:var(--rosa);cursor:pointer}
+.card{position:relative;display:flex;flex-direction:column;background:var(--painel);border:1px solid var(--linha);border-radius:8px 24px 8px 24px;padding:6px;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--rosa);transform:translateY(-3px)}
+.card>img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:5px 20px 5px 20px}
+.card .off{top:6px;left:6px;font-size:13px;padding:3px 10px}
+.card h3{font:700 14px/1.35 system-ui,sans-serif;margin:9px 5px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card p{font-size:13px;line-height:1.35;color:var(--fraco);margin:4px 5px 0}
+.ver{margin-top:auto;padding-top:10px}
+.ver span{display:block;text-align:center;font:15px/1 var(--forte);background:var(--botao);color:#fff;padding:12px 8px;border-radius:5px 18px 5px 18px}
+#vazio{text-align:center;margin:28px auto;max-width:30em}
+
+#como{padding-top:56px;text-align:center;scroll-margin-top:0}
+#como ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:22px 0;text-align:left;counter-reset:p}
+#como li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;column-gap:12px;background:var(--painel);border:1px solid var(--linha);border-radius:8px 20px 8px 20px;padding:14px;color:var(--fraco)}
+#como li::before{content:counter(p);grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--ouro);color:#3b1f17;font:17px/1 var(--forte)}
+#como li b{color:var(--texto);font-size:16px}
+footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96px}
+#fixo{position:fixed;inset:auto 0 0;z-index:6;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#1d0b14 45%);transition:transform .25s,visibility .25s}
+#fixo.fora{transform:translateY(110%);visibility:hidden}
+#fixo .zap{margin:auto;padding:10px 16px;justify-content:center;max-width:420px;box-shadow:none}
+#fixo .zap svg{width:24px;height:24px}
+#fixo .zap b{font-size:16px}
+@media(min-width:760px){#cats{flex-wrap:wrap;justify-content:center}.barra{position:static;background:none}#lista,#ofertas{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trilho{animation:none}.anda{overflow-x:auto;scrollbar-width:none}.card,.zap{transition:none}}
 </style>
 </head>
 <body>
+<svg hidden><symbol id="zap" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.42"/></symbol></svg>
+<div id="faixa" class="anda" style="--t:60s" aria-hidden="true"></div>
 <main>
-  <header>
-    <img src="img/logo.jpg" alt="Logo do Recanto dos Achadinhos">
-    <h1>Recanto dos Achadinhos</h1>
-    <p>Os achadinhos dos vídeos e do WhatsApp do <a href="https://www.instagram.com/recanto.do.achadinho/">@recanto.do.achadinho</a></p>
-    <a class="zap" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener">📲 Receba as ofertas no WhatsApp</a>
+  <header class="topo">
+    <div class="miolo">
+      <div class="marca"><img src="img/logo.jpg" alt="" width="60" height="60"><div><b>Recanto dos Achadinhos</b><a href="https://www.instagram.com/recanto.do.achadinho/" target="_blank" rel="noopener">@recanto.do.achadinho</a></div></div>
+      <h1>Achadinho bom acaba rápido!</h1>
+      <p class="sub">A gente garimpa as ofertas todo dia e te avisa na hora, de graça.</p>
+      <p class="olho"><b>⚡ Passou no canal</b> · desconto do dia do post</p>
+    </div>
+    <div id="vitrine" class="anda" style="--t:70s" role="region" aria-label="Ofertas que passaram no canal"></div>
+    <div class="miolo">
+      <a class="zap" id="zap-topo" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg><span><b>Receber no WhatsApp</b><small>Entre no nosso canal de ofertas</small></span><i aria-hidden="true">›</i></a>
+      <p class="selos"><span>✓ Grátis</span><span>✓ Ninguém vê seu número</span><span>✓ Saia quando quiser</span></p>
+      <a class="atalho" href="#como"><span aria-hidden="true">🔔</span><span><b>Nunca usou canal?</b><small>Veja o passo a passo</small></span><i aria-hidden="true">↓</i></a>
+    </div>
   </header>
-  <input id="busca" type="search" placeholder="🔎 Procure o produto" aria-label="Procurar produto">
-  <nav id="cats" aria-label="Categorias"></nav>
-  <h2 class="secao" id="t-videos">🎬 Dos vídeos</h2>
-  <section id="lista" aria-live="polite"></section>
-  <h2 class="secao" id="t-ofertas">🔥 Ofertas do WhatsApp<small>As que mandamos no canal e no grupo. O preço pode mudar, confira na loja.</small></h2>
-  <section id="ofertas" aria-live="polite"></section>
-  <p id="vazio">Não achei esse aqui. Comente a palavra no vídeo que eu te mando o link no direct 💖</p>
+
+  <section id="catalogo">
+    <h2 class="titulo miolo">Procure o seu achadinho</h2>
+    <div class="barra">
+      <div class="miolo"><input id="busca" type="search" placeholder="🔎 Procure o produto" aria-label="Procurar produto"></div>
+      <nav id="cats" aria-label="Categorias"></nav>
+    </div>
+    <div class="miolo">
+      <h2 class="secao" id="t-videos">🎬 Dos vídeos</h2>
+      <div id="lista"></div>
+      <h2 class="secao" id="t-ofertas">🔥 Ofertas do WhatsApp<small>O preço e o desconto podem mudar, confira na loja.</small></h2>
+      <div id="ofertas"></div>
+      <p id="vazio" role="status" hidden>Não achei esse aqui. Comente a palavra no vídeo que eu te mando o link no direct 💖</p>
+    </div>
+  </section>
+
+  <section id="como" class="miolo">
+    <h2 class="titulo">Ative uma vez, receba sempre</h2>
+    <ol>
+      <li><b>Toque no botão verde</b><span>O WhatsApp abre direto no canal.</span></li>
+      <li><b>Toque em Seguir</b><span>Fica no alto, perto do nome do canal.</span></li>
+      <li><b>Ligue o sininho 🔔</b><span>O canal começa sem aviso. Com o sino ligado, a oferta chega na hora.</span></li>
+      <li><b>Olhe em Atualizações</b><span>É nessa aba do WhatsApp que o canal aparece.</span></li>
+    </ol>
+    <a class="zap" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg><span><b>Quero receber</b><small>Abrir o canal no WhatsApp</small></span><i aria-hidden="true">›</i></a>
+  </section>
   <footer>Os links são de afiliado: posso ganhar uma comissão, sem custo extra para você. #publi</footer>
 </main>
+<div id="fixo" class="fora"><a class="zap" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg><b>Receber no WhatsApp</b></a></div>
 <script src="produtos.js"></script>
 <script src="ofertas.js"></script>
 <script src="categorias.js"></script>
@@ -86,28 +168,38 @@ const daHash = () => nomeDe[location.hash.slice(1)] || usadas.find(c => slug(c) 
 let cat = daHash();
 
 function el(tag, props = {}, ...filhos) { const e = Object.assign(document.createElement(tag), props); e.append(...filhos); return e; }
-function escolher(c) { cat = c; history.replaceState(null, "", c === "Todos" ? location.pathname : "#" + slug(c)); mostrar(); scrollTo({top: nav.offsetTop - 8}); }
+function escolher(c) { cat = c; history.replaceState(null, "", c === "Todos" ? location.pathname : "#" + slug(c)); mostrar(); irCatalogo(); }
+const irCatalogo = () => document.getElementById("catalogo").scrollIntoView();
 
-const cartaoVideo = p => el("article", {className: "card"},
-  el("img", {src: p.imagem, alt: p.nome, loading: "lazy"}),
-  el("div", {},
-    el("span", {className: "tag", textContent: emoji[p.cat] + " " + p.cat}),
-    el("h2", {textContent: p.nome}),
-    el("p", {textContent: p.descricao}),
-    el("p", {className: "palavra", textContent: "No vídeo: comente " + p.palavra}),
-    el("a", {href: p.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})));
-const cartaoOferta = o => el("article", {className: "card"},
-  el("img", {src: o.imagem, alt: o.titulo, loading: "lazy", referrerPolicy: "no-referrer", onerror() { this.src = "img/logo.jpg"; }}),
-  el("div", {},
-    el("span", {className: "tag", textContent: (emoji[o.cat] || "🛍️") + " " + o.cat}),
-    el("h2", {className: "longo", textContent: o.titulo}),
-    el("p", {className: "palavra", textContent: (o.desconto ? `🏷️ ${o.desconto}% OFF em ` : "Enviada em ") + dia(o.em)}),
-    el("a", {href: o.link, target: "_blank", rel: "sponsored noopener", textContent: "Ver oferta"})));
+const foto = (src, alt) => el("img", {alt, loading: "lazy", referrerPolicy: "no-referrer", onerror() { this.onerror = null; this.src = "img/logo.jpg"; }, src});
+const selo = d => d ? [el("span", {className: "off", textContent: `▼${d}%`})] : [];
+const cartao = (link, img, nome, desconto, ...textos) => el("a", {className: "card", href: link, target: "_blank", rel: "sponsored noopener"},
+  ...selo(desconto), foto(img, ""), el("h3", {textContent: nome}), ...textos.map(t => el("p", {textContent: t})),
+  el("div", {className: "ver"}, el("span", {textContent: "Ver oferta"})));
+const cartaoVideo = p => cartao(p.link, p.imagem, p.nome, 0, p.descricao);
+const cartaoOferta = o => cartao(o.link, o.imagem, o.titulo, o.desconto, "Enviada em " + dia(o.em));
+
+// Faixa e vitrine: as 12 mais novas com desconto de verdade. A segunda cópia só existe para o movimento não ter emenda.
+const quentes = ofertas.filter(o => o.desconto >= 20).slice(0, 12);
+const curto = t => t.split(/\s+/).slice(0, 4).join(" ");
+function andar(id, faz) {
+  const pai = document.getElementById(id);
+  pai.hidden = !quentes.length;
+  const copia = quentes.map(faz);
+  copia.forEach(e => { e.ariaHidden = "true"; e.tabIndex = -1; });
+  pai.append(el("div", {className: "trilho"}, ...quentes.map(faz), ...copia));
+}
+andar("faixa", o => el("span", {}, "⚡ " + curto(o.titulo) + " ", el("b", {textContent: `▼${o.desconto}%`})));
+andar("vitrine", o => el("a", {className: "mini", href: o.link, target: "_blank", rel: "sponsored noopener"},
+  ...selo(o.desconto), foto(o.imagem, ""), el("span", {textContent: o.titulo})));
+document.querySelector(".olho").hidden = !quentes.length;
 
 function mostrar() {
   nav.replaceChildren(...["Todos", ...usadas].map(c => el("button", {
     textContent: (c === "Todos" ? "✨ Todos " + todas.length : `${emoji[c] || "🛍️"} ${c} ${todas.filter(p => p.cat === c).length}`),
     ariaPressed: c === cat, onclick: () => escolher(c)})));
+  const ativa = nav.querySelector("[aria-pressed=true]");
+  if (ativa) nav.scrollLeft = ativa.offsetLeft - (nav.clientWidth - ativa.offsetWidth) / 2;
   const q = sem(busca.value.trim());
   const passa = (p, ...txt) => (cat === "Todos" || p.cat === cat) && (!q || sem(txt.join(" ")).includes(q));
   const achados = produtos.filter(p => passa(p, p.nome, p.cat, p.categoria, p.descricao, p.palavra));
@@ -117,19 +209,28 @@ function mostrar() {
     listaOf.replaceChildren(...usadas.flatMap(c => {
       const daqui = achadasOf.filter(o => o.cat === c);
       if (!daqui.length) return [];
-      return [el("h3", {className: "grupo", textContent: `${emoji[c] || "🛍️"} ${c}`}), ...daqui.slice(0, 4).map(cartaoOferta),
-        ...(daqui.length > 4 ? [el("button", {className: "mais", textContent: `Ver as ${daqui.length} de ${c}`, onclick: () => escolher(c)})] : [])];
+      return [el("div", {className: "grupo"}, el("h3", {style: "font:inherit", textContent: `${emoji[c] || "🛍️"} ${c}`}),
+        ...(daqui.length > 4 ? [el("button", {className: "mais", textContent: `Ver as ${daqui.length}`, ariaLabel: `Ver as ${daqui.length} ofertas de ${c}`, onclick: () => escolher(c)})] : [])),
+        ...daqui.slice(0, 4).map(cartaoOferta)];
     }));
   } else {
     listaOf.replaceChildren(...achadasOf.map(cartaoOferta));
   }
   document.getElementById("t-videos").hidden = !achados.length;
   document.getElementById("t-ofertas").hidden = !achadasOf.length;
-  document.getElementById("vazio").style.display = achados.length || achadasOf.length ? "none" : "block";
+  document.getElementById("vazio").hidden = achados.length + achadasOf.length > 0;
 }
 busca.addEventListener("input", mostrar);
-addEventListener("hashchange", () => { cat = daHash(); mostrar(); });
+addEventListener("hashchange", () => { if (location.hash === "#como") return; cat = daHash(); mostrar(); if (cat !== "Todos") irCatalogo(); });
 mostrar();
+if (cat !== "Todos") irCatalogo();  // veio do link de um destaque: abre direto na categoria
+// No meio da página o botão do canal fica preso embaixo; some quando o do topo ou o do passo a passo está na tela.
+const naTela = new Set();
+const olheiro = new IntersectionObserver(es => {
+  es.forEach(e => naTela[e.isIntersecting ? "add" : "delete"](e.target));
+  document.getElementById("fixo").classList.toggle("fora", naTela.size > 0);
+});
+document.querySelectorAll("main .zap").forEach(z => olheiro.observe(z));
 </script>
 </body>
 </html>
