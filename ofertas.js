@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pre Treino Venom Underground 300g Mango Loko Dark Lab",
+"link": "https://meli.la/2xpdjxy",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_616228-MLB89176807322_082025-O-pre-treino-venom-underground-300g-mango-loko-dark-lab.webp",
+"desconto": 75,
+"em": "2026-12-20T18:51:23"
+},
+{
 "titulo": "conjunto feminino moda feminino conjunto saia e blusa conjunto elegante moda evangelica",
 "link": "https://s.shopee.com.br/W94YUfrbW",
 "categoria": "Roupas femininas",
