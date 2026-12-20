@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Úmida Sachê Purina Friskies para Gatos Adultos Carne ao molho 85g - 15 unidades",
+"link": "https://meli.la/1fN2DpH",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_673899-MLA99934737467_112025-O.webp",
+"desconto": 60,
+"em": "2026-12-20T19:24:22"
+},
+{
 "titulo": "Lanterna Tatica Militar Led Cree Ultra Potente 1km Zoom",
 "link": "https://meli.la/2dTc6Xr",
 "categoria": "Ferramentas",
