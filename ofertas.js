@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Body Feminino Alça Bicolor Com Bojo Elegância No Dia Dia",
+"link": "https://meli.la/1nEvyHv",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_892603-MLB120448161910_112026-O-body-feminino-alca-bicolor-com-bojo-elegncia-no-dia-dia.webp",
+"desconto": 70,
+"em": "2026-12-20T17:05:20"
+},
+{
 "titulo": "Maxxi Cat Bio Areia Sanitária Mandioca Gatos 4kg Grãos Médio",
 "link": "https://meli.la/2yLChnN",
 "categoria": "Petshop",
