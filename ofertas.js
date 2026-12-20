@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bosch Esmerilhadeira Lixadeira Angular 1050W GWS6-100 profissional Lixadeira Elétrica 127V/220V",
+"link": "https://s.shopee.com.br/1qeS8NovRa",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mtkki3z8m9z720",
+"desconto": 53,
+"em": "2026-12-20T14:55:16"
+},
+{
 "titulo": "Jaqueta Puffer Masculina Nylon Bobojaco Capuz Removível",
 "link": "https://meli.la/2Bbqriz",
 "categoria": "Roupas masculinas",
