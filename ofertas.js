@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "conjunto feminino moda feminino conjunto saia e blusa conjunto elegante moda evangelica",
+"link": "https://s.shopee.com.br/W94YUfrbW",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mwsmu0zucykg8c",
+"desconto": 40,
+"em": "2026-12-20T18:44:33"
+},
+{
 "titulo": "Estação de Musculação Banco de Supino Gallant Elite X (GBS1H03A-PT)",
 "link": "https://s.shopee.com.br/6AnU1FJMFJ",
 "categoria": "Fitness",
