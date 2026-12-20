@@ -1,5 +1,21 @@
 window.OFERTAS = [
 {
+"titulo": "Pijama Masculino Adulto Camiseta E Short Duomo Toque Gelado",
+"link": "https://meli.la/28ypaRo",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_728091-MLB110353701988_052026-O-pijama-masculino-adulto-camiseta-e-short-duomo-toque-gelado.webp",
+"desconto": 66,
+"em": "2026-12-20T14:27:47"
+},
+{
+"titulo": "Massinha de Modelar EVA para Modelar Make+ 10 Cores Variadas⁠ Lembracinha Aniversário Não Mancha Não Gruda Escolar",
+"link": "https://s.shopee.com.br/3g67iE7VnI",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mstj8yqvvxty58",
+"desconto": 47,
+"em": "2026-12-20T14:20:36"
+},
+{
 "titulo": "Compressor De Ar Car Air Pump Digital Portátil Recarregável Usb-c Calibrador Pneus De Moto Carro Bike Bolas Infláveis",
 "link": "https://meli.la/2jnzppe",
 "categoria": "Ferramentas",
