@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 3 Camisetas Térmicas Masculina Térmica Proteção Solauv50",
+"link": "https://meli.la/1ZcWRvN",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_696030-MLB111931669377_052026-O-kit-3-camisetas-termicas-masculina-termica-proteco-solauv50.webp",
+"desconto": 72,
+"em": "2026-12-20T15:31:20"
+},
+{
 "titulo": "Bosch Esmerilhadeira Lixadeira Angular 1050W GWS6-100 profissional Lixadeira Elétrica 127V/220V",
 "link": "https://s.shopee.com.br/1qeS8NovRa",
 "categoria": "Ferramentas",
