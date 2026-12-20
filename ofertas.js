@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kokeshi Gota de Colágeno Creme Gel Regenerador Facial 45g",
+"link": "https://meli.la/2s743X2",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_777446-MLA116329432518_092026-O.webp",
+"desconto": 63,
+"em": "2026-12-20T20:09:38"
+},
+{
 "titulo": "Ração Úmida Sachê Purina Friskies para Gatos Adultos Carne ao molho 85g - 15 unidades",
 "link": "https://meli.la/1fN2DpH",
 "categoria": "Petshop",
