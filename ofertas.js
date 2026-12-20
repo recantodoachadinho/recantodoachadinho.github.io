@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Memória Kingston RAM DDR4 8GB HYPERX 3200MHz HX432C16FB3/8",
+"link": "https://s.shopee.com.br/30qQeXhgxv",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3mizq1f8",
+"desconto": 20,
+"em": "2026-12-20T12:07:25"
+},
+{
 "titulo": "Tripé Para Celular Rmira Bastão De Selfie Bluetooth Com 1,7m e Controle Remoto",
 "link": "https://meli.la/2b4c5GK",
 "categoria": "Celular",
