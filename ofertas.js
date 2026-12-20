@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tripé Para Celular Rmira Bastão De Selfie Bluetooth Com 1,7m e Controle Remoto",
+"link": "https://meli.la/2b4c5GK",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_758485-MLA120410906575_102026-O.webp",
+"desconto": 74,
+"em": "2026-12-20T11:01:23"
+},
+{
 "titulo": "Kit 5 Saco A Vácuo 40cmx60cm Com Bomba Organizador De Roupas Ideal Para Viagem Casa Mala Otimização De Espaço",
 "link": "https://meli.la/1TxWjF3",
 "categoria": "Casa",
