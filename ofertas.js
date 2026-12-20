@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Estação de Musculação Banco de Supino Gallant Elite X (GBS1H03A-PT)",
+"link": "https://s.shopee.com.br/6AnU1FJMFJ",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrhtd3rd04jm1a",
+"desconto": 27,
+"em": "2026-12-20T17:28:38"
+},
+{
 "titulo": "Body Feminino Alça Bicolor Com Bojo Elegância No Dia Dia",
 "link": "https://meli.la/1nEvyHv",
 "categoria": "Roupas femininas",
