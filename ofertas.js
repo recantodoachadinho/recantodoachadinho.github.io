@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "20/30/50 Nécessaire Bolsinha Transparente Prova Da Agua Viagem Necessaire Estojos Transparente",
+"link": "https://s.shopee.com.br/5VXnekhApG",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825an-mtx6fuubin0j3d",
+"desconto": 70,
+"em": "2026-12-21T14:01:15"
+},
+{
 "titulo": "Mouse Sem Fio Mini 2.4GHz Silencioso Ambidestro Óptico Compacto Usb Para Notebook Pc Home Office Preto 3Tech",
 "link": "https://meli.la/16y8HWJ",
 "categoria": "Informática",
