@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mouse Sem Fio Mini 2.4GHz Silencioso Ambidestro Óptico Compacto Usb Para Notebook Pc Home Office Preto 3Tech",
+"link": "https://meli.la/16y8HWJ",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_640733-MLA119184472208_112026-O.webp",
+"desconto": 66,
+"em": "2026-12-21T13:51:38"
+},
+{
 "titulo": "Máscara Capilar Disciplinante Xapadinha 450g Lola From Rio",
 "link": "https://meli.la/2N55Ve2",
 "categoria": "Cosméticos",
