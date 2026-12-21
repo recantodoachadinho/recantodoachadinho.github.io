@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "KIT 2 Regatas Masculinas DryFit Lisa Clássica Dryfitness Regatas P/Academia Masculina Confortável",
+"link": "https://s.shopee.com.br/70MebaaPnW",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2qsw1i4agwef",
+"desconto": 42,
+"em": "2026-12-21T20:03:15"
+},
+{
 "titulo": "Teclado Mecânico Sem Fio Com Tela, Tri-Mode Bt5.0/2.4 G/Usb-C, Rgb Teclado Gamer Hot Swap Com Personalizável E Anti Ghosting, Teclado Switch Vermelho Wireless Para Jogos/Pc/Mac/Linux, Preto",
 "link": "https://meli.la/1Km8oFL",
 "categoria": "Informática",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261m-mk7fvlizk7wke9",
 "desconto": "",
 "em": "2026-12-10T12:05:20"
-},
-{
-"titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Hair 110V/220V+Volts Alisadora Profissional de Cabel",
-"link": "https://s.shopee.com.br/6fjWMI1CIB",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
-"desconto": "",
-"em": "2026-12-10T11:55:19"
 }
 ];
