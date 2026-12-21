@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
+"link": "https://meli.la/2WxdGFn",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-O-short-saia-academia-feminino-cintura-alta-legging-fitness.webp",
+"desconto": 62,
+"em": "2026-12-21T11:50:22"
+},
+{
 "titulo": "Fralda Descartável Turma Da Mônica 28 unidades tamanho Médio",
 "link": "https://meli.la/1nVoNUX",
 "categoria": "Mercado",
