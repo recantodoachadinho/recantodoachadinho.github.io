@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Montessori Busy Board Brinquedos Sensorial Maleta Educativa Brinquedo Para Educação Infantil",
+"link": "https://s.shopee.com.br/6q3AslNHUo",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-ms5dregkuadje7",
+"desconto": 73,
+"em": "2026-12-21T12:18:15"
+},
+{
 "titulo": "Fone De Ouvido Com Fio Compatível Com iPhone Microfone Integrado, Controle De Volume, Som Estéreo Hd, Design Confortável, Ideal Para Chamadas, Música E Vídeos, Branco Eletric Teck",
 "link": "https://meli.la/2trkznT",
 "categoria": "Celular",
