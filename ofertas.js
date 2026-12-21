@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Teclado Mecânico Sem Fio Com Tela, Tri-Mode Bt5.0/2.4 G/Usb-C, Rgb Teclado Gamer Hot Swap Com Personalizável E Anti Ghosting, Teclado Switch Vermelho Wireless Para Jogos/Pc/Mac/Linux, Preto",
+"link": "https://meli.la/1Km8oFL",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_741487-MLA120674919404_112026-O.webp",
+"desconto": 52,
+"em": "2026-12-21T19:23:16"
+},
+{
 "titulo": "Kit 5 Calcinha Básica Conforto Lateral Tanga Feminina Calcinha Estampada Calcinha Adulto Confortável",
 "link": "https://s.shopee.com.br/30qPWuwvRh",
 "categoria": "Roupas femininas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
 "desconto": "",
 "em": "2026-12-10T11:55:19"
-},
-{
-"titulo": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
-"link": "https://s.shopee.com.br/3VmTP2QXgu",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfrq33pidnuycd",
-"desconto": "",
-"em": "2026-12-10T11:15:33"
 }
 ];
