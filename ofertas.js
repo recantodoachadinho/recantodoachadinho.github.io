@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Parafusadeira Furadeira De Impacto 21v 3 Em 1 2 Baterias Amarelo 60HZ Sem escovas Motor brushless",
+"link": "https://meli.la/33G2xSd",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_703410-MLA120215750319_102026-O.webp",
+"desconto": 71,
+"em": "2026-12-21T16:56:24"
+},
+{
 "titulo": "Comedouro De Sementes Para Calopsitas Automatico Fim Sujeira",
 "link": "https://meli.la/2F5Qz8g",
 "categoria": "Petshop",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mlix50f8o1z94f",
 "desconto": "",
 "em": "2026-12-10T10:05:18"
-},
-{
-"titulo": "Ventilador de Mesa Arno Ultra Silence Force Bluetooth VDBT",
-"link": "https://meli.la/1GdhxaU",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_648907-MLA118752389118_102026-V.webp",
-"desconto": "",
-"em": "2026-12-10T09:50:17"
 }
 ];
