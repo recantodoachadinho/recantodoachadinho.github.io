@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
+"link": "https://meli.la/1UfiLTC",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_682514-MLA109160110978_042026-O.webp",
+"desconto": 51,
+"em": "2026-12-21T20:25:14"
+},
+{
 "titulo": "KIT 2 Regatas Masculinas DryFit Lisa Clássica Dryfitness Regatas P/Academia Masculina Confortável",
 "link": "https://s.shopee.com.br/70MebaaPnW",
 "categoria": "Roupas masculinas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680341-MLA118784298481_102026-V.webp",
 "desconto": "",
 "em": "2026-12-10T12:40:33"
-},
-{
-"titulo": "Camiseta Los Angeles, Camiseta casual, Camiseta com estampa, Camiseta Moderna, Camisa Los Angeles",
-"link": "https://s.shopee.com.br/2gDMPWopQ4",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261m-mk7fvlizk7wke9",
-"desconto": "",
-"em": "2026-12-10T12:05:20"
 }
 ];
