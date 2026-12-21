@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Retinol Base Líquida 35ml - Payot - Média Cobertura",
+"link": "https://meli.la/1QyH7E6",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_738753-MLB96638947045_102025-O-retinol-base-liquida-35ml-payot-media-cobertura.webp",
+"desconto": 47,
+"em": "2026-12-21T08:28:17"
+},
+{
 "titulo": "Auxiliar Partida Bateria Portátil  Compressor De Ar 150psi",
 "link": "https://meli.la/2ooVa5i",
 "categoria": "Ferramentas",
