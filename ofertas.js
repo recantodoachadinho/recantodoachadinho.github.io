@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Coqueteleira Shakeira Academia Whey 500ml Zelvi Com Esfera Misturadora De Metal Tampa Flip E Alça Livre De BPA Cor Cinza",
+"link": "https://meli.la/1H9yYUg",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_986692-MLA120960406965_112026-O.webp",
+"desconto": 77,
+"em": "2026-12-21T12:34:20"
+},
+{
 "titulo": "Pulseira Masculina Veneziana Fininha Aço Inox 316l Prata",
 "link": "https://meli.la/1KMXKPN",
 "categoria": "Acessórios de moda",
