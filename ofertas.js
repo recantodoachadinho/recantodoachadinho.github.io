@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Webcam Full HD 1080p com Microfone Embutido - Widescreen USB, Ideal para Videoconferências e Chamadas Online",
+"link": "https://s.shopee.com.br/5Aux9yE1wc",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mn47z848zcw1dd",
+"desconto": 74,
+"em": "2026-12-21T17:51:16"
+},
+{
 "titulo": "Parafusadeira Furadeira De Impacto 21v 3 Em 1 2 Baterias Amarelo 60HZ Sem escovas Motor brushless",
 "link": "https://meli.la/33G2xSd",
 "categoria": "Ferramentas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1",
 "desconto": "",
 "em": "2026-12-10T10:40:18"
-},
-{
-"titulo": "INOVA Massageador Elétrica Profissional Muscular De Tecido Profund Massagem Massageador Corporal Fisioterapia",
-"link": "https://s.shopee.com.br/5VXXmeBfzB",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mlix50f8o1z94f",
-"desconto": "",
-"em": "2026-12-10T10:05:18"
 }
 ];
