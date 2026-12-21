@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fralda Descartável Turma Da Mônica 28 unidades tamanho Médio",
+"link": "https://meli.la/1nVoNUX",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_976840-MLA111387898149_052026-O.webp",
+"desconto": 38,
+"em": "2026-12-21T11:01:18"
+},
+{
 "titulo": "Antipulgas Para Cães Simparic 20mg De 5,1-10kg 1 Comprimido",
 "link": "https://s.shopee.com.br/BWHZQT9hP",
 "categoria": "Petshop",
