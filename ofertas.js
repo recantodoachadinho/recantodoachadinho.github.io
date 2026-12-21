@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Garrafa De Água Bebedouro Pet Portátil Cachorro Gato 285 Ml",
+"link": "https://meli.la/2wGS8d3",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_710990-MLB115860537310_092026-O-garrafa-de-agua-bebedouro-pet-portatil-cachorro-gato-285-ml.webp",
+"desconto": 75,
+"em": "2026-12-21T09:12:17"
+},
+{
 "titulo": "Retinol Base Líquida 35ml - Payot - Média Cobertura",
 "link": "https://meli.la/1QyH7E6",
 "categoria": "Cosméticos",
