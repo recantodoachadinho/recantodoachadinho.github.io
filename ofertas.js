@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Trena De Aço Com Trava E Alça 7.5m * 25mm / 5m * 25mm Durável - W",
+"link": "https://s.shopee.com.br/6L6uoaJSmW",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-munvfszdxm9s9a",
+"desconto": 47,
+"em": "2026-12-21T14:28:16"
+},
+{
 "titulo": "20/30/50 Nécessaire Bolsinha Transparente Prova Da Agua Viagem Necessaire Estojos Transparente",
 "link": "https://s.shopee.com.br/5VXnekhApG",
 "categoria": "Acessórios de moda",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6yc7ljfp9j88",
 "desconto": "",
 "em": "2026-12-10T08:45:13"
-},
-{
-"titulo": "WATERSY Garrafa térmica em aço inoxidável 304 500ml Academia Garrafa térmica Copo de água Aço Inox Garrafa Portátil",
-"link": "https://s.shopee.com.br/6q2vMyrlBf",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvfqe22ocnwjbe",
-"desconto": "",
-"em": "2026-12-10T08:10:24"
 }
 ];
