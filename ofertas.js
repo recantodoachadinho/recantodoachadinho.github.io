@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "KIT Terapia Capilar 3 ÓLEOS Cronograma Óleo de Coco + Ricino + Alecrim 60ml Tratamento Capilar",
+"link": "https://s.shopee.com.br/gSWXSApzt",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mt72em8s67lxc7",
+"desconto": 75,
+"em": "2026-12-21T09:23:17"
+},
+{
 "titulo": "Garrafa De Água Bebedouro Pet Portátil Cachorro Gato 285 Ml",
 "link": "https://meli.la/2wGS8d3",
 "categoria": "Petshop",
