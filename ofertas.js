@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 10 Cuecas Boxer Microfibra Sem Costura Kit Cueca Box Premium Adulto Cueca Masculina Usee Brasil",
+"link": "https://s.shopee.com.br/907istUNle",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mwbpqd5ibhmq78",
+"desconto": 56,
+"em": "2026-12-21T14:51:15"
+},
+{
 "titulo": "Trena De Aço Com Trava E Alça 7.5m * 25mm / 5m * 25mm Durável - W",
 "link": "https://s.shopee.com.br/6L6uoaJSmW",
 "categoria": "Ferramentas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muryju64qqdc2f",
 "desconto": "",
 "em": "2026-12-10T09:20:12"
-},
-{
-"titulo": "Cortina Box Banheiro - Cortina Box - Cortina de Box -Cortina para Box",
-"link": "https://s.shopee.com.br/9pgWwTPDId",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6yc7ljfp9j88",
-"desconto": "",
-"em": "2026-12-10T08:45:13"
 }
 ];
