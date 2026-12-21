@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 5 Calcinha Básica Conforto Lateral Tanga Feminina Calcinha Estampada Calcinha Adulto Confortável",
+"link": "https://s.shopee.com.br/30qPWuwvRh",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m15zw67nngj7d8",
+"desconto": 66,
+"em": "2026-12-21T19:09:22"
+},
+{
 "titulo": "Webcam Full HD 1080p com Microfone Embutido - Widescreen USB, Ideal para Videoconferências e Chamadas Online",
 "link": "https://s.shopee.com.br/5Aux9yE1wc",
 "categoria": "Informática",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfrq33pidnuycd",
 "desconto": "",
 "em": "2026-12-10T11:15:33"
-},
-{
-"titulo": "GOKOCO secador de cabelo de alta velocidade secador de cabelo de íon negativo secador de cabelo profissional cuidado de",
-"link": "https://s.shopee.com.br/2gDMPTYmlU",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1",
-"desconto": "",
-"em": "2026-12-10T10:40:18"
 }
 ];
