@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Comedouro De Sementes Para Calopsitas Automatico Fim Sujeira",
+"link": "https://meli.la/2F5Qz8g",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_833468-MLB118502797585_092026-O-comedouro-de-sementes-para-calopsitas-automatico-fim-sujeira.webp",
+"desconto": 50,
+"em": "2026-12-21T16:45:31"
+},
+{
 "titulo": "Kit 10 Cuecas Boxer Microfibra Sem Costura Kit Cueca Box Premium Adulto Cueca Masculina Usee Brasil",
 "link": "https://s.shopee.com.br/907istUNle",
 "categoria": "Roupas masculinas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_648907-MLA118752389118_102026-V.webp",
 "desconto": "",
 "em": "2026-12-10T09:50:17"
-},
-{
-"titulo": "Potes Herméticos Porta Mantimentos Pote Hermético Vidro MODELOS DIVERSOS Porta Temperos Cozinha",
-"link": "https://s.shopee.com.br/6AnEaLAYPJ",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muryju64qqdc2f",
-"desconto": "",
-"em": "2026-12-10T09:20:12"
 }
 ];
