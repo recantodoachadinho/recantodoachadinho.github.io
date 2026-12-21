@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Antipulgas Para Cães Simparic 20mg De 5,1-10kg 1 Comprimido",
+"link": "https://s.shopee.com.br/BWHZQT9hP",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhj2vh9s15vl6c",
+"desconto": 45,
+"em": "2026-12-21T10:36:16"
+},
+{
 "titulo": "KIT Terapia Capilar 3 ÓLEOS Cronograma Óleo de Coco + Ricino + Alecrim 60ml Tratamento Capilar",
 "link": "https://s.shopee.com.br/gSWXSApzt",
 "categoria": "Cosméticos",
