@@ -1,5 +1,21 @@
 window.OFERTAS = [
 {
+"titulo": "Máscara Capilar Disciplinante Xapadinha 450g Lola From Rio",
+"link": "https://meli.la/2N55Ve2",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_621255-MLA99936655879_112025-O.webp",
+"desconto": 55,
+"em": "2026-12-21T13:05:28"
+},
+{
+"titulo": "Short De Corrida Masculino Tactel Esportivo Básico Elastano Short Masculino Academia Lycra Verão",
+"link": "https://s.shopee.com.br/7AfyUFkfsF",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb5eeq2i8u7t87",
+"desconto": 53,
+"em": "2026-12-21T12:58:48"
+},
+{
 "titulo": "Coqueteleira Shakeira Academia Whey 500ml Zelvi Com Esfera Misturadora De Metal Tampa Flip E Alça Livre De BPA Cor Cinza",
 "link": "https://meli.la/1H9yYUg",
 "categoria": "Fitness",
