@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pulseira Masculina Veneziana Fininha Aço Inox 316l Prata",
+"link": "https://meli.la/1KMXKPN",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_939539-MLB92506295015_092025-O-pulseira-masculina-veneziana-fininha-aco-inox-316l-prata.webp",
+"desconto": 63,
+"em": "2026-12-21T12:26:18"
+},
+{
 "titulo": "Montessori Busy Board Brinquedos Sensorial Maleta Educativa Brinquedo Para Educação Infantil",
 "link": "https://s.shopee.com.br/6q3AslNHUo",
 "categoria": "Kids",
