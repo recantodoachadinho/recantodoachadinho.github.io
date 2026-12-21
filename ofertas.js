@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fone De Ouvido Com Fio Compatível Com iPhone Microfone Integrado, Controle De Volume, Som Estéreo Hd, Design Confortável, Ideal Para Chamadas, Música E Vídeos, Branco Eletric Teck",
+"link": "https://meli.la/2trkznT",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_652171-MLA113618691391_062026-O.webp",
+"desconto": 54,
+"em": "2026-12-21T12:13:29"
+},
+{
 "titulo": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
 "link": "https://meli.la/2WxdGFn",
 "categoria": "Roupas femininas",
