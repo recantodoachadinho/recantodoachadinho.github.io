@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Auxiliar Partida Bateria Portátil  Compressor De Ar 150psi",
+"link": "https://meli.la/2ooVa5i",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_972170-MLB115726470860_092026-O-auxiliar-partida-bateria-portatil--compressor-de-ar-150psi.webp",
+"desconto": 62,
+"em": "2026-12-21T08:20:23"
+},
+{
 "titulo": "Macarrão Italiano Rigatoni Grano Duro Don Ravello 500gr",
 "link": "https://meli.la/125FpTa",
 "categoria": "Mercado",
