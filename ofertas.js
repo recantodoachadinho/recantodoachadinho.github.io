@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sutiã Olimpo Bourbon Demillus Taça Dupla Sem Bojo E Sem Aro",
+"link": "https://meli.la/339KK6u",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_655957-MLB119796031636_112026-O-sutia-olimpo-bourbon-demillus-taca-dupla-sem-bojo-e-sem-aro.webp",
+"desconto": 68,
+"em": "2026-12-22T09:34:32"
+},
+{
 "titulo": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
 "link": "https://meli.la/1UfiLTC",
 "categoria": "Casa",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtr0gqmo8poh37",
 "desconto": "",
 "em": "2026-12-10T13:00:46"
-},
-{
-"titulo": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6  E À Prova D'água Preto Liso",
-"link": "https://meli.la/2FnSdE8",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680341-MLA118784298481_102026-V.webp",
-"desconto": "",
-"em": "2026-12-10T12:40:33"
 }
 ];
