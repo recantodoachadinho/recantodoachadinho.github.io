@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mala de Viagem Bordo 10 kg Pequena Bagagem de Mão Mala de Rodinha para Avião Viagem Resistente ABS",
+"link": "https://s.shopee.com.br/3B9qswqcbh",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mv6arl1koxkzdf",
+"desconto": 20,
+"em": "2026-12-22T12:59:52"
+},
+{
 "titulo": "MousePad Grande Rosa Desk Pad Couro Gamer Office",
 "link": "https://s.shopee.com.br/2BHP2jr8Dk",
 "categoria": "Informática",
@@ -2795,14 +2803,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_825901-MLA110283929053_042026-V.webp",
 "desconto": "",
 "em": "2026-12-11T09:40:20"
-},
-{
-"titulo": "Escorredor de Louças 12 Pratos Cozinha Plástico Preto Escorredor Louça Copos Talheres",
-"link": "https://s.shopee.com.br/9fN7nYG4YF",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m28rqkc6i06p45",
-"desconto": "",
-"em": "2026-12-11T09:30:46"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
