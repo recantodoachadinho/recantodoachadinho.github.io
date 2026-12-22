@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Jimo MATA MOFO Desinfetante Uso Geral Spray 300ml",
+"link": "https://s.shopee.com.br/1CvapQWBe",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mq84bvkybegz86",
+"desconto": 31,
+"em": "2026-12-22T11:58:23"
+},
+{
+"titulo": "Bicicleta Infantil Aro 20 TK3 Flip Fire Preto com Banco de Mobilete Freio V-Brake",
+"link": "https://magazineluiza.onelink.me/589508454/lvofwxa3",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bicicleta-infantil-aro-20-tk3-flip-fire-preto-com-banco-de-mobilete-freio-v-brake/magazineluiza/238292000/52e925cfad8823f7f7da209dff281cb4.jpg",
+"desconto": 61,
+"em": "2026-12-22T11:54",
+"nova": true
+},
+{
+"titulo": "Chinelo Slide Infantil Masculino Molekinho 2417.100 - Chumbo - 29/30",
+"link": "https://magazineluiza.onelink.me/589508454/aba27u50",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/chinelo-slide-infantil-masculino-molekinho-2417-100-chumbo-29-30/sarahcalcados/207677/9dc57357a01bfaf9ca27c321632eba83.jpeg",
+"desconto": 43,
+"em": "2026-12-22T11:54",
+"nova": true
+},
+{
+"titulo": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
+"link": "https://meli.la/1aHbryh",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_820427-MLA124290231767_122026-O.webp",
+"desconto": 53,
+"em": "2026-12-22T11:53",
+"nova": true
+},
+{
+"titulo": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
+"link": "https://meli.la/1fdoHbk",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
+"desconto": 63,
+"em": "2026-12-22T11:52",
+"nova": true
+},
+{
+"titulo": "Coleira Antiparasitário Para Pulgas Msd Scalibor 48cm Unidade",
+"link": "https://meli.la/2UDrHei",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_870187-MLA114452604619_072026-O.webp",
+"desconto": 49,
+"em": "2026-12-22T11:51",
+"nova": true
+},
+{
 "titulo": "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition",
 "link": "https://s.shopee.com.br/2BHQAkOHkN",
 "categoria": "Fitness",
@@ -2750,14 +2803,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_901093-MLA106749574534_022026-V.webp",
 "desconto": "",
 "em": "2026-12-10T16:50:17"
-},
-{
-"titulo": "SPOETRY M16 Fone de ouvido Bluetooth Fone de ouvido sem fio Fone de ouvido Bluetooth com redução de ruído estéreo",
-"link": "https://s.shopee.com.br/4LLaJoWTMd",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwmirfsy483n54",
-"desconto": "",
-"em": "2026-12-10T16:35:44"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
