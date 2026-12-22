@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Caixa de Transporte Pet Cachorro Gato Coelho Roedores Aves Filhotes Viagem e Passeio",
+"link": "https://s.shopee.com.br/9V3zJL97zl",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82632-mk77bnepzabo34",
+"desconto": 39,
+"em": "2026-12-22T12:20:23"
+},
+{
 "titulo": "Jimo MATA MOFO Desinfetante Uso Geral Spray 300ml",
 "link": "https://s.shopee.com.br/1CvapQWBe",
 "categoria": "Mercado",
@@ -2795,14 +2803,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-munn9dm2khkz24",
 "desconto": "",
 "em": "2026-12-10T17:20:16"
-},
-{
-"titulo": "Fones De Ouvido Usb-c Tipo C Intra Auricular Com Microfone Borracha De Silicone Para Isolamento De Ruído Som Estéreo Alta Qualidade Compatível Com iPhone 15 16 17 Android Xiaomi Premium Eletrick Teck",
-"link": "https://meli.la/1tx1d1W",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_901093-MLA106749574534_022026-V.webp",
-"desconto": "",
-"em": "2026-12-10T16:50:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
