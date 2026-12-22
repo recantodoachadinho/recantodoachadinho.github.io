@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Pelicula de vidro 3D + Película Câmera traseira + pelicula traseira iPhone todos iphone 11 a 17",
+"link": "https://s.shopee.com.br/9pgmsv8tee",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7raue-mb1oscmu7hcg31",
+"desconto": 50,
+"em": "2026-12-22T15:24:32"
+},
+{
+"titulo": "Cadeira Gamer Wells Preta Healer",
+"link": "https://meli.la/2GEk3yV",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_859282-MLA105409191484_012026-O.webp",
+"desconto": 41,
+"em": "2026-12-22T15:05",
+"nova": true
+},
+{
 "titulo": "Conjunto Menina Infantil Conjunto Alfaiataria Feminino Conjunto infantil menina Colete 4 ao 12",
 "link": "https://s.shopee.com.br/2BHJvRiPps",
 "categoria": "Kids",
@@ -2822,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_955210-MLA108585030461_032026-V.webp",
 "desconto": "",
 "em": "2026-12-11T10:45:38"
-},
-{
-"titulo": "Escova Alisadora  Secador, Prancha Alisadora e Modelador de Cachos Bivolt Anion Hair Pro 3 em 1",
-"link": "https://s.shopee.com.br/AUwEvKmbW4",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lm4we6bothd7e3",
-"desconto": "",
-"em": "2026-12-11T10:10:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
