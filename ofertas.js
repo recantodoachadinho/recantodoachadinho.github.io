@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Conjunto Menina Infantil Conjunto Alfaiataria Feminino Conjunto infantil menina Colete 4 ao 12",
+"link": "https://s.shopee.com.br/2BHJvRiPps",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muwavgfpcjr5e4",
+"desconto": 47,
+"em": "2026-12-22T15:02:30"
+},
+{
 "titulo": "Roteador Huawei AX3S Wi-Fi 6 de Banda Dupla e 3 Gbps Preto",
 "link": "https://meli.la/2aiBnS9",
 "categoria": "Informática",
@@ -2822,14 +2830,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lm4we6bothd7e3",
 "desconto": "",
 "em": "2026-12-11T10:10:16"
-},
-{
-"titulo": "Cafeteira Espresso Lov Automática Vermelha 3 Corações Vermelho",
-"link": "https://meli.la/2eS3QyU",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_666032-MLA122817215123_112026-V.webp",
-"desconto": "",
-"em": "2026-12-11T10:00:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
