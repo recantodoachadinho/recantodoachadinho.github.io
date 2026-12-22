@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Biscoito Choco Biscuit Ao Leite Nestlé 78g",
+"link": "https://magazineluiza.onelink.me/589508454/j3annk92",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-choco-biscuit-ao-leite-nestle-78g/marsilatacadista/1301373/9e46a44502351544e88c927b5ab0ca47.jpeg",
+"desconto": 60,
+"em": "2026-12-22T18:17:34"
+},
+{
 "titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
 "link": "https://meli.la/12cisKv",
 "categoria": "Ferramentas",
@@ -350,15 +358,6 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_878925-MLA121532297759_112026-O.webp",
 "desconto": 24,
-"em": "2026-12-22T10:52",
-"nova": true
-},
-{
-"titulo": "Biscoito Choco Biscuit Ao Leite Nestlé 78g",
-"link": "https://magazineluiza.onelink.me/589508454/j3annk92",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-choco-biscuit-ao-leite-nestle-78g/marsilatacadista/1301373/9e46a44502351544e88c927b5ab0ca47.jpeg",
-"desconto": 60,
 "em": "2026-12-22T10:52",
 "nova": true
 },
@@ -2840,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-820oj-mnk3nh9vuubk40",
 "desconto": "",
 "em": "2026-12-11T13:20:37"
-},
-{
-"titulo": "Mochila jiesipote-9242 À Prova D'água Reforçada Expansível Cor Preto",
-"link": "https://meli.la/17rdenE",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_974980-MLA112776013576_062026-V.webp",
-"desconto": "",
-"em": "2026-12-11T12:50:52"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
