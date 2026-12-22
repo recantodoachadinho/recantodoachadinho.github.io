@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mousse Demaquilante Facial Sabonete de Limpeza Com Aplicador Face Beautiful 150ml",
+"link": "https://s.shopee.com.br/W9CBigx8e",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq4q537vkilbf8",
+"desconto": 52,
+"em": "2026-12-22T12:31:16"
+},
+{
 "titulo": "Caixa de Transporte Pet Cachorro Gato Coelho Roedores Aves Filhotes Viagem e Passeio",
 "link": "https://s.shopee.com.br/9V3zJL97zl",
 "categoria": "Petshop",
@@ -2795,14 +2803,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_693659-MLA113618776783_062026-V.webp",
 "desconto": "",
 "em": "2026-12-10T17:50:17"
-},
-{
-"titulo": "Kit Carregador De Pilhas AA/AAA/Bateria 9v Recarregáveis",
-"link": "https://s.shopee.com.br/1W1P1ceks3",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-munn9dm2khkz24",
-"desconto": "",
-"em": "2026-12-10T17:20:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
