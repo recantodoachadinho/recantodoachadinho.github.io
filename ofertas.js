@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
+"link": "https://magazineluiza.onelink.me/589508454/1gvjtscs",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
+"desconto": 11,
+"em": "2026-12-22T20:05",
+"nova": true
+},
+{
+"titulo": "Batom Retro Matte MAC",
+"link": "https://magazineluiza.onelink.me/589508454/52cxuzuk",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/batom-retro-matte-mac/epocacosmeticos-integra/39889/8367d0aa5f50005965d364e0644aefbd.jpeg",
+"desconto": 26,
+"em": "2026-12-22T20:05",
+"nova": true
+},
+{
 "titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
 "link": "https://magazineluiza.onelink.me/589508454/nh6um138",
 "categoria": "Cosméticos",
