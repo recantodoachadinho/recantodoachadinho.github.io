@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ultra Band Faixa elástica intensidade Forte Treino em Casa",
+"link": "https://magazineluiza.onelink.me/589508454/8o5wx9zk",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/ultra-band-faixa-elastica-intensidade-forte-treino-em-casa/keersports2/16051162118/a1c4247cdd5f2f00cd83337e2e2ee9cd.jpeg",
+"desconto": 55,
+"em": "2026-12-22T16:29:55"
+},
+{
 "titulo": "Serra Tico Tico 780W, Serra Tico Tico Profissional 3800rpm,Com Base Ajustável6 Velocidades para Madeira e Metal",
 "link": "https://s.shopee.com.br/8Ks0cqAU1r",
 "categoria": "Ferramentas",
@@ -521,15 +529,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/pulseira-masculina-grumet-lacraia-5mm-folheada-a-ouro-18k-amir-joias/amirjoias/pulac5mmou/517a0866e6a3318dda5ac1e636930795.jpeg",
 "desconto": 41,
 "em": "2026-12-22T09:14",
-"nova": true
-},
-{
-"titulo": "Ultra Band Faixa elástica intensidade Forte Treino em Casa",
-"link": "https://magazineluiza.onelink.me/589508454/8o5wx9zk",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/ultra-band-faixa-elastica-intensidade-forte-treino-em-casa/keersports2/16051162118/a1c4247cdd5f2f00cd83337e2e2ee9cd.jpeg",
-"desconto": 55,
-"em": "2026-12-22T09:13",
 "nova": true
 },
 {
@@ -2831,14 +2830,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf0m8f0gmhvo60",
 "desconto": "",
 "em": "2026-12-11T11:35:16"
-},
-{
-"titulo": "Base Líquida Bruna Tavares Bt Skin - 21 Tons",
-"link": "https://meli.la/1hA11WB",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_865789-MLB121844931909_112026-V-base-liquida-bruna-tavares-bt-skin-21-tons.webp",
-"desconto": "",
-"em": "2026-12-11T11:10:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
