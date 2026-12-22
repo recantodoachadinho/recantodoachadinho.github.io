@@ -1,5 +1,40 @@
 window.OFERTAS = [
 {
+"titulo": "Roteador Huawei AX3S Wi-Fi 6 de Banda Dupla e 3 Gbps Preto",
+"link": "https://meli.la/2aiBnS9",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_849310-MLA95740337144_102025-O.webp",
+"desconto": 68,
+"em": "2026-12-22T14:19:15"
+},
+{
+"titulo": "Pacote De Macarrão com Ovos Penne Rigate 500g Barilla",
+"link": "https://meli.la/2uN8uq7",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_735581-MLA99444391700_112025-O.webp",
+"desconto": 66,
+"em": "2026-12-22T14:06",
+"nova": true
+},
+{
+"titulo": "Kettlebell 10kg Pintado Treino Funcional Em Casa Cor Preto",
+"link": "https://meli.la/1QHapbi",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_982657-MLB113098257373_062026-O-kettlebell-10kg-pintado-treino-funcional-em-casa-cor-preto.webp",
+"desconto": 15,
+"em": "2026-12-22T14:05",
+"nova": true
+},
+{
+"titulo": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient ECM10",
+"link": "https://meli.la/1gPuknn",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890103-MLA99508244310_112025-O.webp",
+"desconto": 31,
+"em": "2026-12-22T14:05",
+"nova": true
+},
+{
 "titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
 "link": "https://meli.la/2zqj313",
 "categoria": "Fitness",
@@ -2797,14 +2832,6 @@ window.OFERTAS = [
 "em": "2026-12-11T10:00:16"
 },
 {
-"titulo": "Varão Extensível Cortina Pia de Cozinha, Cortina Box Banheiro, Cortina de Porta Retrátil e Ajustavel-SSG2",
-"link": "https://s.shopee.com.br/30qDtLpspv",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-820nm-mnpgq4rzck5c21",
-"desconto": "",
-"em": "2026-12-11T09:55:18"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3340,15 +3367,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1HT8xPv",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_622058-MLB113942589751_062026-O-kit-12-filtros-refil-fonte-pet-bebedouro-para-bebedouro-gato.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Roteador Huawei AX3S Wi-Fi 6 de Banda Dupla e 3 Gbps Preto",
-"link": "https://meli.la/2aiBnS9",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_849310-MLA95740337144_102025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
