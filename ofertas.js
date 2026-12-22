@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Calça Balão Jeans Masculina Baggy Bag Boca Larga Streetwear",
+"link": "https://meli.la/12d9A6i",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_912084-MLB119760678792_112026-O-calca-balo-jeans-masculina-baggy-bag-boca-larga-streetwear.webp",
+"desconto": 62,
+"em": "2026-12-22T18:41:16"
+},
+{
 "titulo": "Biscoito Choco Biscuit Ao Leite Nestlé 78g",
 "link": "https://magazineluiza.onelink.me/589508454/j3annk92",
 "categoria": "Mercado",
@@ -2833,14 +2841,6 @@ window.OFERTAS = [
 "em": "2026-12-11T16:55:48"
 },
 {
-"titulo": "CHENXIAOHONG Bolsa De Ombro Feminina Bolsa Transversal Bolsa De Ombro Bolsa Feminina Grande Bag Bolsas Mochilas Casual",
-"link": "https://s.shopee.com.br/BW2kdXQ3X",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-820oj-mnk3nh9vuubk40",
-"desconto": "",
-"em": "2026-12-11T13:20:37"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3142,15 +3142,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2mJFmVt",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_604521-MLA112919538560_072026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Calça Balão Jeans Masculina Baggy Bag Boca Larga Streetwear",
-"link": "https://meli.la/12d9A6i",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_912084-MLB119760678792_112026-O-calca-balo-jeans-masculina-baggy-bag-boca-larga-streetwear.webp",
 "desconto": "",
 "em": "",
 "nova": true
