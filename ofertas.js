@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Serra Tico Tico 780W, Serra Tico Tico Profissional 3800rpm,Com Base Ajustável6 Velocidades para Madeira e Metal",
+"link": "https://s.shopee.com.br/8Ks0cqAU1r",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mucx7cwb9ywy7a",
+"desconto": 26,
+"em": "2026-12-22T15:45:44"
+},
+{
 "titulo": "Pelicula de vidro 3D + Película Câmera traseira + pelicula traseira iPhone todos iphone 11 a 17",
 "link": "https://s.shopee.com.br/9pgmsv8tee",
 "categoria": "Celular",
@@ -2831,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_865789-MLB121844931909_112026-V-base-liquida-bruna-tavares-bt-skin-21-tons.webp",
 "desconto": "",
 "em": "2026-12-11T11:10:18"
-},
-{
-"titulo": "Perfume Billion Casino Royal Paris Elysees Masculino Intense 100ml Original",
-"link": "https://meli.la/2NB6fAp",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_955210-MLA108585030461_032026-V.webp",
-"desconto": "",
-"em": "2026-12-11T10:45:38"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
