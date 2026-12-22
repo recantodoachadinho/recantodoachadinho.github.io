@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
+"link": "https://magazineluiza.onelink.me/589508454/nh6um138",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/rimel-mascara-de-cilios-super-volume-efeito-boneca-belle-angel/glowdiva/11/dfbcd65adc85363f95b96679c9906484.jpeg",
+"desconto": 40,
+"em": "2026-12-22T20:02:48"
+},
+{
 "titulo": "Areia Sanitária Viva Verde Para Gatos Limpeza Plena 4kg",
 "link": "https://magazineluiza.onelink.me/589508454/b8vtvkg8",
 "categoria": "Petshop",
@@ -488,15 +496,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-ferramentas-soquetes-encaixe-1-4-e-1-2-pol-catraca-reversivel-aco-crv-94-pecas-com-maleta-fasterr/ddmaquinas/81728/64be6178bcac06a055206a45bd87a270.jpeg",
 "desconto": 34,
 "em": "2026-12-22T09:54",
-"nova": true
-},
-{
-"titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
-"link": "https://magazineluiza.onelink.me/589508454/nh6um138",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/rimel-mascara-de-cilios-super-volume-efeito-boneca-belle-angel/glowdiva/11/dfbcd65adc85363f95b96679c9906484.jpeg",
-"desconto": 40,
-"em": "2026-12-22T09:52",
 "nova": true
 },
 {
@@ -2840,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_828955-MLU75239497013_032024-V.webp",
 "desconto": "",
 "em": "2026-12-12T11:05:56"
-},
-{
-"titulo": "Fone De Ouvido Bluetooth Sem Fio Wireless Tws Antirruído Tipo Gancho Esportivo Academia Bike Ciclismo Corrida Compatível IOS iPhone Android Samsumg Xiaomi Motorola Preto Hardline",
-"link": "https://meli.la/1tr6J4a",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
-"desconto": "",
-"em": "2026-12-11T18:40:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
