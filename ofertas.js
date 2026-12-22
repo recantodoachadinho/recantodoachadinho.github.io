@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bermuda Masculina Brim Sarja Short Masculino Cargo Plus Size Com Bolso Bermuda Casual Esportiva",
+"link": "https://s.shopee.com.br/A009rhuIN2",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-moxde435wl5226",
+"desconto": 45,
+"em": "2026-12-22T17:28:07"
+},
+{
 "titulo": "Mini Soprador Ar Turbo Portátil Potente Recarregável Limpeza",
 "link": "https://meli.la/1zauvFj",
 "categoria": "Ferramentas",
@@ -2831,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_974980-MLA112776013576_062026-V.webp",
 "desconto": "",
 "em": "2026-12-11T12:50:52"
-},
-{
-"titulo": "POEDAGAR Relógio Masculino de Luxo Relógio de Ouro de Aço Inoxidável para Homens Relógios de Pulso de Quartzo Luminosos À Prova D 'Água Data Relógios Masculinos Original de Alta Qualidade Relógio Masculino",
-"link": "https://s.shopee.com.br/8AYIxhJxKW",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lu7n69hjs8zo57",
-"desconto": "",
-"em": "2026-12-11T12:15:46"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
