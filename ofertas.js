@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
+"link": "https://meli.la/12cisKv",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_703943-MLA118826651754_102026-O.webp",
+"desconto": 34,
+"em": "2026-12-22T18:05",
+"nova": true
+},
+{
 "titulo": "Bermuda Masculina Brim Sarja Short Masculino Cargo Plus Size Com Bolso Bermuda Casual Esportiva",
 "link": "https://s.shopee.com.br/A009rhuIN2",
 "categoria": "Roupas masculinas",
