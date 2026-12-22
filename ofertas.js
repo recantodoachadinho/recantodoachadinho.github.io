@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "MousePad Grande Rosa Desk Pad Couro Gamer Office",
+"link": "https://s.shopee.com.br/2BHP2jr8Dk",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82602-mmdcdzfop4oy2e",
+"desconto": 50,
+"em": "2026-12-22T12:52:43"
+},
+{
 "titulo": "Mousse Demaquilante Facial Sabonete de Limpeza Com Aplicador Face Beautiful 150ml",
 "link": "https://s.shopee.com.br/W9CBigx8e",
 "categoria": "Cosméticos",
@@ -2795,14 +2803,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m28rqkc6i06p45",
 "desconto": "",
 "em": "2026-12-11T09:30:46"
-},
-{
-"titulo": "Fones De Ouvido Usb-c Tipo C Com Microfone Integrado Som Estéreo Alta Qualidade Controle Chamadas Compatível Com iPhone 15 16 17 18 Android Samsung Xiaomi Motorola PLUG & PLAY Premium Eletric Teck",
-"link": "https://meli.la/1bUSz8B",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_693659-MLA113618776783_062026-V.webp",
-"desconto": "",
-"em": "2026-12-10T17:50:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
