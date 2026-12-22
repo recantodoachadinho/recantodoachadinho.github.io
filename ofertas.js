@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Desembolador Removedor Pelos Pet Rake Escova Subpelos Cães",
+"link": "https://meli.la/2NuNAbz",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_853385-MLB51231829615_082022-O-desembolador-removedor-pelos-pet-rake-escova-subpelos-caes.webp",
+"desconto": 46,
+"em": "2026-12-22T19:00:17"
+},
+{
 "titulo": "Calça Balão Jeans Masculina Baggy Bag Boca Larga Streetwear",
 "link": "https://meli.la/12d9A6i",
 "categoria": "Roupas masculinas",
@@ -2833,14 +2841,6 @@ window.OFERTAS = [
 "em": "2026-12-11T17:30:38"
 },
 {
-"titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
-"link": "https://s.shopee.com.br/2BH5ot5rZr",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
-"desconto": "",
-"em": "2026-12-11T16:55:48"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3169,24 +3169,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2D6HGHm",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_734766-MLA121995990351_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Defenza MSD Antipulgas e Carrapatos Cães 10 a 20kg",
-"link": "https://meli.la/1ryu6gn",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_825287-MLA120240896570_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Desembolador Removedor Pelos Pet Rake Escova Subpelos Cães",
-"link": "https://meli.la/2NuNAbz",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_853385-MLB51231829615_082022-O-desembolador-removedor-pelos-pet-rake-escova-subpelos-caes.webp",
 "desconto": "",
 "em": "",
 "nova": true
