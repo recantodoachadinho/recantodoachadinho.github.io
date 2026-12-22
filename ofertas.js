@@ -1,5 +1,167 @@
 window.OFERTAS = [
 {
+"titulo": "Shorts Hering Masculino",
+"link": "https://magazineluiza.onelink.me/589508454/652gmjs5",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/shorts-hering-masculino/zattini/9nc-74lc-138-05/54937fc6db9ba1700f2505c59a9d4da4.jpeg",
+"desconto": 46,
+"em": "2026-12-22T10:59",
+"nova": true
+},
+{
+"titulo": "Smartwatch Samsung Galaxy Watch8 40mm Branco 32GB Bluetooth",
+"link": "https://magazineluiza.onelink.me/589508454/1eo30vba",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartwatch-samsung-galaxy-watch8-40mm-branco-32gb-bluetooth/magazineluiza/240352800/af35d93b12c827445aa28ae4a6b3f186.jpg",
+"desconto": 64,
+"em": "2026-12-22T10:59",
+"nova": true
+},
+{
+"titulo": "Relógio Smartwatch W10 Mini Pro 42mm Feminino Masculino Tela Amoled Responde Mensagens 1GB Memória - Microwear",
+"link": "https://magazineluiza.onelink.me/589508454/2jagn52t",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/relogio-smartwatch-w10-mini-pro-42mm-feminino-masculino-tela-amoled-responde-mensagens-1gb-memoria-microwear/magazineej/sw034preto/7be546e1bbd19f8782ad98796f13d1e1.jpeg",
+"desconto": 58,
+"em": "2026-12-22T10:59",
+"nova": true
+},
+{
+"titulo": "Calça Cargo Masculina Sarja Larga Streetwear Militar Tática Bolsos Laterais Baggy Casual Skatista - Nobrand",
+"link": "https://magazineluiza.onelink.me/589508454/g9evd3gk",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/calca-cargo-masculina-sarja-larga-streetwear-militar-tatica-bolsos-laterais-baggy-casual-skatista-nobrand/primestaroficial/cargobegep/452ff2f18306c268b37f18bce1aed979.jpeg",
+"desconto": 55,
+"em": "2026-12-22T10:58",
+"nova": true
+},
+{
+"titulo": "Areia Higiênica Granulado Para Gatos 4kg Mandioca + Minerais Controle De Odores Alta Absorção Econômica Biodegradável Não Suja Patinhas Rende Mais Banheiro Sanitário Pet Super Premium",
+"link": "https://meli.la/1f3PnVG",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_632907-MLA115701618116_092026-O.webp",
+"desconto": 51,
+"em": "2026-12-22T10:57",
+"nova": true
+},
+{
+"titulo": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
+"link": "https://meli.la/2xKMFAM",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_697835-MLA117269994412_102026-O.webp",
+"desconto": 70,
+"em": "2026-12-22T10:56",
+"nova": true
+},
+{
+"titulo": "Areia Sanitária Viva Verde Para Gatos Limpeza Plena 4kg",
+"link": "https://magazineluiza.onelink.me/589508454/b8vtvkg8",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/areia-sanitaria-viva-verde-para-gatos-limpeza-plena-4kg/trovaodasracoes/vivaverdfn/ba5accebaab82782589cb253a2f11bc4.jpeg",
+"desconto": 20,
+"em": "2026-12-22T10:56",
+"nova": true
+},
+{
+"titulo": "Barra de Proteína Whey Grego 40g 12 Unidades Nutrata",
+"link": "https://magazineluiza.onelink.me/589508454/fix9x7lr",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-whey-grego-40g-12-unidades-nutrata/powerupsuplementos/314630/e974e0d38ea7102d8e094bf0b98babdc.jpg",
+"desconto": 41,
+"em": "2026-12-22T10:55",
+"nova": true
+},
+{
+"titulo": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+"link": "https://meli.la/1BkTB7d",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_819000-MLA101180020755_122025-O.webp",
+"desconto": 33,
+"em": "2026-12-22T10:55",
+"nova": true
+},
+{
+"titulo": "Azeite de Oliva Extra Virgem O-live & Co 450ml",
+"link": "https://meli.la/2T9Fz1c",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_646702-MLA91837435296_092025-O.webp",
+"desconto": 30,
+"em": "2026-12-22T10:54",
+"nova": true
+},
+{
+"titulo": "Azeite De Oliva Extra Virgem Cocinero 500ml",
+"link": "https://meli.la/21UFDv4",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_905581-MLA99442314910_112025-O.webp",
+"desconto": 29,
+"em": "2026-12-22T10:54",
+"nova": true
+},
+{
+"titulo": "Biscoito Milka Choco Sticks 112g",
+"link": "https://magazineluiza.onelink.me/589508454/m15w8zlr",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-milka-choco-sticks-112g/divvino/3771953/f280ce0e9b222b0fa59c5bf60af44f7a.jpeg",
+"desconto": 39,
+"em": "2026-12-22T10:53",
+"nova": true
+},
+{
+"titulo": "Barra De Cereal AVELÃ Com Chocolate 24 Unidades 22g NUTRY",
+"link": "https://magazineluiza.onelink.me/589508454/zuej2w8k",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-cereal-avela-com-chocolate-24-unidades-22g-nutry/marsilatacadista/1319804/96e78603057d5090a03f98fa05f32abd.jpeg",
+"desconto": 33,
+"em": "2026-12-22T10:53",
+"nova": true
+},
+{
+"titulo": "Escova Secadora Britânia Bivolt 1300w Soft Bec07r Original Rosa 127/220v",
+"link": "https://meli.la/2NRVZ8a",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_878925-MLA121532297759_112026-O.webp",
+"desconto": 24,
+"em": "2026-12-22T10:52",
+"nova": true
+},
+{
+"titulo": "Biscoito Choco Biscuit Ao Leite Nestlé 78g",
+"link": "https://magazineluiza.onelink.me/589508454/j3annk92",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-choco-biscuit-ao-leite-nestle-78g/marsilatacadista/1301373/9e46a44502351544e88c927b5ab0ca47.jpeg",
+"desconto": 60,
+"em": "2026-12-22T10:52",
+"nova": true
+},
+{
+"titulo": "Barra De Cereal Aveia Com Banana e Mel Nutry Com 24 Unidades de 22g",
+"link": "https://magazineluiza.onelink.me/589508454/dkoaj51u",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-cereal-aveia-com-banana-e-mel-nutry-com-24-unidades-de-22g/marsilatacadista/1319798/448288e07b251fad8acbeb93ae20b7a8.jpeg",
+"desconto": 36,
+"em": "2026-12-22T10:52",
+"nova": true
+},
+{
+"titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+"link": "https://meli.la/1tevwp5",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
+"desconto": 35,
+"em": "2026-12-22T10:51",
+"nova": true
+},
+{
+"titulo": "Desodorante Aerossol Dove Original Tradicional 150ml",
+"link": "https://magazineluiza.onelink.me/589508454/7goxmigg",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/desodorante-aerossol-dove-original-tradicional-150ml/drogaclaraoficial/581392/c2ca997f322c61703f6f4c6eced9494a.jpeg",
+"desconto": 44,
+"em": "2026-12-22T10:50",
+"nova": true
+},
+{
 "titulo": "Massa Penne Rigate Italiana Antico Molino Macarrão Pene 500g",
 "link": "https://meli.la/2cggJ1z",
 "categoria": "Mercado",
@@ -3178,6 +3340,15 @@ window.OFERTAS = [
 "link": "https://meli.la/2SZnjte",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_756979-MLB115387286969_072026-O-blusa-feminina-suplex-ajustada-manga-curta-conforto-tshirt.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Sabão Líquido Com Bicarbonato Tira Manchas Lava Roupas 5l",
+"link": "https://meli.la/2WxkRMM",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
