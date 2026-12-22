@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Gaveteiro Organizador Reforçado 3 Gavetas Multiuso  Médio",
+"link": "https://meli.la/2ZKW1tT",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_687454-MLB107429245521_022026-O-gaveteiro-organizador-reforcado-3-gavetas-multiuso--medio.webp",
+"desconto": 49,
+"em": "2026-12-22T10:21:51"
+},
+{
+"titulo": "Comedouro Bebedouro Popular Gato e Cachorro Elevado Pet Mdf - Mestre Pet",
+"link": "https://magazineluiza.onelink.me/589508454/l8keezgp",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-bebedouro-popular-gato-e-cachorro-elevado-pet-mdf-mestre-pet/mestrepet/cmd-pop-duplo-inox-a/b720bdaa1f35a0aca3c1e311e9c933a9.jpeg",
+"desconto": 50,
+"em": "2026-12-22T09:55",
+"nova": true
+},
+{
+"titulo": "Comedouro de Cães 10 kg Galvanizado - GS",
+"link": "https://magazineluiza.onelink.me/589508454/9q0bzghp",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-de-caes-10-kg-galvanizado-gs/primaveramodas1968/14630922695/1ee0718377b252193db57606d6589eb6.jpeg",
+"desconto": 20,
+"em": "2026-12-22T09:55",
+"nova": true
+},
+{
+"titulo": "Jogo Soquetes Sextavado 1/4 Pol Com 10 Peças 135599 - MTX",
+"link": "https://magazineluiza.onelink.me/589508454/69b63mo7",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-soquetes-sextavado-1-4-pol-com-10-pecas-135599-mtx/ismaferferramentas/12922/12ba06dde95f8dcb06cfaed808c00437.jpeg",
+"desconto": 41,
+"em": "2026-12-22T09:54",
+"nova": true
+},
+{
+"titulo": "Lixadeira Orbital 1/4 135W 127V Titanium Platina com Base 110x100 mm e Coletor de Pó",
+"link": "https://magazineluiza.onelink.me/589508454/8i8yolg5",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/lixadeira-orbital-1-4-135w-127v-titanium-platina-com-base-110x100-mm-e-coletor-de-po/titaniumdobrasil/07658/1d817c5354a1f2d59810b942677bd547.jpeg",
+"desconto": 61,
+"em": "2026-12-22T09:54",
+"nova": true
+},
+{
+"titulo": "Jogo De Ferramentas Soquetes Encaixe 1/4 E 1/2 Pol. Catraca Reversível Aço Crv 94 Peças Com Maleta - Fasterr",
+"link": "https://magazineluiza.onelink.me/589508454/4t8o8jk0",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-ferramentas-soquetes-encaixe-1-4-e-1-2-pol-catraca-reversivel-aco-crv-94-pecas-com-maleta-fasterr/ddmaquinas/81728/64be6178bcac06a055206a45bd87a270.jpeg",
+"desconto": 34,
+"em": "2026-12-22T09:54",
+"nova": true
+},
+{
 "titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
 "link": "https://magazineluiza.onelink.me/589508454/nh6um138",
 "categoria": "Cosméticos",
@@ -14,6 +67,15 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://a-static.mlcdn.com.br/470x352/eudora-niina-secrets-hidra-glow-base-liquida-natural-00-30ml/amobeleza/4641/a57e04adefb46a64bda090800dea6c08.jpg",
 "desconto": 27,
+"em": "2026-12-22T09:52",
+"nova": true
+},
+{
+"titulo": "Base Líquida Bruna Tavares BT Skin 40ml Efeito Natural Matte Leve Média Cobertura -",
+"link": "https://magazineluiza.onelink.me/589508454/ngch0hu4",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-bruna-tavares-bt-skin-40ml-efeito-natural-matte-leve-media-cobertura/upcomfort/base-bruna-tavares-f30/ff01f1b7266b759372297e502893dd28.jpeg",
+"desconto": 33,
 "em": "2026-12-22T09:52",
 "nova": true
 },
@@ -2527,14 +2589,6 @@ window.OFERTAS = [
 "em": "2026-12-10T14:05:17"
 },
 {
-"titulo": "Mochila Sem Gênero, Impermeável, Reforçada, Com Capacidade Ampliada De 30-42l, Adequada Para Portátil, Viagens Diárias, Cor Preta Preto",
-"link": "https://meli.la/2XSgrjY",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-V.webp",
-"desconto": "",
-"em": "2026-12-10T13:50:34"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2602,15 +2656,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2cggJ1z",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_604585-MLB49335908891_032022-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Gaveteiro Organizador Reforçado 3 Gavetas Multiuso  Médio",
-"link": "https://meli.la/2ZKW1tT",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_687454-MLB107429245521_022026-O-gaveteiro-organizador-reforcado-3-gavetas-multiuso--medio.webp",
 "desconto": "",
 "em": "",
 "nova": true
