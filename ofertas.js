@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition",
+"link": "https://s.shopee.com.br/2BHQAkOHkN",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
+"desconto": 74,
+"em": "2026-12-22T11:46:24"
+},
+{
 "titulo": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Grafite",
 "link": "https://meli.la/237bpCR",
 "categoria": "Celular",
@@ -2752,14 +2760,6 @@ window.OFERTAS = [
 "em": "2026-12-10T16:35:44"
 },
 {
-"titulo": "Multímetro Digital Com Iluminação Bip Profissional Portátil,Multimetro Digital Lcd Display, Para Teste Medição E Tensão",
-"link": "https://s.shopee.com.br/4Vf0b5Uc9l",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mscevu1bm7t288",
-"desconto": "",
-"em": "2026-12-10T14:50:36"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3340,6 +3340,15 @@ window.OFERTAS = [
 "link": "https://meli.la/2WxkRMM",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "SmartWatch HUAWEI WATCH FIT 4 Modos Esportivos Aprimorados Assistente de Bem-Estar Emocional Bateria com Autonomia de Até 10 Dias Compatível com iOS e Android Preto",
+"link": "https://meli.la/25tiXnn",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_911565-MLA96098171167_102025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
