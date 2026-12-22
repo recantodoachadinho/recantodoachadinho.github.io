@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Grafite",
+"link": "https://meli.la/237bpCR",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_806199-MLA117146985971_092026-O.webp",
+"desconto": 59,
+"em": "2026-12-22T11:11:15"
+},
+{
+"titulo": "Smartphone Samsung Galaxy S25 Ultra 256GB Titânio - Azul 5G + Smartwatch Galaxy Watch8 40mm Grafite",
+"link": "https://magazineluiza.onelink.me/589508454/g0j7spo2",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-samsung-galaxy-s25-ultra-256gb-titanio-azul-5g-smartwatch-galaxy-watch8-40mm-grafite/magazineluiza/239217300/e48e8216389317d5957157128257d3dd.jpg",
+"desconto": 55,
+"em": "2026-12-22T11:00",
+"nova": true
+},
+{
 "titulo": "Shorts Hering Masculino",
 "link": "https://magazineluiza.onelink.me/589508454/652gmjs5",
 "categoria": "Roupas masculinas",
@@ -2743,14 +2760,6 @@ window.OFERTAS = [
 "em": "2026-12-10T14:50:36"
 },
 {
-"titulo": "Parafusadeira E Furadeira Sem Fio Bateria 3/8 10mm Com Maleta E Acessorios The Black Tools",
-"link": "https://meli.la/249FERY",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_649121-MLA108633953017_032026-V.webp",
-"desconto": "",
-"em": "2026-12-10T14:25:19"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2895,15 +2904,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "SmartWatch HUAWEI WATCH FIT 4 Modos Esportivos Aprimorados Assistente de Bem-Estar Emocional Bateria com Autonomia de Até 10 Dias Compatível com iOS e Android Preto",
-"link": "https://meli.la/25tiXnn",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_911565-MLA96098171167_102025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
 "titulo": "Kit 4 Bermudas Masculinas Short Praia Tactel Academia Treino",
 "link": "https://meli.la/1WdM5H3",
 "categoria": "Roupas masculinas",
@@ -2971,15 +2971,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1yEnDtQ",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_890458-MLB117362553835_092026-O-jogo-chave-allen-13pcs-127-10mm-preto-chave-torque.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Grafite",
-"link": "https://meli.la/237bpCR",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_806199-MLA117146985971_092026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
