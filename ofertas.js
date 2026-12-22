@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 12 Filtros Refil Fonte Pet Bebedouro Para Bebedouro Gato",
+"link": "https://meli.la/1HT8xPv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_622058-MLB113942589751_062026-O-kit-12-filtros-refil-fonte-pet-bebedouro-para-bebedouro-gato.webp",
+"desconto": 63,
+"em": "2026-12-22T20:51:28"
+},
+{
 "titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
 "link": "https://magazineluiza.onelink.me/589508454/1gvjtscs",
 "categoria": "Petshop",
@@ -2851,14 +2859,6 @@ window.OFERTAS = [
 "em": "2026-12-12T11:10:25"
 },
 {
-"titulo": "Revlon Uniq One Tratamento 10 Em 1 Leave In 150ml - Selo",
-"link": "https://meli.la/2rucgTA",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_828955-MLU75239497013_032024-V.webp",
-"desconto": "",
-"em": "2026-12-12T11:05:56"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3255,15 +3255,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Coleira Antiparasita Scalibor 65 cm Proteção 4 Meses Pulgas e Mosquitos",
-"link": "https://meli.la/1yNcvhd",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_908706-MLA118066167113_092026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
 "titulo": "Desinfetante Para Banheiro Peroxilim 2l Tudo Limpinho",
 "link": "https://meli.la/22oh2ya",
 "categoria": "Mercado",
@@ -3336,28 +3327,10 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Coleira Peitoral Com Guia Para Cachorro Pet Cães Blisdog Cor Preto Tamanho Grande",
-"link": "https://meli.la/2ur2Az8",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_641376-MLA106760649984_022026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
 "titulo": "2026 Nível Laser Verde 2 Linhas Precisão 1mm Profissional Autonivelante Esquadro 90° Ajustável 360° Modo Manual e Pulso Prumo Horizontal e Vertical, Alcance 30m Suporte L 1/4 Bolsa para Obras/Instalaç",
 "link": "https://meli.la/1qLG31L",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_915584-MLA119783667538_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Kit 12 Filtros Refil Fonte Pet Bebedouro Para Bebedouro Gato",
-"link": "https://meli.la/1HT8xPv",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_622058-MLB113942589751_062026-O-kit-12-filtros-refil-fonte-pet-bebedouro-para-bebedouro-gato.webp",
 "desconto": "",
 "em": "",
 "nova": true
