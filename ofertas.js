@@ -1,5 +1,31 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo de Cama 400 Fios Casal Roupa de Cama Queen e Lençol Solteiro Tecido Aveludado Macio Premium!",
+"link": "https://s.shopee.com.br/BWHJ0I07u",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw02a7fbn8xt8f",
+"desconto": 37,
+"em": "2026-12-22T19:12:16"
+},
+{
+"titulo": "Kit 6 Brinquedos Para Filhote Cachorro Pet Mordedor",
+"link": "https://meli.la/1GVMhpv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_948500-MLB121158477548_122026-O-kit-6-brinquedos-para-filhote-cachorro-pet-mordedor.webp",
+"desconto": 11,
+"em": "2026-12-22T19:06",
+"nova": true
+},
+{
+"titulo": "Pasta de amendoim sabor Leite em Pó com Whey Protein 600g - Dr Peanut - Dr. Peanut",
+"link": "https://magazineluiza.onelink.me/589508454/3d3iumjb",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/pasta-de-amendoim-sabor-leite-em-po-com-whey-protein-600g-dr-peanut-dr-peanut/jaysuplementosalimentares/87f8e222dd5311ed99d74201ac185033/e17690a51d86fe0c6a6d4998e76dabf2.jpeg",
+"desconto": 22,
+"em": "2026-12-22T19:06",
+"nova": true
+},
+{
 "titulo": "Desembolador Removedor Pelos Pet Rake Escova Subpelos Cães",
 "link": "https://meli.la/2NuNAbz",
 "categoria": "Petshop",
@@ -2833,14 +2859,6 @@ window.OFERTAS = [
 "em": "2026-12-11T18:00:44"
 },
 {
-"titulo": "Fone de Ouvido Earbud AIWA EB-01-B Bluetooth IPX5 ANC Modo Ambiente",
-"link": "https://meli.la/2xerbJG",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_788007-MLA99849708961_112025-V-fone-de-ouvido-earbud-aiwa-eb-01-b-bluetooth-ipx5-anc-modo-ambiente-preto.webp",
-"desconto": "",
-"em": "2026-12-11T17:30:38"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3376,6 +3394,15 @@ window.OFERTAS = [
 "link": "https://meli.la/25tiXnn",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_911565-MLA96098171167_102025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Defenza MSD Antipulgas e Carrapatos Cães 10 a 20kg",
+"link": "https://meli.la/1ryu6gn",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_825287-MLA120240896570_112026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
