@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mini Soprador Ar Turbo Portátil Potente Recarregável Limpeza",
+"link": "https://meli.la/1zauvFj",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_850016-MLB104914881342_012026-O-mini-soprador-ar-turbo-portatil-potente-recarregavel-limpeza.webp",
+"desconto": 62,
+"em": "2026-12-22T17:16:32"
+},
+{
 "titulo": "Colágeno Tipo I e II Nutrify Collagen Renew - em Pó 300g Limão Natural",
 "link": "https://magazineluiza.onelink.me/589508454/iuaq528h",
 "categoria": "Fitness",
@@ -2833,14 +2841,6 @@ window.OFERTAS = [
 "em": "2026-12-11T12:15:46"
 },
 {
-"titulo": "Escova Secadora 110v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
-"link": "https://s.shopee.com.br/8AYK92vUFa",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf0m8f0gmhvo60",
-"desconto": "",
-"em": "2026-12-11T11:35:16"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2953,15 +2953,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1WdLpPm",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_880380-MLA112602247810_062026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Mini Soprador Ar Turbo Portátil Potente Recarregável Limpeza",
-"link": "https://meli.la/1zauvFj",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_850016-MLB104914881342_012026-O-mini-soprador-ar-turbo-portatil-potente-recarregavel-limpeza.webp",
 "desconto": "",
 "em": "",
 "nova": true
