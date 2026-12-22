@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Massa Penne Rigate Italiana Antico Molino Macarrão Pene 500g",
+"link": "https://meli.la/2cggJ1z",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_604585-MLB49335908891_032022-O.webp",
+"desconto": 60,
+"em": "2026-12-22T10:27:39"
+},
+{
 "titulo": "Gaveteiro Organizador Reforçado 3 Gavetas Multiuso  Médio",
 "link": "https://meli.la/2ZKW1tT",
 "categoria": "Casa",
@@ -2581,14 +2589,6 @@ window.OFERTAS = [
 "em": "2026-12-10T14:25:19"
 },
 {
-"titulo": "Kit Parafusadeira 88 Peças Parafusadeira/Furadeira/Martelete 48V 2 Baterias + Jogo de Soquetes + Chave combinada 12 Peça",
-"link": "https://s.shopee.com.br/3g5tbUV0Ei",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mtzfhay8ipz414",
-"desconto": "",
-"em": "2026-12-10T14:05:17"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2638,24 +2638,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1WziP2d",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Sabão Líquido Com Bicarbonato Tira Manchas Lava Roupas 5l",
-"link": "https://meli.la/2WxkRMM",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Massa Penne Rigate Italiana Antico Molino Macarrão Pene 500g",
-"link": "https://meli.la/2cggJ1z",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_604585-MLB49335908891_032022-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
