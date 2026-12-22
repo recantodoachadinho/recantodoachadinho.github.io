@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Areia Sanitária Viva Verde Para Gatos Limpeza Plena 4kg",
+"link": "https://magazineluiza.onelink.me/589508454/b8vtvkg8",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/areia-sanitaria-viva-verde-para-gatos-limpeza-plena-4kg/trovaodasracoes/vivaverdfn/ba5accebaab82782589cb253a2f11bc4.jpeg",
+"desconto": 20,
+"em": "2026-12-22T19:26:17"
+},
+{
 "titulo": "Jogo de Cama 400 Fios Casal Roupa de Cama Queen e Lençol Solteiro Tecido Aveludado Macio Premium!",
 "link": "https://s.shopee.com.br/BWHJ0I07u",
 "categoria": "Casa",
@@ -328,15 +336,6 @@ window.OFERTAS = [
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_697835-MLA117269994412_102026-O.webp",
 "desconto": 70,
-"em": "2026-12-22T10:56",
-"nova": true
-},
-{
-"titulo": "Areia Sanitária Viva Verde Para Gatos Limpeza Plena 4kg",
-"link": "https://magazineluiza.onelink.me/589508454/b8vtvkg8",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/areia-sanitaria-viva-verde-para-gatos-limpeza-plena-4kg/trovaodasracoes/vivaverdfn/ba5accebaab82782589cb253a2f11bc4.jpeg",
-"desconto": 20,
 "em": "2026-12-22T10:56",
 "nova": true
 },
@@ -2849,14 +2848,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
 "desconto": "",
 "em": "2026-12-11T18:40:16"
-},
-{
-"titulo": "Teclado, Mouse ou Kit Teclado + Mouse USB Com Fio ABNT2 Ergonômico Preto para PC e Notebook",
-"link": "https://s.shopee.com.br/30qEQKHgyh",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mrlocrs9xc0480",
-"desconto": "",
-"em": "2026-12-11T18:00:44"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
