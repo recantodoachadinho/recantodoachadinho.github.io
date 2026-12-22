@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
+"link": "https://meli.la/2Smn3G8",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_741625-MLB120430321270_112026-O.webp",
+"desconto": 54,
+"em": "2026-12-22T09:40:14"
+},
+{
 "titulo": "Sutiã Olimpo Bourbon Demillus Taça Dupla Sem Bojo E Sem Aro",
 "link": "https://meli.la/339KK6u",
 "categoria": "Roupas femininas",
@@ -2390,13 +2398,5 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-V.webp",
 "desconto": "",
 "em": "2026-12-10T13:50:34"
-},
-{
-"titulo": "Sandalia infantil Menina Sandalia Infantil Feminina Sandalia De Menina",
-"link": "https://s.shopee.com.br/3VmTP4uX4s",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtr0gqmo8poh37",
-"desconto": "",
-"em": "2026-12-10T13:00:46"
 }
 ];
