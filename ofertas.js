@@ -1,5 +1,50 @@
 window.OFERTAS = [
 {
+"titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
+"link": "https://magazineluiza.onelink.me/589508454/nh6um138",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/rimel-mascara-de-cilios-super-volume-efeito-boneca-belle-angel/glowdiva/11/dfbcd65adc85363f95b96679c9906484.jpeg",
+"desconto": 40,
+"em": "2026-12-22T09:52",
+"nova": true
+},
+{
+"titulo": "Eudora Niina Secrets Hidra Glow Base Líquida Natural 00 30ml",
+"link": "https://magazineluiza.onelink.me/589508454/o50yxbjo",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/eudora-niina-secrets-hidra-glow-base-liquida-natural-00-30ml/amobeleza/4641/a57e04adefb46a64bda090800dea6c08.jpg",
+"desconto": 27,
+"em": "2026-12-22T09:52",
+"nova": true
+},
+{
+"titulo": "Pijama Adulto Feminino Inverno Suede Manga Longa Blusa Poá Calça Lisa P ao GG - KM MODA INTIMA",
+"link": "https://magazineluiza.onelink.me/589508454/3zr6mbm0",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/pijama-adulto-feminino-inverno-suede-manga-longa-blusa-poa-calca-lisa-p-ao-gg-km-moda-intima/kmintimamoda/029gpoa/3f2d4ec6b70b0c4c8900210124727aa2.jpeg",
+"desconto": 56,
+"em": "2026-12-22T09:51",
+"nova": true
+},
+{
+"titulo": "Macacão Feminino Pantacourt Plus Size Soltinho Moda Verão Saruel Feminina Moda Grande Macacão Feminino Lindo - M&N",
+"link": "https://magazineluiza.onelink.me/589508454/lsmemt2h",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/macacao-feminino-pantacourt-plus-size-soltinho-moda-verao-saruel-feminina-moda-grande-macacao-feminino-lindo-m-n/sgmodas1/macpantacmcvrdb/a66b03dcafe8cb44958004fc75ecefbc.jpeg",
+"desconto": 31,
+"em": "2026-12-22T09:50",
+"nova": true
+},
+{
+"titulo": "Baby doll pijama feminino curto verão confortável estampado alça regulagem Mavique",
+"link": "https://magazineluiza.onelink.me/589508454/ylrsfjxu",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/baby-doll-pijama-feminino-curto-verao-confortavel-estampado-alca-regulagem-mavique/maviquemodaslingerieltda/k500007301/2f60d7803cd578fe378bc35d009fecd7.jpeg",
+"desconto": 26,
+"em": "2026-12-22T09:50",
+"nova": true
+},
+{
 "titulo": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
 "link": "https://meli.la/2Smn3G8",
 "categoria": "Cosméticos",
@@ -14,6 +59,96 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_655957-MLB119796031636_112026-O-sutia-olimpo-bourbon-demillus-taca-dupla-sem-bojo-e-sem-aro.webp",
 "desconto": 68,
 "em": "2026-12-22T09:34:32"
+},
+{
+"titulo": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Cyclone até 21 min Branco (ERG21)",
+"link": "https://magazineluiza.onelink.me/589508454/t9r9tj9a",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-cyclone-ate-21-min-branco-erg21/electrolux/2002975/745fd8f6ed362599712ab5809f97b288.jpeg",
+"desconto": 56,
+"em": "2026-12-22T09:15",
+"nova": true
+},
+{
+"titulo": "Aspirador de Pó Vertical e de Mão HIGH SPEED BLACK 2 em 1, 1,2L 1300W WAP",
+"link": "https://magazineluiza.onelink.me/589508454/89jvdv9a",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/aspirador-de-po-vertical-e-de-mao-high-speed-black-2-em-1-12l-1300w-wap/techshop/aspwap00012/e90809986b4dbf0a133d765c0199958e.jpeg",
+"desconto": 52,
+"em": "2026-12-22T09:15",
+"nova": true
+},
+{
+"titulo": "Boné trucker beisebol vintage aba curvada motocicleta ajustável unissex - SWG",
+"link": "https://magazineluiza.onelink.me/589508454/ohcm8wsa",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bone-trucker-beisebol-vintage-aba-curvada-motocicleta-ajustavel-unissex-swg/shopping-wgltda/v-bn06d/597964f73a29a8b84b6a7200bca27b76.jpeg",
+"desconto": 67,
+"em": "2026-12-22T09:14",
+"nova": true
+},
+{
+"titulo": "Boné Clássico Masculino Aba Curva Ajustável Black Volk",
+"link": "https://magazineluiza.onelink.me/589508454/lotzwuxh",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bone-classico-masculino-aba-curva-ajustavel-black-volk/mutiraodasmarcas/bn-26710-pt/ef7a11be09b0f48b2a64511491ef46d6.jpeg",
+"desconto": 31,
+"em": "2026-12-22T09:14",
+"nova": true
+},
+{
+"titulo": "Pulseira Masculina Grumet Lacraia 5mm Folheada A Ouro 18k - AMIR JOIAS",
+"link": "https://magazineluiza.onelink.me/589508454/9lfifyqt",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/pulseira-masculina-grumet-lacraia-5mm-folheada-a-ouro-18k-amir-joias/amirjoias/pulac5mmou/517a0866e6a3318dda5ac1e636930795.jpeg",
+"desconto": 41,
+"em": "2026-12-22T09:14",
+"nova": true
+},
+{
+"titulo": "Ultra Band Faixa elástica intensidade Forte Treino em Casa",
+"link": "https://magazineluiza.onelink.me/589508454/8o5wx9zk",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/ultra-band-faixa-elastica-intensidade-forte-treino-em-casa/keersports2/16051162118/a1c4247cdd5f2f00cd83337e2e2ee9cd.jpeg",
+"desconto": 55,
+"em": "2026-12-22T09:13",
+"nova": true
+},
+{
+"titulo": "Corda De Pular Profissional Ajustável Fitness Treino Em Casa Academia Exercício Funcional Funcional Hiit Cardio Top Leve Resistente Bom para Emagrecer Speed Rop - JaTaí Sports",
+"link": "https://magazineluiza.onelink.me/589508454/t2nvng1y",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/corda-de-pular-profissional-ajustavel-fitness-treino-em-casa-academia-exercicio-funcional-funcional-hiit-cardio-top-leve-resistente-bom-para-emagrecer-speed-rop-jatai-sports/lojatudipet/cordadepular/abdb86cbe3a8f121418c527752b661c4.jpeg",
+"desconto": 54,
+"em": "2026-12-22T09:13",
+"nova": true
+},
+{
+"titulo": "Teclado Gamer Mecânico Xzone GTM-01",
+"link": "https://magazineluiza.onelink.me/589508454/y9gftj5l",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/teclado-gamer-mecanico-xzone-gtm-01/mercadofaciloficial/741/02484d55c80e4255040d2776bd8c48d7.jpg",
+"desconto": 85,
+"em": "2026-12-22T09:12",
+"nova": true
+},
+{
+"titulo": "Notebook Lenovo IdeaPad Slim 3 83MM0004BO AMD Ryzen 7 8GB RAM 512GB SSD 15,3\" Windows 11",
+"link": "https://magazineluiza.onelink.me/589508454/yx1khcn3",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/notebook-lenovo-ideapad-slim-3-83mm0004bo-amd-ryzen-7-8gb-ram-512gb-ssd-153-windows-11/magazineluiza/242541100/004a7df9696438f7c95f57dd2794bf71.jpg",
+"desconto": 54,
+"em": "2026-12-22T09:12",
+"nova": true
+},
+{
+"titulo": "Teclado Mecânico Gamer Rise Mode GM1 White, RGB, Switch Outemu Blue - RM-TCM-GM1-WBLUE",
+"link": "https://magazineluiza.onelink.me/589508454/mxp2d0p2",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-blue-rm-tcm-gm1-wblue/kabum/506053/a6f777e0c8505194d5bfe09826c7a688.jpeg",
+"desconto": 69,
+"em": "2026-12-22T09:12",
+"nova": true
 },
 {
 "titulo": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
@@ -2398,5 +2533,626 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-V.webp",
 "desconto": "",
 "em": "2026-12-10T13:50:34"
+},
+{
+"titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
+"link": "https://meli.la/1guHUUs",
+"categoria": "",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-O-chinelo-havaianas-masculino-power-20-anatmica-massageadora.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Fone de Ouvido Over-Ear - JBL Tune 730BT - JBL Pure Bass, Drivers de 40 mm, Bluetooth 6.0, Multiponto, 2 Microfones Beamforming, Carga Rápida, até 76h de Bateria e App JBL Headphones - Preto",
+"link": "https://meli.la/2GuS14V",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_943163-MLA107461023513_022026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Tênis Sneaker Sandrini Spryte Masculino Urbano Casual",
+"link": "https://meli.la/21X7YqL",
+"categoria": "",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_602859-MLB108178015973_032026-O-tnis-sneaker-sandrini-spryte-masculino-urbano-casual.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Tênis Casual Branco Masculino Feminino Academ Skate Sneakers",
+"link": "https://meli.la/1uwTHuj",
+"categoria": "",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_794689-MLB93115522705_092025-O-tnis-casual-branco-masculino-feminino-academ-skate-sneakers.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Short De Linho Masculino Bermuda Leve Praia Verão Voker",
+"link": "https://meli.la/2mfWFtJ",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_703223-MLB102910728049_122025-O-short-de-linho-masculino-bermuda-leve-praia-vero-voker.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Pulseira Masculina Grossa Elo Grumet Aço Inox 316l Prata",
+"link": "https://meli.la/1WziP2d",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Sabão Líquido Com Bicarbonato Tira Manchas Lava Roupas 5l",
+"link": "https://meli.la/2WxkRMM",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Massa Penne Rigate Italiana Antico Molino Macarrão Pene 500g",
+"link": "https://meli.la/2cggJ1z",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_604585-MLB49335908891_032022-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Gaveteiro Organizador Reforçado 3 Gavetas Multiuso  Médio",
+"link": "https://meli.la/2ZKW1tT",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_687454-MLB107429245521_022026-O-gaveteiro-organizador-reforcado-3-gavetas-multiuso--medio.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit Braé Stages Hydration Shampoo,cond,másc + Essential 60ml",
+"link": "https://meli.la/2AVmxFG",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_940545-MLA120434484083_102026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Mouse Sem Fio Bluetooth Recarregável  Gamer Ergonômico 2.4g",
+"link": "https://meli.la/2C8BgMo",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit Teclado e Mouse Sem Fio BrisaBras XS-C06 ABNT2 1600 dpi Preto",
+"link": "https://meli.la/1vyiJ4F",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_988462-MLA100497757167_122025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Mouse Gamer Rush 12000DPI 7 Botões Warrior - MO392",
+"link": "https://meli.la/1QaY6Ne",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_997323-MLA113944613520_072026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Relógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante Rosa Digital Feminino Masculino Esportivo Notificações Instantâneas Agua Ip68 350mah 1.85 Amoled Codificador Monitor Cardíaco Spo2",
+"link": "https://meli.la/1H8JQ1d",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Cortina Rolo Blackout De Medida 1,70x1,40blecaute 0% Luz",
+"link": "https://meli.la/2Uhwx7d",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_934680-MLB85112490810_052025-O-cortina-rolo-blackout-de-medida-170x140blecaute-0-luz.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Cor Baunilha",
+"link": "https://meli.la/1WdLpPm",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_880380-MLA112602247810_062026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Mini Soprador Ar Turbo Portátil Potente Recarregável Limpeza",
+"link": "https://meli.la/1zauvFj",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_850016-MLB104914881342_012026-O-mini-soprador-ar-turbo-portatil-potente-recarregavel-limpeza.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Leite De Coco Em Pó 1kg -  100% Puro Premium",
+"link": "https://meli.la/2XKPWkv",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_832652-MLB42377273476_062020-O-leite-de-coco-em-po-1kg---100-puro-premium.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Bicicleta Ergométrica Spinning Inércia 5kg Velocron V500 Preto",
+"link": "https://meli.la/1FDmBN4",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_699115-MLA107760441255_022026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "SmartWatch HUAWEI WATCH FIT 4 Modos Esportivos Aprimorados Assistente de Bem-Estar Emocional Bateria com Autonomia de Até 10 Dias Compatível com iOS e Android Preto",
+"link": "https://meli.la/25tiXnn",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_911565-MLA96098171167_102025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 4 Bermudas Masculinas Short Praia Tactel Academia Treino",
+"link": "https://meli.la/1WdM5H3",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_844067-MLB110261554814_052026-O-kit-4-bermudas-masculinas-short-praia-tactel-academia-treino.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Sutiã Lupo Original Sem Costura Alça Fina Macia Confortável",
+"link": "https://meli.la/1pn3zuh",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_786869-MLB74750438979_022024-O-suti-lupo-original-sem-costura-alca-fina-macia-confortavel.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Legging Com Saia Fitness Feminina Poliamida Leg Premium",
+"link": "https://meli.la/1v2gF1p",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_675106-MLB113075132096_072026-O-legging-com-saia-fitness-feminina-poliamida-leg-premium.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Colar Choker Feminino Elo Coração 40cm Folheado A Prata 925",
+"link": "https://meli.la/24Nd3sC",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_995275-MLB78826872515_082024-O-colar-choker-feminino-elo-coracao-40cm-folheado-a-prata-925.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Boné Liso Aba Curva Básico Ajustável Adulto Casual Unissex",
+"link": "https://meli.la/1Jgw7Cg",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_815139-MLB117712936351_092026-O-bone-liso-aba-curva-basico-ajustavel-adulto-casual-unissex.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
+"link": "https://meli.la/2zqj313",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_711785-MLB123462234759_122026-O-roda-abdominal-retorno-automatico-preto-4-rodas.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Ferro de Passar a Seco Multi Easyglide 1200W HO700 Preto",
+"link": "https://meli.la/2uNwami",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_745417-MLA99485407418_112025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Jogo Chave Allen 13pçs 1,27- 10mm Preto Chave Torque",
+"link": "https://meli.la/1yEnDtQ",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890458-MLB117362553835_092026-O-jogo-chave-allen-13pcs-127-10mm-preto-chave-torque.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Grafite",
+"link": "https://meli.la/237bpCR",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_806199-MLA117146985971_092026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Garrafa Pet Portatil Bebedouro Comedouro 2 Em 1 Agua E Racao",
+"link": "https://meli.la/1d2H4MY",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_864849-MLB119788002017_102026-O-garrafa-pet-portatil-bebedouro-comedouro-2-em-1-agua-e-racao.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial",
+"link": "https://meli.la/1LSvhzn",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit Cobre Leito Colcha Cama Queen 240x260 Dupla Face Jogo",
+"link": "https://meli.la/1Px9uQW",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_762568-MLB109273172352_042026-O-kit-cobre-leito-colcha-cama-queen-240x260-dupla-face-jogo.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Power Bank 20000mah Carga Rápida 22.5w Para iPhone E Samsung, Com Cabos Embutidos E Display Preto/branco",
+"link": "https://meli.la/2YAKqVW",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_777263-MLA119727893867_102026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Camisetas Térmicas Masculina Segunda Pele Camisa",
+"link": "https://meli.la/2gQU8j9",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_952709-MLB111931514555_052026-O-camisetas-termicas-masculina-segunda-pele-camisa.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Brinquedo Educativo de Madeira Montessori 6 em 1, Tabuleiro Pedagógico Infantil com Números, Formas Geométricas, Argolas e Pesca Magnética, Brinquedo de Encaixe para Crianças",
+"link": "https://meli.la/2B49hXk",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_882382-MLA121194677842_122026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Brinquedo Magnético Labirinto Educativo Infantil Montessori",
+"link": "https://meli.la/2Ce1aif",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_843394-MLB121041302324_122026-O-brinquedo-magnetico-labirinto-educativo-infantil-montessori.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Jogo Da Vida Tabuleiro Digital App Estrela",
+"link": "https://meli.la/18fqmcw",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_810547-MLA111587164306_062026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Pista Corrida Carrinhos Looping 360 Lançador Infantil Maleta - VERMELHO",
+"link": "https://meli.la/2ZRdZ5w",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_730948-MLA115100499228_082026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Vestido Infantil Menina Princesa Luxo Festa Casamento Verão",
+"link": "https://meli.la/2MVbiTY",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_758616-MLB117661770799_092026-O-vestido-infantil-menina-princesa-luxo-festa-casamento-verao.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Boneca Bebê Reborn Realista Olhos Fechados",
+"link": "https://meli.la/27KzmYw",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_883910-MLA96895883840_112025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Creme Hidratante Facial Pele De Porcelana Kokeshi 30g",
+"link": "https://meli.la/2mJFmVt",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_604521-MLA112919538560_072026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Calça Balão Jeans Masculina Baggy Bag Boca Larga Streetwear",
+"link": "https://meli.la/12d9A6i",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_912084-MLB119760678792_112026-O-calca-balo-jeans-masculina-baggy-bag-boca-larga-streetwear.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Calça Jeans Cargo Baggy Masculina Streetwear Mesclada P A Gg",
+"link": "https://meli.la/31xn56V",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_743352-MLB121038238296_112026-O-calca-jeans-cargo-baggy-masculina-streetwear-mesclada-p-a-gg.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 5 Brocas Jogo Com Escareador Madeira Limitador Escariado",
+"link": "https://meli.la/1w3dvvp",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831767-MLB113054541070_072026-O-kit-5-brocas-jogo-com-escareador-madeira-limitador-escariado.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "150w Compressor De Ar Portátil 150psi Digital Led 20000mah Recarregável Carregador De Bateria Com Lanterna Calibrador Inflador Elétrico De Pneus 5 Modos Para Carro/Moto/Bicicleta",
+"link": "https://meli.la/2D6HGHm",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_734766-MLA121995990351_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Defenza MSD Antipulgas e Carrapatos Cães 10 a 20kg",
+"link": "https://meli.la/1ryu6gn",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_825287-MLA120240896570_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Desembolador Removedor Pelos Pet Rake Escova Subpelos Cães",
+"link": "https://meli.la/2NuNAbz",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_853385-MLB51231829615_082022-O-desembolador-removedor-pelos-pet-rake-escova-subpelos-caes.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Mini Band Média - Everlast Cor Cinza-escuro",
+"link": "https://meli.la/33Vt4bZ",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_996687-MLA100107438143_122025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Maybelline SuperStay Matte Ink Batom Líquido Matte Longa Duração 16H com Aplicador Preciso, Não Transfere e Cor Intensa, Acabamento Matte Confortável, Brown Edition Cor Insider, 5ml",
+"link": "https://meli.la/1jnCPr5",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_844768-MLA84424653345_052025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
+"link": "https://meli.la/1xXNWaS",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_746183-MLA112569438669_062026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Pijama Masculino Poliéster Manga Curta Short Verão Adulto",
+"link": "https://meli.la/2S6MzmX",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_698081-MLB115479681666_082026-O-pijama-masculino-poliester-manga-curta-short-verao-adulto.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 2 Calça Flare Fitness Feminina Legging Cintura Alta",
+"link": "https://meli.la/2vHNPPh",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_926036-MLB118128097977_092026-O-kit-2-calca-flare-fitness-feminina-legging-cintura-alta.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit Ferramentas Profissional 6 Em 1 Brushless War Shark 48v 4 Baterias Com Maleta Amarelo",
+"link": "https://meli.la/15cUzS5",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_967429-MLA120346317931_102026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Perfume Masculino Azzaro Wanted Edt 100ml",
+"link": "https://meli.la/1C6iU9t",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_970371-MLA114307069732_082026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Coleira Antiparasita Scalibor 65 cm Proteção 4 Meses Pulgas e Mosquitos",
+"link": "https://meli.la/1yNcvhd",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_908706-MLA118066167113_092026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Desinfetante Para Banheiro Peroxilim 2l Tudo Limpinho",
+"link": "https://meli.la/22oh2ya",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_793374-MLA118780351635_102026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Jaqueta Yoga Fitness Feminina Zíper Manguito Academia",
+"link": "https://meli.la/2iWCVRE",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_763947-MLB114158579263_072026-O-jaqueta-yoga-fitness-feminina-ziper-manguito-academia.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto",
+"link": "https://meli.la/2X8U8uH",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_895724-MLA91526198522_092025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
+"link": "https://meli.la/2ugkLyq",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_989007-MLA99405715766_112025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Paleta De Sombras Refresh Bt Coca-cola Bruna Tavares",
+"link": "https://meli.la/28Lm4KQ",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_839286-MLA100852698024_122025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Emeet Pixy 4k 30Fps Ai Tracking Autofoco Dual Ptz Webcam 300° 1080P 60Fps Camera Para Pc Com Tripé Microfone Kit VideoConferencia",
+"link": "https://meli.la/33tSj7r",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_699626-MLA112398705327_052026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Notebook ASUS Vivobook 15, AMD Ryzen 7 5825U, 16GB RAM, 512GB SSD, Linux KeepOS, Tela 15,6\" FHD, Cool Silver - M1502YA-NJ612",
+"link": "https://meli.la/1iMdK9w",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
+"link": "https://meli.la/313x5tq",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_874936-MLB81279079714_122024-O-opk-relogio-masculino-original-prata-prova-dagua-6010.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Coleira Peitoral Com Guia Para Cachorro Pet Cães Blisdog Cor Preto Tamanho Grande",
+"link": "https://meli.la/2ur2Az8",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_641376-MLA106760649984_022026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "2026 Nível Laser Verde 2 Linhas Precisão 1mm Profissional Autonivelante Esquadro 90° Ajustável 360° Modo Manual e Pulso Prumo Horizontal e Vertical, Alcance 30m Suporte L 1/4 Bolsa para Obras/Instalaç",
+"link": "https://meli.la/1qLG31L",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_915584-MLA119783667538_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 12 Filtros Refil Fonte Pet Bebedouro Para Bebedouro Gato",
+"link": "https://meli.la/1HT8xPv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_622058-MLB113942589751_062026-O-kit-12-filtros-refil-fonte-pet-bebedouro-para-bebedouro-gato.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Roteador Huawei AX3S Wi-Fi 6 de Banda Dupla e 3 Gbps Preto",
+"link": "https://meli.la/2aiBnS9",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_849310-MLA95740337144_102025-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Kit 6 Pote Hermético 1040ml Vidro Resistente Pacotinho Decor Design Elegante Cor Transparente",
+"link": "https://meli.la/2QA5nH9",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_824861-MLA117382848276_102026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Blusa Feminina Suplex Ajustada Manga Curta Conforto T-shirt",
+"link": "https://meli.la/2SZnjte",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_756979-MLB115387286969_072026-O-blusa-feminina-suplex-ajustada-manga-curta-conforto-tshirt.webp",
+"desconto": "",
+"em": "",
+"nova": true
 }
 ];

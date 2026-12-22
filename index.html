@@ -137,7 +137,7 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
     <div class="miolo">
       <h2 class="secao" id="t-videos">🎬 Dos vídeos</h2>
       <div id="lista"></div>
-      <h2 class="secao" id="t-ofertas">🔥 Ofertas do WhatsApp<small>O preço e o desconto podem mudar, confira na loja.</small></h2>
+      <h2 class="secao" id="t-ofertas">🔥 Ofertas<small>O preço e o desconto podem mudar, confira na loja.</small></h2>
       <div id="ofertas"></div>
       <p id="vazio" role="status" hidden>Não achei esse aqui. Comente a palavra no vídeo que eu te mando o link no direct 💖</p>
     </div>
@@ -161,7 +161,7 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
 <script src="categorias.js"></script>
 <script>
 const produtos = [...PRODUTOS].sort((a, b) => b.data.localeCompare(a.data)).map(p => ({...p, cat: catDe(p.categoria)}));
-const ofertas = (window.OFERTAS || []).map(o => ({...o, cat: catDe(o.categoria)}));  // as enviadas ao WhatsApp, gravadas pelo envio.py
+const ofertas = (window.OFERTAS || []).map(o => ({...o, cat: catDe(o.categoria)}));  // gravadas pelo envio.py: as enviadas e as coletadas que ainda vão sair (nova)
 const todas = [...produtos, ...ofertas];
 const usadas = [...CATS.map(c => c[0]), ...new Set(todas.map(p => p.cat))].filter((c, i, a) => a.indexOf(c) === i && todas.some(p => p.cat === c));
 const busca = document.getElementById("busca"), nav = document.getElementById("cats"), lista = document.getElementById("lista");
@@ -180,10 +180,10 @@ const cartao = (link, img, nome, desconto, ...textos) => el("a", {className: "ca
   ...selo(desconto), foto(img, ""), el("h3", {textContent: nome}), ...textos.map(t => el("p", {textContent: t})),
   el("div", {className: "ver"}, el("span", {textContent: "Ver oferta"})));
 const cartaoVideo = p => cartao(p.link, p.imagem, p.nome, 0, p.descricao);
-const cartaoOferta = o => cartao(o.link, o.imagem, o.titulo, o.desconto, "Enviada em " + dia(o.em));
+const cartaoOferta = o => cartao(o.link, o.imagem, o.titulo, o.desconto, o.nova ? "✨ Novidade" : "Enviada em " + dia(o.em));
 
 // Faixa e vitrine: as 12 mais novas com desconto de verdade. A segunda cópia só existe para o movimento não ter emenda.
-const quentes = ofertas.filter(o => o.desconto >= 20).slice(0, 12);
+const quentes = ofertas.filter(o => !o.nova && o.desconto >= 20).slice(0, 12);
 const curto = t => t.split(/\s+/).slice(0, 4).join(" ");
 function andar(id, faz) {
   const pai = document.getElementById(id);
