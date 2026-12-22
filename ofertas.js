@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
+"link": "https://meli.la/2zqj313",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_711785-MLB123462234759_122026-O-roda-abdominal-retorno-automatico-preto-4-rodas.webp",
+"desconto": 69,
+"em": "2026-12-22T14:04:34"
+},
+{
 "titulo": "Mala de Viagem Bordo 10 kg Pequena Bagagem de Mão Mala de Rodinha para Avião Viagem Resistente ABS",
 "link": "https://s.shopee.com.br/3B9qswqcbh",
 "categoria": "Acessórios de moda",
@@ -2797,14 +2805,6 @@ window.OFERTAS = [
 "em": "2026-12-11T09:55:18"
 },
 {
-"titulo": "Máquina de Lavar Consul 10 kg Dosagem Econômica - CWB10BB Branca",
-"link": "https://meli.la/1ijFkNf",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_825901-MLA110283929053_042026-V.webp",
-"desconto": "",
-"em": "2026-12-11T09:40:20"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2989,15 +2989,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1Jgw7Cg",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_815139-MLB117712936351_092026-O-bone-liso-aba-curva-basico-ajustavel-adulto-casual-unissex.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
-"link": "https://meli.la/2zqj313",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_711785-MLB123462234759_122026-O-roda-abdominal-retorno-automatico-preto-4-rodas.webp",
 "desconto": "",
 "em": "",
 "nova": true
