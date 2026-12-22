@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Colágeno Tipo I e II Nutrify Collagen Renew - em Pó 300g Limão Natural",
+"link": "https://magazineluiza.onelink.me/589508454/iuaq528h",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/colageno-tipo-i-e-ii-nutrify-collagen-renew-em-po-300g-limao-natural/magazineluiza/237881400/65113cf680f0fe9dbe27c9af147f0205.jpg",
+"desconto": 23,
+"em": "2026-12-22T17:05",
+"nova": true
+},
+{
 "titulo": "Ultra Band Faixa elástica intensidade Forte Treino em Casa",
 "link": "https://magazineluiza.onelink.me/589508454/8o5wx9zk",
 "categoria": "Fitness",
