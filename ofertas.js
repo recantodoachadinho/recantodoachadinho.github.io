@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto",
+"link": "https://meli.la/2X8U8uH",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_895724-MLA91526198522_092025-O.webp",
+"desconto": 50,
+"em": "2026-12-23T17:19:15"
+},
+{
 "titulo": "Conjunto de brincos femininos de prata pequenos 12 pares de brincos femininos de prata moda brinco de amor geométrico",
 "link": "https://s.shopee.com.br/A00G8iJ7rE",
 "categoria": "Acessórios de moda",
@@ -2878,14 +2886,6 @@ window.OFERTAS = [
 "em": "2026-12-12T14:55:17"
 },
 {
-"titulo": "Suporte Para Lixadeira Furadeira + 20 Lixas Com Adaptador Vermelho/amarelo",
-"link": "https://meli.la/1yVNEWq",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_690841-MLA107661404837_022026-V.webp",
-"desconto": "",
-"em": "2026-12-12T14:30:17"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3259,15 +3259,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2iWCVRE",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_763947-MLB114158579263_072026-O-jaqueta-yoga-fitness-feminina-ziper-manguito-academia.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto",
-"link": "https://meli.la/2X8U8uH",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_895724-MLA91526198522_092025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
