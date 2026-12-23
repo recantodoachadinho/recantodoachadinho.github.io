@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Multivitaminico Multivitamin 60 tabs Dark Lab",
+"link": "https://magazineluiza.onelink.me/589508454/vxwshgym",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/multivitaminico-multivitamin-60-tabs-dark-lab/trevizosuplementos/9080/0388fffc5894f3fa908bcfb76219352c.jpeg",
+"desconto": 24,
+"em": "2026-12-23T18:49:58"
+},
+{
 "titulo": "Colar Choker Feminino Elo Coração 40cm Folheado A Prata 925",
 "link": "https://meli.la/24Nd3sC",
 "categoria": "Acessórios de moda",
@@ -334,15 +342,6 @@ window.OFERTAS = [
 "categoria": "Informática",
 "imagem": "https://a-static.mlcdn.com.br/470x352/mouse-gamer-redragon-cobra-chroma-rgb-12400-dpi-8-botoes-preto-m711/kabum/94555/fa9ae93857c68faf0517ec6f73bcedf9.jpeg",
 "desconto": 56,
-"em": "2026-12-23T15:11",
-"nova": true
-},
-{
-"titulo": "Multivitaminico Multivitamin 60 tabs Dark Lab",
-"link": "https://magazineluiza.onelink.me/589508454/vxwshgym",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/multivitaminico-multivitamin-60-tabs-dark-lab/trevizosuplementos/9080/0388fffc5894f3fa908bcfb76219352c.jpeg",
-"desconto": 24,
 "em": "2026-12-23T15:11",
 "nova": true
 },
@@ -2885,14 +2884,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_897805-MLA99406580550_112025-V.webp",
 "desconto": "",
 "em": "2026-12-12T15:45:18"
-},
-{
-"titulo": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
-"link": "https://meli.la/2M2jfgD",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610931-MLA121520695252_122026-V.webp",
-"desconto": "",
-"em": "2026-12-12T15:20:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
