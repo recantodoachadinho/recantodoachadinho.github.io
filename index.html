@@ -36,12 +36,13 @@ a,button{color:inherit;-webkit-tap-highlight-color:transparent}
 .trilho{display:flex;width:max-content;animation:anda var(--t,40s) linear infinite}
 .anda:hover .trilho,.anda:focus-within .trilho{animation-play-state:paused}
 @keyframes anda{to{transform:translateX(-50%)}}
-#faixa{background:var(--faixa);color:var(--faixa-texto);font-size:13px;font-weight:700;padding:6px 0}
-#faixa span{padding-right:34px;white-space:nowrap}
+#faixa{background:var(--faixa);color:var(--faixa-texto);font-size:13px;font-weight:700}
+#faixa a{padding:11px 17px;white-space:nowrap;text-decoration:none}
+#faixa a:hover{text-decoration:underline}
 #faixa b{color:var(--faixa-b)}
 
 .topo{text-align:center;padding-top:20px}
-.marca{display:inline-flex;align-items:center;gap:12px;text-align:left}
+.marca{text-decoration:none;display:inline-flex;align-items:center;gap:12px;text-align:left}
 .marca img{width:60px;height:60px;border-radius:50%;border:2px solid var(--ouro);box-shadow:0 0 24px var(--logo)}
 .marca b{display:block;font:20px/1.15 var(--forte)}
 .zap.ig{margin-top:10px;background:linear-gradient(100deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4);border-color:#ffc2dc;box-shadow:0 8px 30px #dd2a7b40}
@@ -116,7 +117,7 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
 <main>
   <header class="topo">
     <div class="miolo">
-      <div class="marca"><img src="img/logo-amarelo.jpg" alt="" width="60" height="60"><div><b>Recanto dos Achadinhos</b></div></div>
+      <a class="marca" href="./" aria-label="Recanto dos Achadinhos, voltar ao início"><img src="img/logo-amarelo.jpg" alt="" width="60" height="60"><b>Recanto dos Achadinhos</b></a>
       <h1>Achadinho bom acaba rápido!</h1>
       <p class="sub">A gente garimpa as ofertas todo dia e te avisa na hora, de graça.</p>
       <p class="olho"><b>⚡ Passou no canal</b> · desconto do dia do post</p>
@@ -201,7 +202,8 @@ function andar(id, faz) {
   copia.forEach(e => { e.ariaHidden = "true"; e.tabIndex = -1; });
   pai.append(el("div", {className: "trilho"}, ...quentes.map(faz), ...copia));
 }
-andar("faixa", o => el("span", {}, "⚡ " + curto(o.titulo) + " ", el("b", {textContent: `▼${o.desconto}%`})));
+// Os mesmos produtos da vitrine logo abaixo: aqui o link é só para toque e mouse, para teclado e leitor de tela não passarem duas vezes.
+andar("faixa", o => el("a", {href: o.link, target: "_blank", rel: "sponsored noopener", tabIndex: -1}, "⚡ " + curto(o.titulo) + " ", el("b", {textContent: `▼${o.desconto}%`})));
 andar("vitrine", o => el("a", {className: "mini", href: o.link, target: "_blank", rel: "sponsored noopener"},
   ...selo(o.desconto), foto(o.imagem, ""), el("span", {textContent: o.titulo})));
 document.querySelector(".olho").hidden = !quentes.length;
