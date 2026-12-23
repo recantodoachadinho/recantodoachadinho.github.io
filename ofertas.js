@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo Chave Allen 13pçs 1,27- 10mm Preto Chave Torque",
+"link": "https://meli.la/1yEnDtQ",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890458-MLB117362553835_092026-O-jogo-chave-allen-13pcs-127-10mm-preto-chave-torque.webp",
+"desconto": 57,
+"em": "2026-12-23T14:50:32"
+},
+{
 "titulo": "Pacote De Macarrão com Ovos Penne Rigate 500g Barilla",
 "link": "https://meli.la/2uN8uq7",
 "categoria": "Mercado",
@@ -30,15 +38,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve5-ljmfyg33vvgq69",
 "desconto": 66,
 "em": "2026-12-23T14:08:36"
-},
-{
-"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
-"link": "https://meli.la/2iGts9B",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
-"desconto": 42,
-"em": "2026-12-23T14:05",
-"nova": true
 },
 {
 "titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
@@ -535,33 +534,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-de-caes-10-kg-galvanizado-gs/primaveramodas1968/14630922695/1ee0718377b252193db57606d6589eb6.jpeg",
 "desconto": 20,
 "em": "2026-12-22T09:55",
-"nova": true
-},
-{
-"titulo": "Jogo Soquetes Sextavado 1/4 Pol Com 10 Peças 135599 - MTX",
-"link": "https://magazineluiza.onelink.me/589508454/69b63mo7",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-soquetes-sextavado-1-4-pol-com-10-pecas-135599-mtx/ismaferferramentas/12922/12ba06dde95f8dcb06cfaed808c00437.jpeg",
-"desconto": 41,
-"em": "2026-12-22T09:54",
-"nova": true
-},
-{
-"titulo": "Lixadeira Orbital 1/4 135W 127V Titanium Platina com Base 110x100 mm e Coletor de Pó",
-"link": "https://magazineluiza.onelink.me/589508454/8i8yolg5",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/lixadeira-orbital-1-4-135w-127v-titanium-platina-com-base-110x100-mm-e-coletor-de-po/titaniumdobrasil/07658/1d817c5354a1f2d59810b942677bd547.jpeg",
-"desconto": 61,
-"em": "2026-12-22T09:54",
-"nova": true
-},
-{
-"titulo": "Jogo De Ferramentas Soquetes Encaixe 1/4 E 1/2 Pol. Catraca Reversível Aço Crv 94 Peças Com Maleta - Fasterr",
-"link": "https://magazineluiza.onelink.me/589508454/4t8o8jk0",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-ferramentas-soquetes-encaixe-1-4-e-1-2-pol-catraca-reversivel-aco-crv-94-pecas-com-maleta-fasterr/ddmaquinas/81728/64be6178bcac06a055206a45bd87a270.jpeg",
-"desconto": 34,
-"em": "2026-12-22T09:54",
 "nova": true
 },
 {
@@ -2851,14 +2823,6 @@ window.OFERTAS = [
 "em": "2026-12-12T12:00:16"
 },
 {
-"titulo": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
-"link": "https://meli.la/1JJVJTS",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-V.webp",
-"desconto": "",
-"em": "2026-12-12T11:55:18"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3043,15 +3007,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2uNwami",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_745417-MLA99485407418_112025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Jogo Chave Allen 13pçs 1,27- 10mm Preto Chave Torque",
-"link": "https://meli.la/1yEnDtQ",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_890458-MLB117362553835_092026-O-jogo-chave-allen-13pcs-127-10mm-preto-chave-torque.webp",
 "desconto": "",
 "em": "",
 "nova": true
