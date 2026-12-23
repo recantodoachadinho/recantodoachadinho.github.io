@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pacote De Macarrão com Ovos Penne Rigate 500g Barilla",
+"link": "https://meli.la/2uN8uq7",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_735581-MLA99444391700_112025-O.webp",
+"desconto": 66,
+"em": "2026-12-23T14:29:21"
+},
+{
 "titulo": "Lavadora de Alta Pressão WAP Atacama Black Potência 1400W Pressão 1500PSI Motor Universal",
 "link": "https://s.shopee.com.br/20xyeD7ZqJ",
 "categoria": "Ferramentas",
@@ -205,15 +213,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_849310-MLA95740337144_102025-O.webp",
 "desconto": 68,
 "em": "2026-12-22T14:19:15"
-},
-{
-"titulo": "Pacote De Macarrão com Ovos Penne Rigate 500g Barilla",
-"link": "https://meli.la/2uN8uq7",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_735581-MLA99444391700_112025-O.webp",
-"desconto": 66,
-"em": "2026-12-22T14:06",
-"nova": true
 },
 {
 "titulo": "Kettlebell 10kg Pintado Treino Funcional Em Casa Cor Preto",
@@ -2858,14 +2857,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-V.webp",
 "desconto": "",
 "em": "2026-12-12T11:55:18"
-},
-{
-"titulo": "Mini Pistola Massageadora Recarregável Massageador Muscular Portátil para Corpo e Face",
-"link": "https://s.shopee.com.br/LpSwvp87c",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mq7vdbeyxclee7",
-"desconto": "",
-"em": "2026-12-12T11:45:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
