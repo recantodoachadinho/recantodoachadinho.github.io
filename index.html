@@ -74,7 +74,10 @@ h1{font:clamp(34px,7.6vw,62px)/1.04 var(--forte);letter-spacing:-.03em;margin-to
 .procura{display:flex;align-items:center;justify-content:center;gap:10px}
 #busca{flex:1;min-width:0;max-width:560px;padding:12px 18px;font:600 16px system-ui,sans-serif;border:2px solid var(--linha);border-radius:999px;background:var(--painel);color:var(--texto)}
 #busca::placeholder{color:var(--fraco);opacity:1}
-#cats{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 4px;scrollbar-width:none;max-width:1080px;margin:auto}
+.corre{display:flex;align-items:center;max-width:1080px;margin:auto;padding:0 6px}
+.seta{flex:none;width:40px;height:40px;margin-top:6px;border:0;background:none;color:var(--botao);font:800 30px/1 system-ui,sans-serif;cursor:pointer}
+.seta:disabled{opacity:.25;cursor:default}
+#cats{flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;scroll-behavior:smooth;padding:10px 2px 4px;scrollbar-width:none}
 #cats::-webkit-scrollbar{display:none}
 #cats button{flex:none;font:700 14px system-ui,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--linha);background:var(--painel);cursor:pointer}
 #cats button[aria-pressed=true]{background:var(--ouro);border-color:var(--ouro);color:var(--escuro)}
@@ -107,8 +110,8 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
 #fixo .zap{margin:auto;padding:10px 16px;justify-content:center;max-width:420px;box-shadow:none}
 #fixo .zap svg{width:24px;height:24px}
 #fixo .zap b{font-size:16px}
-@media(min-width:760px){#cats{flex-wrap:wrap;justify-content:center}.barra{position:static;background:none}#lista,#ofertas{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.zap{transition:none}}  /* a faixa e a vitrine andam mesmo assim: escolha do dono do site */
+@media(min-width:760px){.seta{display:none}#cats{flex-wrap:wrap;justify-content:center}.barra{position:static;background:none}#lista,#ofertas{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}}
+@media(prefers-reduced-motion:reduce){html,#cats{scroll-behavior:auto}.card,.zap{transition:none}}  /* a faixa e a vitrine andam mesmo assim: escolha do dono do site */
 </style>
 </head>
 <body>
@@ -136,7 +139,11 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
     <h2 class="titulo miolo">Procure o seu achadinho</h2>
     <div class="barra">
       <div class="miolo procura"><button id="voltar" class="mais" type="button" aria-label="Voltar para todas as categorias" hidden>‹ Voltar</button><input id="busca" type="search" placeholder="🔎 Procure o produto" aria-label="Procurar produto"></div>
-      <nav id="cats" aria-label="Categorias"></nav>
+      <div class="corre">
+        <button class="seta" type="button" aria-label="Categorias anteriores">‹</button>
+        <nav id="cats" aria-label="Categorias"></nav>
+        <button class="seta" type="button" aria-label="Próximas categorias">›</button>
+      </div>
     </div>
     <div class="miolo">
       <h2 class="secao" id="t-videos">🎬 Dos vídeos</h2>
@@ -220,12 +227,21 @@ function aosPoucos(caixa, itens, passo, faz, rotulo) {
   caixa.replaceChildren(...leva(0));
 }
 
+// Setas das categorias (só no celular): andam quase uma tela e apagam quando não há mais para aquele lado.
+const [antes, depois] = document.querySelectorAll(".seta");
+antes.onclick = () => nav.scrollBy(-nav.clientWidth * .8, 0);
+depois.onclick = () => nav.scrollBy(nav.clientWidth * .8, 0);
+function setas() { antes.disabled = nav.scrollLeft < 4; depois.disabled = nav.scrollLeft + nav.clientWidth > nav.scrollWidth - 4; }
+nav.addEventListener("scroll", setas);
+addEventListener("resize", setas);
+
 function mostrar() {
   nav.replaceChildren(...["Todos", ...usadas].map(c => el("button", {
     textContent: (c === "Todos" ? "✨ Todos " + todas.length : `${emoji[c] || "🛍️"} ${c} ${todas.filter(p => p.cat === c).length}`),
     ariaPressed: c === cat, onclick: () => escolher(c)})));
   const ativa = nav.querySelector("[aria-pressed=true]");
-  if (ativa) nav.scrollLeft = ativa.offsetLeft - (nav.clientWidth - ativa.offsetWidth) / 2;
+  if (ativa) nav.scrollLeft = ativa.offsetLeft - nav.offsetLeft - (nav.clientWidth - ativa.offsetWidth) / 2;
+  setas();
   const q = sem(busca.value.trim());
   const passa = (p, ...txt) => (cat === "Todos" || p.cat === cat) && (!q || sem(txt.join(" ")).includes(q));
   const achados = produtos.filter(p => passa(p, p.nome, p.cat, p.categoria, p.descricao, p.palavra));
