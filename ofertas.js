@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient ECM10",
+"link": "https://meli.la/1gPuknn",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890103-MLA99508244310_112025-O.webp",
+"desconto": 31,
+"em": "2026-12-23T15:04:40"
+},
+{
 "titulo": "Jogo Chave Allen 13pçs 1,27- 10mm Preto Chave Torque",
 "link": "https://meli.la/1yEnDtQ",
 "categoria": "Ferramentas",
@@ -38,6 +46,15 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve5-ljmfyg33vvgq69",
 "desconto": 66,
 "em": "2026-12-23T14:08:36"
+},
+{
+"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
+"link": "https://meli.la/2iGts9B",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
+"desconto": 42,
+"em": "2026-12-23T14:05",
+"nova": true
 },
 {
 "titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
@@ -223,15 +240,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient ECM10",
-"link": "https://meli.la/1gPuknn",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_890103-MLA99508244310_112025-O.webp",
-"desconto": 31,
-"em": "2026-12-22T14:05",
-"nova": true
-},
-{
 "titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
 "link": "https://meli.la/2zqj313",
 "categoria": "Fitness",
@@ -280,24 +288,6 @@ window.OFERTAS = [
 "em": "2026-12-22T11:58:23"
 },
 {
-"titulo": "Bicicleta Infantil Aro 20 TK3 Flip Fire Preto com Banco de Mobilete Freio V-Brake",
-"link": "https://magazineluiza.onelink.me/589508454/lvofwxa3",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bicicleta-infantil-aro-20-tk3-flip-fire-preto-com-banco-de-mobilete-freio-v-brake/magazineluiza/238292000/52e925cfad8823f7f7da209dff281cb4.jpg",
-"desconto": 61,
-"em": "2026-12-22T11:54",
-"nova": true
-},
-{
-"titulo": "Chinelo Slide Infantil Masculino Molekinho 2417.100 - Chumbo - 29/30",
-"link": "https://magazineluiza.onelink.me/589508454/aba27u50",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/chinelo-slide-infantil-masculino-molekinho-2417-100-chumbo-29-30/sarahcalcados/207677/9dc57357a01bfaf9ca27c321632eba83.jpeg",
-"desconto": 43,
-"em": "2026-12-22T11:54",
-"nova": true
-},
-{
 "titulo": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
 "link": "https://meli.la/1aHbryh",
 "categoria": "Cosméticos",
@@ -341,51 +331,6 @@ window.OFERTAS = [
 "em": "2026-12-22T11:11:15"
 },
 {
-"titulo": "Smartphone Samsung Galaxy S25 Ultra 256GB Titânio - Azul 5G + Smartwatch Galaxy Watch8 40mm Grafite",
-"link": "https://magazineluiza.onelink.me/589508454/g0j7spo2",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-samsung-galaxy-s25-ultra-256gb-titanio-azul-5g-smartwatch-galaxy-watch8-40mm-grafite/magazineluiza/239217300/e48e8216389317d5957157128257d3dd.jpg",
-"desconto": 55,
-"em": "2026-12-22T11:00",
-"nova": true
-},
-{
-"titulo": "Shorts Hering Masculino",
-"link": "https://magazineluiza.onelink.me/589508454/652gmjs5",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/shorts-hering-masculino/zattini/9nc-74lc-138-05/54937fc6db9ba1700f2505c59a9d4da4.jpeg",
-"desconto": 46,
-"em": "2026-12-22T10:59",
-"nova": true
-},
-{
-"titulo": "Smartwatch Samsung Galaxy Watch8 40mm Branco 32GB Bluetooth",
-"link": "https://magazineluiza.onelink.me/589508454/1eo30vba",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/smartwatch-samsung-galaxy-watch8-40mm-branco-32gb-bluetooth/magazineluiza/240352800/af35d93b12c827445aa28ae4a6b3f186.jpg",
-"desconto": 64,
-"em": "2026-12-22T10:59",
-"nova": true
-},
-{
-"titulo": "Relógio Smartwatch W10 Mini Pro 42mm Feminino Masculino Tela Amoled Responde Mensagens 1GB Memória - Microwear",
-"link": "https://magazineluiza.onelink.me/589508454/2jagn52t",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/relogio-smartwatch-w10-mini-pro-42mm-feminino-masculino-tela-amoled-responde-mensagens-1gb-memoria-microwear/magazineej/sw034preto/7be546e1bbd19f8782ad98796f13d1e1.jpeg",
-"desconto": 58,
-"em": "2026-12-22T10:59",
-"nova": true
-},
-{
-"titulo": "Calça Cargo Masculina Sarja Larga Streetwear Militar Tática Bolsos Laterais Baggy Casual Skatista - Nobrand",
-"link": "https://magazineluiza.onelink.me/589508454/g9evd3gk",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/calca-cargo-masculina-sarja-larga-streetwear-militar-tatica-bolsos-laterais-baggy-casual-skatista-nobrand/primestaroficial/cargobegep/452ff2f18306c268b37f18bce1aed979.jpeg",
-"desconto": 55,
-"em": "2026-12-22T10:58",
-"nova": true
-},
-{
 "titulo": "Areia Higiênica Granulado Para Gatos 4kg Mandioca + Minerais Controle De Odores Alta Absorção Econômica Biodegradável Não Suja Patinhas Rende Mais Banheiro Sanitário Pet Super Premium",
 "link": "https://meli.la/1f3PnVG",
 "categoria": "Petshop",
@@ -410,15 +355,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_697835-MLA117269994412_102026-O.webp",
 "desconto": 70,
 "em": "2026-12-22T10:56",
-"nova": true
-},
-{
-"titulo": "Barra de Proteína Whey Grego 40g 12 Unidades Nutrata",
-"link": "https://magazineluiza.onelink.me/589508454/fix9x7lr",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-whey-grego-40g-12-unidades-nutrata/powerupsuplementos/314630/e974e0d38ea7102d8e094bf0b98babdc.jpg",
-"desconto": 41,
-"em": "2026-12-22T10:55",
 "nova": true
 },
 {
@@ -449,38 +385,11 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Biscoito Milka Choco Sticks 112g",
-"link": "https://magazineluiza.onelink.me/589508454/m15w8zlr",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-milka-choco-sticks-112g/divvino/3771953/f280ce0e9b222b0fa59c5bf60af44f7a.jpeg",
-"desconto": 39,
-"em": "2026-12-22T10:53",
-"nova": true
-},
-{
-"titulo": "Barra De Cereal AVELÃ Com Chocolate 24 Unidades 22g NUTRY",
-"link": "https://magazineluiza.onelink.me/589508454/zuej2w8k",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-cereal-avela-com-chocolate-24-unidades-22g-nutry/marsilatacadista/1319804/96e78603057d5090a03f98fa05f32abd.jpeg",
-"desconto": 33,
-"em": "2026-12-22T10:53",
-"nova": true
-},
-{
 "titulo": "Escova Secadora Britânia Bivolt 1300w Soft Bec07r Original Rosa 127/220v",
 "link": "https://meli.la/2NRVZ8a",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_878925-MLA121532297759_112026-O.webp",
 "desconto": 24,
-"em": "2026-12-22T10:52",
-"nova": true
-},
-{
-"titulo": "Barra De Cereal Aveia Com Banana e Mel Nutry Com 24 Unidades de 22g",
-"link": "https://magazineluiza.onelink.me/589508454/dkoaj51u",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-cereal-aveia-com-banana-e-mel-nutry-com-24-unidades-de-22g/marsilatacadista/1319798/448288e07b251fad8acbeb93ae20b7a8.jpeg",
-"desconto": 36,
 "em": "2026-12-22T10:52",
 "nova": true
 },
@@ -491,15 +400,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
 "desconto": 35,
 "em": "2026-12-22T10:51",
-"nova": true
-},
-{
-"titulo": "Desodorante Aerossol Dove Original Tradicional 150ml",
-"link": "https://magazineluiza.onelink.me/589508454/7goxmigg",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/desodorante-aerossol-dove-original-tradicional-150ml/drogaclaraoficial/581392/c2ca997f322c61703f6f4c6eced9494a.jpeg",
-"desconto": 44,
-"em": "2026-12-22T10:50",
 "nova": true
 },
 {
@@ -519,69 +419,6 @@ window.OFERTAS = [
 "em": "2026-12-22T10:21:51"
 },
 {
-"titulo": "Comedouro Bebedouro Popular Gato e Cachorro Elevado Pet Mdf - Mestre Pet",
-"link": "https://magazineluiza.onelink.me/589508454/l8keezgp",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-bebedouro-popular-gato-e-cachorro-elevado-pet-mdf-mestre-pet/mestrepet/cmd-pop-duplo-inox-a/b720bdaa1f35a0aca3c1e311e9c933a9.jpeg",
-"desconto": 50,
-"em": "2026-12-22T09:55",
-"nova": true
-},
-{
-"titulo": "Comedouro de Cães 10 kg Galvanizado - GS",
-"link": "https://magazineluiza.onelink.me/589508454/9q0bzghp",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-de-caes-10-kg-galvanizado-gs/primaveramodas1968/14630922695/1ee0718377b252193db57606d6589eb6.jpeg",
-"desconto": 20,
-"em": "2026-12-22T09:55",
-"nova": true
-},
-{
-"titulo": "Eudora Niina Secrets Hidra Glow Base Líquida Natural 00 30ml",
-"link": "https://magazineluiza.onelink.me/589508454/o50yxbjo",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/eudora-niina-secrets-hidra-glow-base-liquida-natural-00-30ml/amobeleza/4641/a57e04adefb46a64bda090800dea6c08.jpg",
-"desconto": 27,
-"em": "2026-12-22T09:52",
-"nova": true
-},
-{
-"titulo": "Base Líquida Bruna Tavares BT Skin 40ml Efeito Natural Matte Leve Média Cobertura -",
-"link": "https://magazineluiza.onelink.me/589508454/ngch0hu4",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-bruna-tavares-bt-skin-40ml-efeito-natural-matte-leve-media-cobertura/upcomfort/base-bruna-tavares-f30/ff01f1b7266b759372297e502893dd28.jpeg",
-"desconto": 33,
-"em": "2026-12-22T09:52",
-"nova": true
-},
-{
-"titulo": "Pijama Adulto Feminino Inverno Suede Manga Longa Blusa Poá Calça Lisa P ao GG - KM MODA INTIMA",
-"link": "https://magazineluiza.onelink.me/589508454/3zr6mbm0",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/pijama-adulto-feminino-inverno-suede-manga-longa-blusa-poa-calca-lisa-p-ao-gg-km-moda-intima/kmintimamoda/029gpoa/3f2d4ec6b70b0c4c8900210124727aa2.jpeg",
-"desconto": 56,
-"em": "2026-12-22T09:51",
-"nova": true
-},
-{
-"titulo": "Macacão Feminino Pantacourt Plus Size Soltinho Moda Verão Saruel Feminina Moda Grande Macacão Feminino Lindo - M&N",
-"link": "https://magazineluiza.onelink.me/589508454/lsmemt2h",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/macacao-feminino-pantacourt-plus-size-soltinho-moda-verao-saruel-feminina-moda-grande-macacao-feminino-lindo-m-n/sgmodas1/macpantacmcvrdb/a66b03dcafe8cb44958004fc75ecefbc.jpeg",
-"desconto": 31,
-"em": "2026-12-22T09:50",
-"nova": true
-},
-{
-"titulo": "Baby doll pijama feminino curto verão confortável estampado alça regulagem Mavique",
-"link": "https://magazineluiza.onelink.me/589508454/ylrsfjxu",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/baby-doll-pijama-feminino-curto-verao-confortavel-estampado-alca-regulagem-mavique/maviquemodaslingerieltda/k500007301/2f60d7803cd578fe378bc35d009fecd7.jpeg",
-"desconto": 26,
-"em": "2026-12-22T09:50",
-"nova": true
-},
-{
 "titulo": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
 "link": "https://meli.la/2Smn3G8",
 "categoria": "Cosméticos",
@@ -596,87 +433,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_655957-MLB119796031636_112026-O-sutia-olimpo-bourbon-demillus-taca-dupla-sem-bojo-e-sem-aro.webp",
 "desconto": 68,
 "em": "2026-12-22T09:34:32"
-},
-{
-"titulo": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Cyclone até 21 min Branco (ERG21)",
-"link": "https://magazineluiza.onelink.me/589508454/t9r9tj9a",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-cyclone-ate-21-min-branco-erg21/electrolux/2002975/745fd8f6ed362599712ab5809f97b288.jpeg",
-"desconto": 56,
-"em": "2026-12-22T09:15",
-"nova": true
-},
-{
-"titulo": "Aspirador de Pó Vertical e de Mão HIGH SPEED BLACK 2 em 1, 1,2L 1300W WAP",
-"link": "https://magazineluiza.onelink.me/589508454/89jvdv9a",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/aspirador-de-po-vertical-e-de-mao-high-speed-black-2-em-1-12l-1300w-wap/techshop/aspwap00012/e90809986b4dbf0a133d765c0199958e.jpeg",
-"desconto": 52,
-"em": "2026-12-22T09:15",
-"nova": true
-},
-{
-"titulo": "Boné trucker beisebol vintage aba curvada motocicleta ajustável unissex - SWG",
-"link": "https://magazineluiza.onelink.me/589508454/ohcm8wsa",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bone-trucker-beisebol-vintage-aba-curvada-motocicleta-ajustavel-unissex-swg/shopping-wgltda/v-bn06d/597964f73a29a8b84b6a7200bca27b76.jpeg",
-"desconto": 67,
-"em": "2026-12-22T09:14",
-"nova": true
-},
-{
-"titulo": "Boné Clássico Masculino Aba Curva Ajustável Black Volk",
-"link": "https://magazineluiza.onelink.me/589508454/lotzwuxh",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bone-classico-masculino-aba-curva-ajustavel-black-volk/mutiraodasmarcas/bn-26710-pt/ef7a11be09b0f48b2a64511491ef46d6.jpeg",
-"desconto": 31,
-"em": "2026-12-22T09:14",
-"nova": true
-},
-{
-"titulo": "Pulseira Masculina Grumet Lacraia 5mm Folheada A Ouro 18k - AMIR JOIAS",
-"link": "https://magazineluiza.onelink.me/589508454/9lfifyqt",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/pulseira-masculina-grumet-lacraia-5mm-folheada-a-ouro-18k-amir-joias/amirjoias/pulac5mmou/517a0866e6a3318dda5ac1e636930795.jpeg",
-"desconto": 41,
-"em": "2026-12-22T09:14",
-"nova": true
-},
-{
-"titulo": "Corda De Pular Profissional Ajustável Fitness Treino Em Casa Academia Exercício Funcional Funcional Hiit Cardio Top Leve Resistente Bom para Emagrecer Speed Rop - JaTaí Sports",
-"link": "https://magazineluiza.onelink.me/589508454/t2nvng1y",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/corda-de-pular-profissional-ajustavel-fitness-treino-em-casa-academia-exercicio-funcional-funcional-hiit-cardio-top-leve-resistente-bom-para-emagrecer-speed-rop-jatai-sports/lojatudipet/cordadepular/abdb86cbe3a8f121418c527752b661c4.jpeg",
-"desconto": 54,
-"em": "2026-12-22T09:13",
-"nova": true
-},
-{
-"titulo": "Teclado Gamer Mecânico Xzone GTM-01",
-"link": "https://magazineluiza.onelink.me/589508454/y9gftj5l",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/teclado-gamer-mecanico-xzone-gtm-01/mercadofaciloficial/741/02484d55c80e4255040d2776bd8c48d7.jpg",
-"desconto": 85,
-"em": "2026-12-22T09:12",
-"nova": true
-},
-{
-"titulo": "Notebook Lenovo IdeaPad Slim 3 83MM0004BO AMD Ryzen 7 8GB RAM 512GB SSD 15,3\" Windows 11",
-"link": "https://magazineluiza.onelink.me/589508454/yx1khcn3",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/notebook-lenovo-ideapad-slim-3-83mm0004bo-amd-ryzen-7-8gb-ram-512gb-ssd-153-windows-11/magazineluiza/242541100/004a7df9696438f7c95f57dd2794bf71.jpg",
-"desconto": 54,
-"em": "2026-12-22T09:12",
-"nova": true
-},
-{
-"titulo": "Teclado Mecânico Gamer Rise Mode GM1 White, RGB, Switch Outemu Blue - RM-TCM-GM1-WBLUE",
-"link": "https://magazineluiza.onelink.me/589508454/mxp2d0p2",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-blue-rm-tcm-gm1-wblue/kabum/506053/a6f777e0c8505194d5bfe09826c7a688.jpeg",
-"desconto": 69,
-"em": "2026-12-22T09:12",
-"nova": true
 },
 {
 "titulo": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
@@ -2813,14 +2569,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702440-MLB101659022807_122025-V-conjunto-alfaiataria-calca-pantalona-e-cropped-linho.webp",
 "desconto": "",
 "em": "2026-12-12T12:05:17"
-},
-{
-"titulo": "Escova Alisadora de Cabelos Multifuncional - Alisador: pente elétrico Aquecimento Durável Uso molhado e seco",
-"link": "https://s.shopee.com.br/AAJOWinsC2",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkyqn19jn56n8d",
-"desconto": "",
-"em": "2026-12-12T12:00:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
