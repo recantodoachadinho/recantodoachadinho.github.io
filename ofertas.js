@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
+"link": "https://magazineluiza.onelink.me/589508454/roraah8o",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-gamer-nightmare-cj01-clanm-teclado-mouse-fone-mousepad-preto-marca/pontonetinformaticashop/nightmarecj01/02e4ba5ccb8936a24c3f2e22182231a3.jpeg",
+"desconto": 28,
+"em": "2026-12-23T19:41:51"
+},
+{
 "titulo": "Ração Úmida Sachê Granplus Frango Gatos Adultos Castrados Caixa Com 18 Sachês - 85g - gran plus",
 "link": "https://magazineluiza.onelink.me/589508454/nsqqprip",
 "categoria": "Petshop",
@@ -367,15 +375,6 @@ window.OFERTAS = [
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_839177-MLA99334736794_112025-O.webp",
 "desconto": 14,
-"em": "2026-12-23T15:10",
-"nova": true
-},
-{
-"titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
-"link": "https://magazineluiza.onelink.me/589508454/roraah8o",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-gamer-nightmare-cj01-clanm-teclado-mouse-fone-mousepad-preto-marca/pontonetinformaticashop/nightmarecj01/02e4ba5ccb8936a24c3f2e22182231a3.jpeg",
-"desconto": 28,
 "em": "2026-12-23T15:10",
 "nova": true
 },
@@ -2867,14 +2866,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_972975-MLA119492766682_112026-V.webp",
 "desconto": "",
 "em": "2026-12-12T16:35:18"
-},
-{
-"titulo": "ZL02 Relógio Inteligente Smartwatch Relogio Relógio Smartwatch Feminino à Prova d'Água Frete Grátis",
-"link": "https://s.shopee.com.br/9AQtOb4wuQ",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjezcx59qtc355",
-"desconto": "",
-"em": "2026-12-12T16:25:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
