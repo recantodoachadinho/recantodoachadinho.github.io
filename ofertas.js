@@ -1,11 +1,46 @@
 window.OFERTAS = [
 {
+"titulo": "Carregador Samsung Turbo 15W Micro USB (v8) Original Garantia 6 Meses",
+"link": "https://magazineluiza.onelink.me/589508454/4wz19uzq",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-samsung-turbo-15w-micro-usb-v8-original-garantia-6-meses/reescomercioeletronico/carregssg15wbr/5269b5176d5f61b5134fab0dd0c2b70c.jpeg",
+"desconto": 45,
+"em": "2026-12-23T20:13:44"
+},
+{
+"titulo": "Colchão de Pet Animal Grande Porte Preto Cama Lavável 100cm - SB",
+"link": "https://magazineluiza.onelink.me/589508454/b5mfi2js",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/colchao-de-pet-animal-grande-porte-preto-cama-lavavel-100cm-sb/fullflash/16022973398/97e71ef9fd61b72114c334e423a63778.jpeg",
+"desconto": 14,
+"em": "2026-12-23T20:06",
+"nova": true
+},
+{
 "titulo": "Kit 2 Arranhador Gato Protetor Sofá Adesivo Parede 50x30cm",
 "link": "https://meli.la/31bsyqb",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_788481-MLB110798182546_052026-O-kit-2-arranhador-gato-protetor-sofa-adesivo-parede-50x30cm.webp",
 "desconto": 12,
 "em": "2026-12-23T20:05:32"
+},
+{
+"titulo": "Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso",
+"link": "https://meli.la/2MQvLjz",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-O.webp",
+"desconto": 56,
+"em": "2026-12-23T20:05",
+"nova": true
+},
+{
+"titulo": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+"link": "https://magazineluiza.onelink.me/589508454/gxhv2ldd",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d/kabum/102770/be93e7ed81e88240e26c4ec35a651bb2.jpeg",
+"desconto": 15,
+"em": "2026-12-23T20:05",
+"nova": true
 },
 {
 "titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
@@ -212,15 +247,6 @@ window.OFERTAS = [
 "em": "2026-12-23T16:13:32"
 },
 {
-"titulo": "Carregador Samsung Turbo 15W Micro USB (v8) Original Garantia 6 Meses",
-"link": "https://magazineluiza.onelink.me/589508454/4wz19uzq",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-samsung-turbo-15w-micro-usb-v8-original-garantia-6-meses/reescomercioeletronico/carregssg15wbr/5269b5176d5f61b5134fab0dd0c2b70c.jpeg",
-"desconto": 45,
-"em": "2026-12-23T16:10",
-"nova": true
-},
-{
 "titulo": "Carregador Turbo Fonte 30w Usb-c+ Cabo Compatível com IPhone 11 12 13 14 Pro X XR XS - agold",
 "link": "https://magazineluiza.onelink.me/589508454/68z3ws78",
 "categoria": "Celular",
@@ -280,6 +306,15 @@ window.OFERTAS = [
 "categoria": "Petshop",
 "imagem": "https://a-static.mlcdn.com.br/470x352/racao-granplus-para-gatos-adultos-castrados-frango-e-arroz-10kg-gran-plus/petz/20001310000147/e769088ab31aad7a2f2759b940188544.jpeg",
 "desconto": 23,
+"em": "2026-12-23T16:07",
+"nova": true
+},
+{
+"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
+"link": "https://magazineluiza.onelink.me/589508454/rg07n0ew",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
+"desconto": 11,
 "em": "2026-12-23T16:07",
 "nova": true
 },
@@ -2831,14 +2866,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_722710-MLA116718642433_082026-V.webp",
 "desconto": "",
 "em": "2026-12-12T17:10:18"
-},
-{
-"titulo": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
-"link": "https://meli.la/1vuUCrk",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_774002-MLA99575745486_122025-V.webp",
-"desconto": "",
-"em": "2026-12-12T16:45:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
