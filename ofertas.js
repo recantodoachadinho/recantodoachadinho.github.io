@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Natal Luz de rua modelo boneca casa Luz de rua mini vila Luz de rua decorações de Natal",
+"link": "https://s.shopee.com.br/1CvtJCMij",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve5-ljmfyg33vvgq69",
+"desconto": 66,
+"em": "2026-12-23T14:08:36"
+},
+{
+"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
+"link": "https://meli.la/2iGts9B",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
+"desconto": 42,
+"em": "2026-12-23T14:05",
+"nova": true
+},
+{
 "titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
 "link": "https://meli.la/12cisKv",
 "categoria": "Ferramentas",
@@ -2849,14 +2866,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874695-MLB117658328489_092026-V.webp",
 "desconto": "",
 "em": "2026-12-12T11:30:18"
-},
-{
-"titulo": "Sérum Facial Bakuchiol Barubt Óleo Firmador 30ml Lavanda",
-"link": "https://meli.la/1NSRMcS",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_705031-CBT116488668146_092026-V.webp",
-"desconto": "",
-"em": "2026-12-12T11:20:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
