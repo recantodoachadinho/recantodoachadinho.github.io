@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Suporte Para Celular E Tablet De Mesa Com Regulagem Ergonômica Para Postura Correta",
+"link": "https://s.shopee.com.br/907kdxDW2v",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mrzm3htf0ah187",
+"desconto": 71,
+"em": "2026-12-23T15:27:36"
+},
+{
 "titulo": "4l Alimentador De Ração Para Cães E Gatos Dispensador Newpet - Bivolt",
 "link": "https://s.shopee.com.br/3LTNf4aaDr",
 "categoria": "Petshop",
@@ -2696,14 +2704,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
 "desconto": "",
 "em": "2026-12-12T12:35:17"
-},
-{
-"titulo": "Acessórios de moda óculos de sol retangulares masculinos, óculos de sol clássicos de marca de luxo, óculos de sol para d",
-"link": "https://s.shopee.com.br/50bIZdDY4a",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mp95u7itbnd8f5",
-"desconto": "",
-"em": "2026-12-12T12:20:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
