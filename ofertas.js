@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "KIT 5: Cropped Alça Grossa Suplex - Cropped Feminino - Croppeds de Alça Larga - Diversas Combinações",
+"link": "https://s.shopee.com.br/70MdGr0nPe",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv9dekfvpibl05",
+"desconto": 45,
+"em": "2026-12-23T20:51:17"
+},
+{
 "titulo": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
 "link": "https://magazineluiza.onelink.me/589508454/gxhv2ldd",
 "categoria": "Informática",
@@ -2849,14 +2857,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mmk4b0te89hcc3",
 "desconto": "",
 "em": "2026-12-12T17:40:18"
-},
-{
-"titulo": "Filamento Petg 1,75mm 1kg Para Impressora 3d Branco Ou Preto",
-"link": "https://meli.la/1iw6m1J",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906130-MLB117708016986_102026-V-filamento-petg-175mm-1kg-para-impressora-3d-branco-ou-preto.webp",
-"desconto": "",
-"em": "2026-12-12T17:20:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
