@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Refil Remendo Macarrão para Pneus 20, 30, 40 ou 50 Unidades Reparo para Carro, Moto e Bicicleta",
+"link": "https://s.shopee.com.br/3g6E3hLMsS",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mnlwd5h6rsow40",
+"desconto": 20,
+"em": "2026-12-23T17:04:20"
+},
+{
 "titulo": "Coleira Antiparasitário Para Pulgas Msd Scalibor 48cm Unidade",
 "link": "https://meli.la/2UDrHei",
 "categoria": "Petshop",
@@ -2786,14 +2794,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652182-MLA113971474078_072026-V.webp",
 "desconto": "",
 "em": "2026-12-12T14:15:17"
-},
-{
-"titulo": "Trena Fita Métrica Aço Inoxidável 7.5/10m carbono Medição De Alta Precisão trena Profissional Obra Fluorescente Trava 7M",
-"link": "https://s.shopee.com.br/9AQrbMnsjV",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-muunk7a2dxc2d7",
-"desconto": "",
-"em": "2026-12-12T14:00:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
