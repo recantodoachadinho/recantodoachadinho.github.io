@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+"link": "https://magazineluiza.onelink.me/589508454/gxhv2ldd",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d/kabum/102770/be93e7ed81e88240e26c4ec35a651bb2.jpeg",
+"desconto": 15,
+"em": "2026-12-23T20:23:17"
+},
+{
 "titulo": "Carregador Samsung Turbo 15W Micro USB (v8) Original Garantia 6 Meses",
 "link": "https://magazineluiza.onelink.me/589508454/4wz19uzq",
 "categoria": "Celular",
@@ -30,15 +38,6 @@ window.OFERTAS = [
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-O.webp",
 "desconto": 56,
-"em": "2026-12-23T20:05",
-"nova": true
-},
-{
-"titulo": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
-"link": "https://magazineluiza.onelink.me/589508454/gxhv2ldd",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d/kabum/102770/be93e7ed81e88240e26c4ec35a651bb2.jpeg",
-"desconto": 15,
 "em": "2026-12-23T20:05",
 "nova": true
 },
@@ -2858,14 +2857,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906130-MLB117708016986_102026-V-filamento-petg-175mm-1kg-para-impressora-3d-branco-ou-preto.webp",
 "desconto": "",
 "em": "2026-12-12T17:20:16"
-},
-{
-"titulo": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
-"link": "https://meli.la/1i1Vsfr",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_722710-MLA116718642433_082026-V.webp",
-"desconto": "",
-"em": "2026-12-12T17:10:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
