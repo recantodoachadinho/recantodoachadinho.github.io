@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Colchonete Academia EVA 100x50cm Tapete Yoga Pilates Fitness",
+"link": "https://s.shopee.com.br/6q3D0Phze5",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mtdx6pha9iip4f",
+"desconto": 32,
+"em": "2026-12-23T14:16:34"
+},
+{
 "titulo": "Natal Luz de rua modelo boneca casa Luz de rua mini vila Luz de rua decorações de Natal",
 "link": "https://s.shopee.com.br/1CvtJCMij",
 "categoria": "Kids",
@@ -2858,14 +2866,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614856-MLA120686087680_112026-V.webp",
 "desconto": "",
 "em": "2026-12-12T11:35:18"
-},
-{
-"titulo": "Kit Hidrabene Linha Clareadora Sabonete Serum E Protetor 70",
-"link": "https://meli.la/1GAB39C",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874695-MLB117658328489_092026-V.webp",
-"desconto": "",
-"em": "2026-12-12T11:30:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
