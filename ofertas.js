@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
+"link": "https://magazineluiza.onelink.me/589508454/3mfaa9u7",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/whey-vitafor-beijinho-900g-alta-proteina/naturalleenutrition/wp900bj/fa2c633b27b59993d08bf715017bfedc.jpeg",
+"desconto": 25,
+"em": "2026-12-23T18:06",
+"nova": true
+},
+{
+"titulo": "Edredom c/ Bordado Casal Queen Dupla Face Avulso Avelã - MICROFIBRA - Ateliê e cia",
+"link": "https://magazineluiza.onelink.me/589508454/352fonv1",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/edredom-c-bordado-casal-queen-dupla-face-avulso-avela-microfibra-atelie-e-cia/atelieeciabordadosltda/16016985660/bfeba7c3fb7402ce809e41b33b32a43e.jpeg",
+"desconto": 27,
+"em": "2026-12-23T18:06",
+"nova": true
+},
+{
 "titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
 "link": "https://magazineluiza.onelink.me/589508454/tdefvzoc",
 "categoria": "Casa",
