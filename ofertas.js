@@ -365,6 +365,15 @@ window.OFERTAS = [
 "nova": true
 },
 {
+"titulo": "Coleira Antiparasita Scalibor 65 cm Proteção 4 Meses Pulgas e Mosquitos",
+"link": "https://meli.la/1yNcvhd",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_908706-MLA118066167113_092026-O.webp",
+"desconto": 52,
+"em": "2026-12-22T10:57",
+"nova": true
+},
+{
 "titulo": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
 "link": "https://meli.la/2xKMFAM",
 "categoria": "Fitness",
@@ -3376,6 +3385,15 @@ window.OFERTAS = [
 "link": "https://meli.la/1ryu6gn",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_825287-MLA120240896570_112026-O.webp",
+"desconto": "",
+"em": "",
+"nova": true
+},
+{
+"titulo": "Coleira Peitoral Com Guia Para Cachorro Pet Cães Blisdog Cor Preto Tamanho Grande",
+"link": "https://meli.la/2ur2Az8",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_641376-MLA106760649984_022026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
