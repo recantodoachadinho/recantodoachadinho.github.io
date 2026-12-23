@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 2 Arranhador Gato Protetor Sofá Adesivo Parede 50x30cm",
+"link": "https://meli.la/31bsyqb",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_788481-MLB110798182546_052026-O-kit-2-arranhador-gato-protetor-sofa-adesivo-parede-50x30cm.webp",
+"desconto": 12,
+"em": "2026-12-23T20:05:32"
+},
+{
 "titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
 "link": "https://magazineluiza.onelink.me/589508454/roraah8o",
 "categoria": "Informática",
@@ -106,15 +114,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-tabuleiro-war-o-jogo-da-estrategia-inteligencia-grow/brinkantostore/gw-2000/08887b952c37d53ee119fa09499384b4.jpeg",
 "desconto": 31,
 "em": "2026-12-23T17:09",
-"nova": true
-},
-{
-"titulo": "Kit 2 Arranhador Gato Protetor Sofá Adesivo Parede 50x30cm",
-"link": "https://meli.la/31bsyqb",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_788481-MLB110798182546_052026-O-kit-2-arranhador-gato-protetor-sofa-adesivo-parede-50x30cm.webp",
-"desconto": 12,
-"em": "2026-12-23T17:08",
 "nova": true
 },
 {
@@ -540,24 +539,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_622058-MLB113942589751_062026-O-kit-12-filtros-refil-fonte-pet-bebedouro-para-bebedouro-gato.webp",
 "desconto": 63,
 "em": "2026-12-22T20:51:28"
-},
-{
-"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
-"link": "https://magazineluiza.onelink.me/589508454/1gvjtscs",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
-"desconto": 11,
-"em": "2026-12-22T20:05",
-"nova": true
-},
-{
-"titulo": "Batom Retro Matte MAC",
-"link": "https://magazineluiza.onelink.me/589508454/52cxuzuk",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/batom-retro-matte-mac/epocacosmeticos-integra/39889/8367d0aa5f50005965d364e0644aefbd.jpeg",
-"desconto": 26,
-"em": "2026-12-22T20:05",
-"nova": true
 },
 {
 "titulo": "Rímel Máscara de Cílios Super Volume Efeito Boneca Belle Angel",
@@ -2858,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_774002-MLA99575745486_122025-V.webp",
 "desconto": "",
 "em": "2026-12-12T16:45:18"
-},
-{
-"titulo": "Mouse Pad Gamer Rhead Red High End Studios Grande 80x30cm, Speed com Borda Costurada e Base Antiderrapante",
-"link": "https://meli.la/2dmTpP5",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_972975-MLA119492766682_112026-V.webp",
-"desconto": "",
-"em": "2026-12-12T16:35:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
