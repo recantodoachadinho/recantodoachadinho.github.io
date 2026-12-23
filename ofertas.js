@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Paleta De Sombras Refresh Bt Coca-cola Bruna Tavares",
+"link": "https://meli.la/28Lm4KQ",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_839286-MLA100852698024_122025-O.webp",
+"desconto": 66,
+"em": "2026-12-23T16:24:18"
+},
+{
 "titulo": "Filamento Impressora 3d Print Pulse PET G 1.75mm Importado Alta Qualidade",
 "link": "https://s.shopee.com.br/1gL6UVM7cY",
 "categoria": "Informática",
@@ -2797,14 +2805,6 @@ window.OFERTAS = [
 "em": "2026-12-12T13:50:17"
 },
 {
-"titulo": "Conjunto Plus Size Calça E Blusa Feminino Alfaiataria Duna",
-"link": "https://meli.la/33ZxyAd",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_967487-MLB117416577051_092026-V-conjunto-plus-size-calca-e-blusa-feminino-alfaiataria-duna.webp",
-"desconto": "",
-"em": "2026-12-12T13:25:17"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2854,15 +2854,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1WziP2d",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Kit Braé Stages Hydration Shampoo,cond,másc + Essential 60ml",
-"link": "https://meli.la/2AVmxFG",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_940545-MLA120434484083_102026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -3093,15 +3084,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Creme Hidratante Facial Pele De Porcelana Kokeshi 30g",
-"link": "https://meli.la/2mJFmVt",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_604521-MLA112919538560_072026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
 "titulo": "Calça Jeans Cargo Baggy Masculina Streetwear Mesclada P A Gg",
 "link": "https://meli.la/31xn56V",
 "categoria": "Roupas masculinas",
@@ -3133,15 +3115,6 @@ window.OFERTAS = [
 "link": "https://meli.la/33Vt4bZ",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_996687-MLA100107438143_122025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Maybelline SuperStay Matte Ink Batom Líquido Matte Longa Duração 16H com Aplicador Preciso, Não Transfere e Cor Intensa, Acabamento Matte Confortável, Brown Edition Cor Insider, 5ml",
-"link": "https://meli.la/1jnCPr5",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_844768-MLA84424653345_052025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -3223,15 +3196,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2ugkLyq",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_989007-MLA99405715766_112025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Paleta De Sombras Refresh Bt Coca-cola Bruna Tavares",
-"link": "https://meli.la/28Lm4KQ",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_839286-MLA100852698024_122025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
