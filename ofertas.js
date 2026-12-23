@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
+"link": "https://meli.la/12cisKv",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_703943-MLA118826651754_102026-O.webp",
+"desconto": 34,
+"em": "2026-12-23T13:59:33"
+},
+{
 "titulo": "Kit 12 Filtros Refil Fonte Pet Bebedouro Para Bebedouro Gato",
 "link": "https://meli.la/1HT8xPv",
 "categoria": "Petshop",
@@ -90,15 +98,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/biscoito-choco-biscuit-ao-leite-nestle-78g/marsilatacadista/1301373/9e46a44502351544e88c927b5ab0ca47.jpeg",
 "desconto": 60,
 "em": "2026-12-22T18:17:34"
-},
-{
-"titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
-"link": "https://meli.la/12cisKv",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_703943-MLA118826651754_102026-O.webp",
-"desconto": 34,
-"em": "2026-12-22T18:05",
-"nova": true
 },
 {
 "titulo": "Bermuda Masculina Brim Sarja Short Masculino Cargo Plus Size Com Bolso Bermuda Casual Esportiva",
@@ -2858,14 +2857,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_705031-CBT116488668146_092026-V.webp",
 "desconto": "",
 "em": "2026-12-12T11:20:18"
-},
-{
-"titulo": "Aparelho Massageador de Ombro com Aquecimento, Alivia Dor e Tensão Muscular, Recarregável, Massageador Elétrico Portátil",
-"link": "https://s.shopee.com.br/40ilJfbAgE",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mtengfmmxwcj8d",
-"desconto": "",
-"em": "2026-12-12T11:10:25"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
