@@ -1,5 +1,148 @@
 window.OFERTAS = [
 {
+"titulo": "4l Alimentador De Ração Para Cães E Gatos Dispensador Newpet - Bivolt",
+"link": "https://s.shopee.com.br/3LTNf4aaDr",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rend-m2gccezunnje65",
+"desconto": 35,
+"em": "2026-12-23T15:15:30"
+},
+{
+"titulo": "Mouse Gamer Redragon Cobra, Chroma RGB, 12400 DPI, 8 Botões, Preto - M711",
+"link": "https://magazineluiza.onelink.me/589508454/zspwhacp",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/mouse-gamer-redragon-cobra-chroma-rgb-12400-dpi-8-botoes-preto-m711/kabum/94555/fa9ae93857c68faf0517ec6f73bcedf9.jpeg",
+"desconto": 56,
+"em": "2026-12-23T15:11",
+"nova": true
+},
+{
+"titulo": "Multivitaminico Multivitamin 60 tabs Dark Lab",
+"link": "https://magazineluiza.onelink.me/589508454/vxwshgym",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/multivitaminico-multivitamin-60-tabs-dark-lab/trevizosuplementos/9080/0388fffc5894f3fa908bcfb76219352c.jpeg",
+"desconto": 24,
+"em": "2026-12-23T15:11",
+"nova": true
+},
+{
+"titulo": "Chocolate Em Pó 50% Cacau 1,01kg - Sicao",
+"link": "https://meli.la/2p7s4Kz",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_839177-MLA99334736794_112025-O.webp",
+"desconto": 14,
+"em": "2026-12-23T15:10",
+"nova": true
+},
+{
+"titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
+"link": "https://magazineluiza.onelink.me/589508454/roraah8o",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-gamer-nightmare-cj01-clanm-teclado-mouse-fone-mousepad-preto-marca/pontonetinformaticashop/nightmarecj01/02e4ba5ccb8936a24c3f2e22182231a3.jpeg",
+"desconto": 28,
+"em": "2026-12-23T15:10",
+"nova": true
+},
+{
+"titulo": "Webcam Full HD Logitech C920s com Microfone Embutido, Proteção de Privacidade, Widescreen 1080p, Compatível Logitech Capture - 960-001257",
+"link": "https://magazineluiza.onelink.me/589508454/f2hnajaj",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/webcam-full-hd-logitech-c920s-com-microfone-embutido-protecao-de-privacidade-widescreen-1080p-compativel-logitech-capture-960-001257/kabum/103431/0585d81a6abfd3411ec044ab306e64a3.jpeg",
+"desconto": 14,
+"em": "2026-12-23T15:10",
+"nova": true
+},
+{
+"titulo": "Red Bull Energético Tropical 250ml 4 latas",
+"link": "https://magazineluiza.onelink.me/589508454/lcpmlm5s",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/red-bull-energetico-tropical-250ml-4-latas/magazineluiza/227154600/4834f60c9eb1bb24ee35fc754355ace3.jpg",
+"desconto": 18,
+"em": "2026-12-23T15:09",
+"nova": true
+},
+{
+"titulo": "Cápsula Nescafé Dolce Gusto Café Au Lait 10 Cápsulas",
+"link": "https://magazineluiza.onelink.me/589508454/u7lh6p5q",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/capsula-nescafe-dolce-gusto-cafe-au-lait-10-capsulas/magazineluiza/236554600/b2a162074b99ec499ea45f94ed65407e.jpg",
+"desconto": 28,
+"em": "2026-12-23T15:09",
+"nova": true
+},
+{
+"titulo": "Red Bull Energético Energy Drink 355ml 4 latas",
+"link": "https://magazineluiza.onelink.me/589508454/hsld94iv",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/red-bull-energetico-energy-drink-355ml-4-latas/magazineluiza/227150900/91fea07b18a1dab2136be393c90c87f7.jpg",
+"desconto": 16,
+"em": "2026-12-23T15:09",
+"nova": true
+},
+{
+"titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
+"link": "https://meli.la/17W9Bda",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
+"desconto": 25,
+"em": "2026-12-23T15:08",
+"nova": true
+},
+{
+"titulo": "Multímetro Digital Profissional Portátil Bateria Bip Md-180l - BE PLACE Telecom",
+"link": "https://magazineluiza.onelink.me/589508454/eidtx3ma",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-profissional-portatil-bateria-bip-md-180l-be-place-telecom/beplaceshopping/7899718700608/fc20c021ee6f5f56eb9f02b222a3ffa0.jpeg",
+"desconto": 38,
+"em": "2026-12-23T15:07",
+"nova": true
+},
+{
+"titulo": "Soprador de Folhas a Gasolina 26cc 0,9HP Lateral Portátil Leve Potente e Profissional Carbon Fak",
+"link": "https://magazineluiza.onelink.me/589508454/fmwp5cik",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/soprador-de-folhas-a-gasolina-26cc-09hp-lateral-portatil-leve-potente-e-profissional-carbon-fak/valencestore001/606629/42284b936bd9fdc5d9edf1fc7116fe99.jpeg",
+"desconto": 50,
+"em": "2026-12-23T15:07",
+"nova": true
+},
+{
+"titulo": "Multímetro Digital Foxlux co Medição AC/DC, Resistência e Display LCD",
+"link": "https://magazineluiza.onelink.me/589508454/qw7betak",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-foxlux-co-medicao-ac-dc-resistencia-e-display-lcd/lismateriasparaconstrucao/multimetrofox41/334e9be6b6913fe351b7229ec3c311db.jpeg",
+"desconto": 42,
+"em": "2026-12-23T15:07",
+"nova": true
+},
+{
+"titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
+"link": "https://meli.la/1RHhmBe",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
+"desconto": 30,
+"em": "2026-12-23T15:06",
+"nova": true
+},
+{
+"titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
+"link": "https://magazineluiza.onelink.me/589508454/tdefvzoc",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/continentalcenter/301360340151000191/6488306487c24526864b998909ba808b.jpeg",
+"desconto": 19,
+"em": "2026-12-23T15:05",
+"nova": true
+},
+{
+"titulo": "Cortina Blackout em Tecido com Voil 2,80m x 2,30m - Marias Enxoval Cortinas",
+"link": "https://magazineluiza.onelink.me/589508454/3t55ite1",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/cortina-blackout-em-tecido-com-voil-280m-x-230m-marias-enxoval-cortinas/mcasaenxovais/bvl-280230m-br/f0fe94593d6320fcdc07dbe49b78200f.jpeg",
+"desconto": 28,
+"em": "2026-12-23T15:05",
+"nova": true
+},
+{
 "titulo": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient ECM10",
 "link": "https://meli.la/1gPuknn",
 "categoria": "Casa",
@@ -2561,14 +2704,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mp95u7itbnd8f5",
 "desconto": "",
 "em": "2026-12-12T12:20:16"
-},
-{
-"titulo": "Conjunto Alfaiataria Calça Pantalona E Cropped Linho",
-"link": "https://meli.la/1y3o5Md",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702440-MLB101659022807_122025-V-conjunto-alfaiataria-calca-pantalona-e-cropped-linho.webp",
-"desconto": "",
-"em": "2026-12-12T12:05:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
