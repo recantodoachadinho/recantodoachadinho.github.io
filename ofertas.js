@@ -1,5 +1,21 @@
 window.OFERTAS = [
 {
+"titulo": "Kettlebell 10kg Pintado Treino Funcional Em Casa Cor Preto",
+"link": "https://meli.la/1QHapbi",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_982657-MLB113098257373_062026-O-kettlebell-10kg-pintado-treino-funcional-em-casa-cor-preto.webp",
+"desconto": 15,
+"em": "2026-12-23T15:44:16"
+},
+{
+"titulo": "Alumínio Escorredor Armazenamento De Cozinha Rack De Toalhas Esponja Drenagem De Sabonete Prateleira",
+"link": "https://s.shopee.com.br/4B2V7RoIzH",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratf-mak7fwnovjps6f",
+"desconto": 46,
+"em": "2026-12-23T15:33:33"
+},
+{
 "titulo": "Suporte Para Celular E Tablet De Mesa Com Regulagem Ergonômica Para Postura Correta",
 "link": "https://s.shopee.com.br/907kdxDW2v",
 "categoria": "Celular",
@@ -380,15 +396,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_849310-MLA95740337144_102025-O.webp",
 "desconto": 68,
 "em": "2026-12-22T14:19:15"
-},
-{
-"titulo": "Kettlebell 10kg Pintado Treino Funcional Em Casa Cor Preto",
-"link": "https://meli.la/1QHapbi",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_982657-MLB113098257373_062026-O-kettlebell-10kg-pintado-treino-funcional-em-casa-cor-preto.webp",
-"desconto": 15,
-"em": "2026-12-22T14:05",
-"nova": true
 },
 {
 "titulo": "Roda Abdominal Retorno Automático Preto 4 Rodas",
@@ -2688,22 +2695,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736417-MLB117036873113_092026-V-vestido-longo-feminino-elegante-duna-fenda-lateral-festa.webp",
 "desconto": "",
 "em": "2026-12-12T12:55:16"
-},
-{
-"titulo": "Chinelo Nuvem Ergonômico Unissex Slide Flexível Conforto",
-"link": "https://meli.la/2XE3Es4",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_929020-MLB120656851473_112026-V-chinelo-nuvem-ergonmico-unissex-slide-flexivel-conforto.webp",
-"desconto": "",
-"em": "2026-12-12T12:45:16"
-},
-{
-"titulo": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-"link": "https://meli.la/1ACWhuZ",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-"desconto": "",
-"em": "2026-12-12T12:35:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
