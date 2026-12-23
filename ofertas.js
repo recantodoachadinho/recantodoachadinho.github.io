@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Úmida Sachê Granplus Frango Gatos Adultos Castrados Caixa Com 18 Sachês - 85g - gran plus",
+"link": "https://magazineluiza.onelink.me/589508454/nsqqprip",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-umida-sache-granplus-frango-gatos-adultos-castrados-caixa-com-18-saches-85g-gran-plus/lbpet/lb-05120/75c45775ba2f947c4fea55d1af9c5119.jpeg",
+"desconto": 24,
+"em": "2026-12-23T19:20:30"
+},
+{
 "titulo": "Kit 2 Camisas Térmicas Masculinas Segunda Pele UV 50+ Manga Longa Dry Fit Academia Corrida",
 "link": "https://s.shopee.com.br/1LiIDW4Z5P",
 "categoria": "Roupas masculinas",
@@ -107,15 +115,6 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_931087-MLA100025900529_122025-O.webp",
 "desconto": 42,
-"em": "2026-12-23T17:07",
-"nova": true
-},
-{
-"titulo": "Ração Úmida Sachê Granplus Frango Gatos Adultos Castrados Caixa Com 18 Sachês - 85g - gran plus",
-"link": "https://magazineluiza.onelink.me/589508454/nsqqprip",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-umida-sache-granplus-frango-gatos-adultos-castrados-caixa-com-18-saches-85g-gran-plus/lbpet/lb-05120/75c45775ba2f947c4fea55d1af9c5119.jpeg",
-"desconto": 24,
 "em": "2026-12-23T17:07",
 "nova": true
 },
@@ -2876,14 +2875,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjezcx59qtc355",
 "desconto": "",
 "em": "2026-12-12T16:25:18"
-},
-{
-"titulo": "Jogo De Chave Boca E Estrela Combinada 12 Pçs Aço 6-22 Mm Cromada Profissional Tkch12 The Black Tools",
-"link": "https://meli.la/2ZaYFVv",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610242-MLA107057310600_022026-V.webp",
-"desconto": "",
-"em": "2026-12-12T15:55:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
