@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Colar Choker Feminino Elo Coração 40cm Folheado A Prata 925",
+"link": "https://meli.la/24Nd3sC",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_995275-MLB78826872515_082024-O-colar-choker-feminino-elo-coracao-40cm-folheado-a-prata-925.webp",
+"desconto": 75,
+"em": "2026-12-23T18:29:23"
+},
+{
 "titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
 "link": "https://magazineluiza.onelink.me/589508454/3mfaa9u7",
 "categoria": "Fitness",
@@ -2887,14 +2895,6 @@ window.OFERTAS = [
 "em": "2026-12-12T15:20:17"
 },
 {
-"titulo": "Kit Maleta de Ferramentas Caixa de Ferramenta Maleta Grande Reforçada Organizador MONTE SEU KIT!",
-"link": "https://s.shopee.com.br/9KkKzVHmUK",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mleieo1zr75z8f",
-"desconto": "",
-"em": "2026-12-12T15:10:31"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3043,15 +3043,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1v2gF1p",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_675106-MLB113075132096_072026-O-legging-com-saia-fitness-feminina-poliamida-leg-premium.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Colar Choker Feminino Elo Coração 40cm Folheado A Prata 925",
-"link": "https://meli.la/24Nd3sC",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_995275-MLB78826872515_082024-O-colar-choker-feminino-elo-coracao-40cm-folheado-a-prata-925.webp",
 "desconto": "",
 "em": "",
 "nova": true
