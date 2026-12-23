@@ -1,5 +1,112 @@
 window.OFERTAS = [
 {
+"titulo": "Conjunto de brincos femininos de prata pequenos 12 pares de brincos femininos de prata moda brinco de amor geométrico",
+"link": "https://s.shopee.com.br/A00G8iJ7rE",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/fd3b8270a757b19ab4e21306fc73eff4",
+"desconto": 59,
+"em": "2026-12-23T17:13:18"
+},
+{
+"titulo": "Piscina de Bolinha Barbie 25 Bolinhas - Fun",
+"link": "https://magazineluiza.onelink.me/589508454/ppnn12oy",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/piscina-de-bolinha-barbie-25-bolinhas-fun/magazineluiza/181301100/3d202be3f06609bf449e1de169ff85fc.jpg",
+"desconto": 27,
+"em": "2026-12-23T17:09",
+"nova": true
+},
+{
+"titulo": "Jogo De Tabuleiro War O Jogo Da Estratégia Inteligencia Grow",
+"link": "https://magazineluiza.onelink.me/589508454/n8rzaago",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-tabuleiro-war-o-jogo-da-estrategia-inteligencia-grow/brinkantostore/gw-2000/08887b952c37d53ee119fa09499384b4.jpeg",
+"desconto": 31,
+"em": "2026-12-23T17:09",
+"nova": true
+},
+{
+"titulo": "Kit 2 Arranhador Gato Protetor Sofá Adesivo Parede 50x30cm",
+"link": "https://meli.la/31bsyqb",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_788481-MLB110798182546_052026-O-kit-2-arranhador-gato-protetor-sofa-adesivo-parede-50x30cm.webp",
+"desconto": 12,
+"em": "2026-12-23T17:08",
+"nova": true
+},
+{
+"titulo": "Secador de Cabelos Mondial Preto 2000W SCN-01",
+"link": "https://meli.la/2HPTd1g",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931087-MLA100025900529_122025-O.webp",
+"desconto": 42,
+"em": "2026-12-23T17:07",
+"nova": true
+},
+{
+"titulo": "Ração Úmida Sachê Granplus Frango Gatos Adultos Castrados Caixa Com 18 Sachês - 85g - gran plus",
+"link": "https://magazineluiza.onelink.me/589508454/nsqqprip",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-umida-sache-granplus-frango-gatos-adultos-castrados-caixa-com-18-saches-85g-gran-plus/lbpet/lb-05120/75c45775ba2f947c4fea55d1af9c5119.jpeg",
+"desconto": 24,
+"em": "2026-12-23T17:07",
+"nova": true
+},
+{
+"titulo": "Desodorante Antitranspirante Aerossol sérum pró-ceramidas + ácido hialurônico, 2 em 1: antitranspirante e skincare Dove Original proteção de 72h com 1/4 de creme hidratante 250ml",
+"link": "https://meli.la/1xT8w34",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
+"desconto": 29,
+"em": "2026-12-23T17:06",
+"nova": true
+},
+{
+"titulo": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
+"link": "https://meli.la/1fksDij",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-O.webp",
+"desconto": 31,
+"em": "2026-12-23T17:06",
+"nova": true
+},
+{
+"titulo": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
+"link": "https://meli.la/1uq8Yvj",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-O.webp",
+"desconto": 29,
+"em": "2026-12-23T17:06",
+"nova": true
+},
+{
+"titulo": "Sérum Facial Fortalecedor Vichy Minéral 89",
+"link": "https://magazineluiza.onelink.me/589508454/593trj50",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/serum-facial-fortalecedor-vichy-mineral-89/epocacosmeticos-integra/24491/00eb1be116481d20dd9ffaa97c75df77.jpeg",
+"desconto": 21,
+"em": "2026-12-23T17:05",
+"nova": true
+},
+{
+"titulo": "Wella Professionals Fusion - Máscara Capilar",
+"link": "https://magazineluiza.onelink.me/589508454/3wn9z846",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/wella-professionals-fusion-mascara-capilar/epocacosmeticos-integra/42650/549b6a95ff09153da42aac5d8e5e7e0a.jpeg",
+"desconto": 18,
+"em": "2026-12-23T17:05",
+"nova": true
+},
+{
+"titulo": "Euce AntiPigment Dual Sérum Facial Clareador 30ml - Euceri",
+"link": "https://magazineluiza.onelink.me/589508454/e8tkidtd",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/euce-antipigment-dual-serum-facial-clareador-30ml-euceri/glamourvariedadesltda/f935f702666511f0a82f42010a480899/6d655f147cda51a18bdbd7ffa92bf0a6.jpeg",
+"desconto": 23,
+"em": "2026-12-23T17:05",
+"nova": true
+},
+{
 "titulo": "Refil Remendo Macarrão para Pneus 20, 30, 40 ou 50 Unidades Reparo para Carro, Moto e Bicicleta",
 "link": "https://s.shopee.com.br/3g6E3hLMsS",
 "categoria": "Mercado",
@@ -486,15 +593,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_850016-MLB104914881342_012026-O-mini-soprador-ar-turbo-portatil-potente-recarregavel-limpeza.webp",
 "desconto": 62,
 "em": "2026-12-22T17:16:32"
-},
-{
-"titulo": "Colágeno Tipo I e II Nutrify Collagen Renew - em Pó 300g Limão Natural",
-"link": "https://magazineluiza.onelink.me/589508454/iuaq528h",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/colageno-tipo-i-e-ii-nutrify-collagen-renew-em-po-300g-limao-natural/magazineluiza/237881400/65113cf680f0fe9dbe27c9af147f0205.jpg",
-"desconto": 23,
-"em": "2026-12-22T17:05",
-"nova": true
 },
 {
 "titulo": "Ultra Band Faixa elástica intensidade Forte Treino em Casa",
@@ -2786,14 +2884,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_690841-MLA107661404837_022026-V.webp",
 "desconto": "",
 "em": "2026-12-12T14:30:17"
-},
-{
-"titulo": "Chave De Impacto A Bateria 21V 1/2\" Pol 2400 Rpm Bivolt Com Acessórios E Maleta The Black Tools",
-"link": "https://meli.la/13PJthM",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652182-MLA113971474078_072026-V.webp",
-"desconto": "",
-"em": "2026-12-12T14:15:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
