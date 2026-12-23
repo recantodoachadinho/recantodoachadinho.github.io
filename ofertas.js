@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lavadora de Alta Pressão WAP Atacama Black Potência 1400W Pressão 1500PSI Motor Universal",
+"link": "https://s.shopee.com.br/20xyeD7ZqJ",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8257w-msllcryekooyf9",
+"desconto": 38,
+"em": "2026-12-23T14:24:19"
+},
+{
 "titulo": "Colchonete Academia EVA 100x50cm Tapete Yoga Pilates Fitness",
 "link": "https://s.shopee.com.br/6q3D0Phze5",
 "categoria": "Fitness",
@@ -2858,14 +2866,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mq7vdbeyxclee7",
 "desconto": "",
 "em": "2026-12-12T11:45:17"
-},
-{
-"titulo": "Cetaphil Creme Hidratante Corporal Para Pele Seca E Sensível 453g Neutra",
-"link": "https://meli.la/2nUcuqp",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614856-MLA120686087680_112026-V.webp",
-"desconto": "",
-"em": "2026-12-12T11:35:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
