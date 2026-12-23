@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "BGM-Desodorante Natural Pedra Cristal De Sal 60g Unisex Hi Cool,Anti Odor / Mau Odor / Sem Alumínio",
+"link": "https://s.shopee.com.br/60U8s4Hz5Q",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824j1-mpdoziczen7za3",
+"desconto": 20,
+"em": "2026-12-23T16:00:30"
+},
+{
 "titulo": "Kettlebell 10kg Pintado Treino Funcional Em Casa Cor Preto",
 "link": "https://meli.la/1QHapbi",
 "categoria": "Fitness",
@@ -2687,14 +2695,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_863681-MLB100006494572_122025-V-bolsa-tote-daily-clear-gocase-leve-moderna-e-minimalista.webp",
 "desconto": "",
 "em": "2026-12-12T13:10:19"
-},
-{
-"titulo": "Vestido Longo Feminino Elegante Duna Fenda Lateral Festa",
-"link": "https://meli.la/2bSQaph",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736417-MLB117036873113_092026-V-vestido-longo-feminino-elegante-duna-fenda-lateral-festa.webp",
-"desconto": "",
-"em": "2026-12-12T12:55:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
