@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
+"link": "https://magazineluiza.onelink.me/589508454/tdefvzoc",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/continentalcenter/301360340151000191/6488306487c24526864b998909ba808b.jpeg",
+"desconto": 19,
+"em": "2026-12-23T17:49:41"
+},
+{
 "titulo": "Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto",
 "link": "https://meli.la/2X8U8uH",
 "categoria": "Celular",
@@ -409,15 +417,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
 "desconto": 30,
 "em": "2026-12-23T15:06",
-"nova": true
-},
-{
-"titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
-"link": "https://magazineluiza.onelink.me/589508454/tdefvzoc",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/continentalcenter/301360340151000191/6488306487c24526864b998909ba808b.jpeg",
-"desconto": 19,
-"em": "2026-12-23T15:05",
 "nova": true
 },
 {
@@ -2876,14 +2875,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mleieo1zr75z8f",
 "desconto": "",
 "em": "2026-12-12T15:10:31"
-},
-{
-"titulo": "Kit Brocas Furadeira Jogo Brocas 16 peças furadeira Madeira Ferro Concreto",
-"link": "https://s.shopee.com.br/7AfnFmn7MI",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-824gu-mplnzq2abbbf3c",
-"desconto": "",
-"em": "2026-12-12T14:55:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
