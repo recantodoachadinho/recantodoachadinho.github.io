@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 2 Camisas Térmicas Masculinas Segunda Pele UV 50+ Manga Longa Dry Fit Academia Corrida",
+"link": "https://s.shopee.com.br/1LiIDW4Z5P",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mt467pmx6squ95",
+"desconto": 25,
+"em": "2026-12-23T19:06:31"
+},
+{
+"titulo": "100% Whey Protein Concentrado Max Titanium 900g - Baunilha",
+"link": "https://magazineluiza.onelink.me/589508454/ozymi56r",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/100-whey-protein-concentrado-max-titanium-900g-baunilha/magazineluiza/230921000/dda4d7d4efc5b67efb2e0aaac6d837ad.jpg",
+"desconto": 37,
+"em": "2026-12-23T19:05",
+"nova": true
+},
+{
 "titulo": "Multivitaminico Multivitamin 60 tabs Dark Lab",
 "link": "https://magazineluiza.onelink.me/589508454/vxwshgym",
 "categoria": "Fitness",
@@ -574,15 +591,6 @@ window.OFERTAS = [
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_948500-MLB121158477548_122026-O-kit-6-brinquedos-para-filhote-cachorro-pet-mordedor.webp",
 "desconto": 11,
-"em": "2026-12-22T19:06",
-"nova": true
-},
-{
-"titulo": "Pasta de amendoim sabor Leite em Pó com Whey Protein 600g - Dr Peanut - Dr. Peanut",
-"link": "https://magazineluiza.onelink.me/589508454/3d3iumjb",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/pasta-de-amendoim-sabor-leite-em-po-com-whey-protein-600g-dr-peanut-dr-peanut/jaysuplementosalimentares/87f8e222dd5311ed99d74201ac185033/e17690a51d86fe0c6a6d4998e76dabf2.jpeg",
-"desconto": 22,
 "em": "2026-12-22T19:06",
 "nova": true
 },
@@ -2876,14 +2884,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610242-MLA107057310600_022026-V.webp",
 "desconto": "",
 "em": "2026-12-12T15:55:18"
-},
-{
-"titulo": "Parafusadeira E Furadeira De Impacto Wap Wf 700k10",
-"link": "https://meli.la/24HZ2Ei",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_897805-MLA99406580550_112025-V.webp",
-"desconto": "",
-"em": "2026-12-12T15:45:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
