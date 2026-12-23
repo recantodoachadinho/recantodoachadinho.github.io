@@ -38,7 +38,6 @@ a,button{color:inherit;-webkit-tap-highlight-color:transparent}
 @keyframes anda{to{transform:translateX(-50%)}}
 #faixa{background:var(--faixa);color:var(--faixa-texto);font-size:13px;font-weight:700}
 #faixa a{padding:11px 17px;white-space:nowrap;text-decoration:none}
-#faixa a:hover{text-decoration:underline}
 #faixa b{color:var(--faixa-b)}
 
 .topo{text-align:center;padding-top:20px}
@@ -102,6 +101,7 @@ h1{font:clamp(34px,7.6vw,62px)/1.04 var(--forte);letter-spacing:-.03em;margin-to
 #como li::before{content:counter(p);grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--ouro);color:var(--escuro);font:17px/1 var(--forte)}
 #como li b{color:var(--texto);font-size:16px}
 footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96px}
+#subir{position:fixed;right:14px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:6;width:48px;height:48px;border-radius:50%;border:2px solid #fff;background:var(--botao);color:#fff;font:800 22px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px #0b1d4a55}
 #fixo{position:fixed;inset:auto 0 0;z-index:6;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--fundo) 45%);transition:transform .25s,visibility .25s}
 #fixo.fora{transform:translateY(110%);visibility:hidden}
 #fixo .zap{margin:auto;padding:10px 16px;justify-content:center;max-width:420px;box-shadow:none}
@@ -159,6 +159,7 @@ footer{text-align:center;font-size:13px;color:var(--fraco);padding:36px 16px 96p
   </section>
   <footer>Os links são de afiliado: posso ganhar uma comissão, sem custo extra para você. #publi</footer>
 </main>
+<button id="subir" type="button" aria-label="Voltar ao topo" onclick="window.scrollTo(0, 0)" hidden>↑</button>
 <div id="fixo" class="fora"><a class="zap" href="https://whatsapp.com/channel/0029Vb9ec8N7oQhm9iH0OH1w" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg><b>Receber no WhatsApp</b></a></div>
 <script src="produtos.js"></script>
 <script src="ofertas.js"></script>
@@ -230,7 +231,8 @@ function mostrar() {
   const achados = produtos.filter(p => passa(p, p.nome, p.cat, p.categoria, p.descricao, p.palavra));
   const achadasOf = ofertas.filter(o => passa(o, o.titulo, o.cat, o.categoria));
   const resumo = cat === "Todos" && !q;
-  aosPoucos(lista, achados, resumo ? 4 : 12, cartaoVideo, "Ver mais dos vídeos");
+  const passo = q ? 12 : 4;  // na busca vem mais de uma vez: a pessoa já disse o que quer
+  aosPoucos(lista, achados, passo, cartaoVideo, "Ver mais dos vídeos");
   if (resumo) {  // 3 categorias por vez, 4 ofertas em cada
     const grupos = usadas.map(c => [c, achadasOf.filter(o => o.cat === c)]).filter(g => g[1].length);
     aosPoucos(listaOf, grupos, 3, ([c, daqui]) => [
@@ -238,7 +240,7 @@ function mostrar() {
         ...(daqui.length > 4 ? [el("button", {className: "mais", textContent: `Ver as ${daqui.length}`, ariaLabel: `Ver as ${daqui.length} ofertas de ${c}`, onclick: () => escolher(c)})] : [])),
       ...daqui.slice(0, 4).map(cartaoOferta)], "Ver mais ofertas");
   } else {
-    aosPoucos(listaOf, achadasOf, 12, cartaoOferta, "Ver mais ofertas");
+    aosPoucos(listaOf, achadasOf, passo, cartaoOferta, "Ver mais ofertas");
   }
   document.getElementById("voltar").hidden = cat === "Todos";
   document.getElementById("t-videos").hidden = !achados.length;
@@ -257,6 +259,8 @@ const olheiro = new IntersectionObserver(es => {
   document.getElementById("fixo").classList.toggle("fora", naTela.size > 0);
 });
 document.querySelectorAll("main .zap").forEach(z => olheiro.observe(z));
+// A seta aparece quando o topo da página sai da tela.
+new IntersectionObserver(es => { document.getElementById("subir").hidden = es.at(-1).isIntersecting; }).observe(document.querySelector(".topo"));
 </script>
 </body>
 </html>
