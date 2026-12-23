@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Coleira Antiparasitário Para Pulgas Msd Scalibor 48cm Unidade",
+"link": "https://meli.la/2UDrHei",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_870187-MLA114452604619_072026-O.webp",
+"desconto": 49,
+"em": "2026-12-23T16:49:15"
+},
+{
 "titulo": "Paleta De Sombras Refresh Bt Coca-cola Bruna Tavares",
 "link": "https://meli.la/28Lm4KQ",
 "categoria": "Cosméticos",
@@ -593,15 +601,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
 "desconto": 63,
 "em": "2026-12-22T11:52",
-"nova": true
-},
-{
-"titulo": "Coleira Antiparasitário Para Pulgas Msd Scalibor 48cm Unidade",
-"link": "https://meli.la/2UDrHei",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_870187-MLA114452604619_072026-O.webp",
-"desconto": 49,
-"em": "2026-12-22T11:51",
 "nova": true
 },
 {
@@ -2795,14 +2794,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-muunk7a2dxc2d7",
 "desconto": "",
 "em": "2026-12-12T14:00:17"
-},
-{
-"titulo": "Conjunto Linho Feminino Camisa E Short Linha Premium",
-"link": "https://meli.la/1eHyasJ",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_920709-MLB84522482709_052025-V-conjunto-linho-feminino-camisa-e-short-linha-premium.webp",
-"desconto": "",
-"em": "2026-12-12T13:50:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
