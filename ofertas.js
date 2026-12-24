@@ -874,7 +874,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1f3PnVG",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_632907-MLA115701618116_092026-O.webp",
-"desconto": 51,
+"desconto": "",
 "em": "2026-12-22T10:57",
 "nova": true
 },
@@ -883,7 +883,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1yNcvhd",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_908706-MLA118066167113_092026-O.webp",
-"desconto": 52,
+"desconto": "",
 "em": "2026-12-22T10:57",
 "nova": true
 },
@@ -892,7 +892,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2xKMFAM",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_697835-MLA117269994412_102026-O.webp",
-"desconto": 70,
+"desconto": "",
 "em": "2026-12-22T10:56",
 "nova": true
 },
@@ -901,7 +901,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1BkTB7d",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_819000-MLA101180020755_122025-O.webp",
-"desconto": 33,
+"desconto": "",
 "em": "2026-12-22T10:55",
 "nova": true
 },
@@ -910,7 +910,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2T9Fz1c",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_646702-MLA91837435296_092025-O.webp",
-"desconto": 30,
+"desconto": "",
 "em": "2026-12-22T10:54",
 "nova": true
 },
@@ -919,7 +919,7 @@ window.OFERTAS = [
 "link": "https://meli.la/21UFDv4",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_905581-MLA99442314910_112025-O.webp",
-"desconto": 29,
+"desconto": "",
 "em": "2026-12-22T10:54",
 "nova": true
 },
@@ -928,7 +928,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2NRVZ8a",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_878925-MLA121532297759_112026-O.webp",
-"desconto": 24,
+"desconto": "",
 "em": "2026-12-22T10:52",
 "nova": true
 },
@@ -937,7 +937,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1tevwp5",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-22T10:51",
 "nova": true
 },
