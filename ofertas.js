@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
+"link": "https://meli.la/1fksDij",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-O.webp",
+"desconto": 31,
+"em": "2026-12-24T12:15:36"
+},
+{
 "titulo": "Película Privacidade De Vidro 3d Anti Espião Para iPhone",
 "link": "https://meli.la/2NM24gz",
 "categoria": "Celular",
@@ -301,15 +309,6 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
 "desconto": 29,
-"em": "2026-12-23T17:06",
-"nova": true
-},
-{
-"titulo": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
-"link": "https://meli.la/1fksDij",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-O.webp",
-"desconto": 31,
 "em": "2026-12-23T17:06",
 "nova": true
 },
@@ -2894,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_963872-MLB113955789959_062026-V-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43.webp",
 "desconto": "",
 "em": "2026-12-13T12:50:17"
-},
-{
-"titulo": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
-"link": "https://meli.la/2a5bZ3x",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-"desconto": "",
-"em": "2026-12-13T12:41:00"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
