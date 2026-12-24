@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Colchão de Pet Animal Grande Porte Preto Cama Lavável 100cm - SB",
+"link": "https://magazineluiza.onelink.me/589508454/b5mfi2js",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/colchao-de-pet-animal-grande-porte-preto-cama-lavavel-100cm-sb/fullflash/16022973398/97e71ef9fd61b72114c334e423a63778.jpeg",
+"desconto": 14,
+"em": "2026-12-24T14:41:41"
+},
+{
 "titulo": "Sérum Facial Fortalecedor Vichy Minéral 89",
 "link": "https://magazineluiza.onelink.me/589508454/593trj50",
 "categoria": "Cosméticos",
@@ -253,15 +261,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/carregador-samsung-turbo-15w-micro-usb-v8-original-garantia-6-meses/reescomercioeletronico/carregssg15wbr/5269b5176d5f61b5134fab0dd0c2b70c.jpeg",
 "desconto": 45,
 "em": "2026-12-23T20:13:44"
-},
-{
-"titulo": "Colchão de Pet Animal Grande Porte Preto Cama Lavável 100cm - SB",
-"link": "https://magazineluiza.onelink.me/589508454/b5mfi2js",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/colchao-de-pet-animal-grande-porte-preto-cama-lavavel-100cm-sb/fullflash/16022973398/97e71ef9fd61b72114c334e423a63778.jpeg",
-"desconto": 14,
-"em": "2026-12-23T20:06",
-"nova": true
 },
 {
 "titulo": "Kit 2 Arranhador Gato Protetor Sofá Adesivo Parede 50x30cm",
@@ -2921,14 +2920,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mscfys9bl6o4fc",
 "desconto": "",
 "em": "2026-12-13T14:25:12"
-},
-{
-"titulo": "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 220V",
-"link": "https://meli.la/1YKm6Uy",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_969245-MLA99639655414_122025-V.webp",
-"desconto": "",
-"em": "2026-12-13T14:05:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
