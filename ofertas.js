@@ -1,5 +1,50 @@
 window.OFERTAS = [
 {
+"titulo": "Urso Gigante Travesseiro Nasa Almofada Dog Xuxão Pelúcia",
+"link": "https://meli.la/1fDFVYp",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_893059-MLB104524505909_012026-O-urso-gigante-travesseiro-nasa-almofada-dog-xuxo-pelucia.webp",
+"desconto": 36,
+"em": "2026-12-24T14:07",
+"nova": true
+},
+{
+"titulo": "Fantasia Vestido Princesa Infantil Com Capa E Acessórios",
+"link": "https://meli.la/2w16WbF",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_969364-MLB118825476649_102026-O-fantasia-vestido-princesa-infantil-com-capa-e-acessorios.webp",
+"desconto": 55,
+"em": "2026-12-24T14:06",
+"nova": true
+},
+{
+"titulo": "Kit Blocos Magnéticos Peças De Montar Construção Brinquedo",
+"link": "https://meli.la/2dYEcts",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_916503-MLB106850902022_022026-O-kit-blocos-magneticos-pecas-de-montar-construcao-brinquedo.webp",
+"desconto": 35,
+"em": "2026-12-24T14:06",
+"nova": true
+},
+{
+"titulo": "Boneco Pelúcia Chase Patrulha Canina 1328 Sunny Brinquedos",
+"link": "https://meli.la/2LWhtNJ",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
+"desconto": 31,
+"em": "2026-12-24T14:06",
+"nova": true
+},
+{
+"titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amortecedores 4x4 Brinquedo Kizumba",
+"link": "https://meli.la/1yWJLe9",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
+"desconto": 53,
+"em": "2026-12-24T14:05",
+"nova": true
+},
+{
 "titulo": "Piscina de Bolinha Barbie 25 Bolinhas - Fun",
 "link": "https://magazineluiza.onelink.me/589508454/ppnn12oy",
 "categoria": "Kids",
