@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Mouse Sem Fio Bluetooth Recarregável  Gamer Ergonômico 2.4g",
+"link": "https://meli.la/2C8BgMo",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
+"desconto": 71,
+"em": "2026-12-24T17:10:31"
+},
+{
+"titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
+"link": "https://meli.la/1csZFfY",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
+"desconto": 47,
+"em": "2026-12-24T17:07",
+"nova": true
+},
+{
+"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
+"link": "https://meli.la/2iGts9B",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
+"desconto": 42,
+"em": "2026-12-24T17:06",
+"nova": true
+},
+{
+"titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
+"link": "https://meli.la/22tHT4G",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
+"desconto": 40,
+"em": "2026-12-24T17:06",
+"nova": true
+},
+{
+"titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+"link": "https://meli.la/1RMuAet",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
+"desconto": 48,
+"em": "2026-12-24T17:06",
+"nova": true
+},
+{
+"titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
+"link": "https://meli.la/2HP1RvT",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-O-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+"desconto": 48,
+"em": "2026-12-24T17:06",
+"nova": true
+},
+{
 "titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
 "link": "https://magazineluiza.onelink.me/589508454/3mfaa9u7",
 "categoria": "Fitness",
@@ -409,15 +462,6 @@ window.OFERTAS = [
 "em": "2026-12-23T17:13:18"
 },
 {
-"titulo": "Jogo De Tabuleiro War O Jogo Da Estratégia Inteligencia Grow",
-"link": "https://magazineluiza.onelink.me/589508454/n8rzaago",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/jogo-de-tabuleiro-war-o-jogo-da-estrategia-inteligencia-grow/brinkantostore/gw-2000/08887b952c37d53ee119fa09499384b4.jpeg",
-"desconto": 31,
-"em": "2026-12-23T17:09",
-"nova": true
-},
-{
 "titulo": "Secador de Cabelos Mondial Preto 2000W SCN-01",
 "link": "https://meli.la/2HPTd1g",
 "categoria": "Cosméticos",
@@ -442,24 +486,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-O.webp",
 "desconto": 29,
 "em": "2026-12-23T17:06",
-"nova": true
-},
-{
-"titulo": "Wella Professionals Fusion - Máscara Capilar",
-"link": "https://magazineluiza.onelink.me/589508454/3wn9z846",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/wella-professionals-fusion-mascara-capilar/epocacosmeticos-integra/42650/549b6a95ff09153da42aac5d8e5e7e0a.jpeg",
-"desconto": 18,
-"em": "2026-12-23T17:05",
-"nova": true
-},
-{
-"titulo": "Euce AntiPigment Dual Sérum Facial Clareador 30ml - Euceri",
-"link": "https://magazineluiza.onelink.me/589508454/e8tkidtd",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/euce-antipigment-dual-serum-facial-clareador-30ml-euceri/glamourvariedadesltda/f935f702666511f0a82f42010a480899/6d655f147cda51a18bdbd7ffa92bf0a6.jpeg",
-"desconto": 23,
-"em": "2026-12-23T17:05",
 "nova": true
 },
 {
@@ -2698,14 +2724,6 @@ window.OFERTAS = [
 "em": "2026-12-13T17:50:32"
 },
 {
-"titulo": "Tv 24 Polegadas Hd Digital Hdmi Usb Av Rf Controle",
-"link": "https://meli.la/2MsfCTr",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_855879-MLB119531999820_112026-V.webp",
-"desconto": "",
-"em": "2026-12-13T16:05:12"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2746,15 +2764,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1WziP2d",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Mouse Sem Fio Bluetooth Recarregável  Gamer Ergonômico 2.4g",
-"link": "https://meli.la/2C8BgMo",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
 "desconto": "",
 "em": "",
 "nova": true
