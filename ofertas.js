@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso",
+"link": "https://meli.la/2MQvLjz",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-O.webp",
+"desconto": 56,
+"em": "2026-12-24T09:17:17"
+},
+{
+"titulo": "Cama Pet Cachorro E Gato Impermeável Antifriagem Média",
+"link": "https://meli.la/1EwAJAS",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_757750-MLB120013899658_112026-O-cama-pet-cachorro-e-gato-impermeavel-antifriagem-media.webp",
+"desconto": 37,
+"em": "2026-12-24T09:05",
+"nova": true
+},
+{
 "titulo": "Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina",
 "link": "https://s.shopee.com.br/4LLwc8pT1q",
 "categoria": "Kids",
@@ -116,15 +133,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_788481-MLB110798182546_052026-O-kit-2-arranhador-gato-protetor-sofa-adesivo-parede-50x30cm.webp",
 "desconto": 12,
 "em": "2026-12-23T20:05:32"
-},
-{
-"titulo": "Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso",
-"link": "https://meli.la/2MQvLjz",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-O.webp",
-"desconto": 56,
-"em": "2026-12-23T20:05",
-"nova": true
 },
 {
 "titulo": "Kit Gamer Nightmare Cj01 Clanm Teclado Mouse Fone Mousepad Preto - Marca",
@@ -827,15 +835,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_820427-MLA124290231767_122026-O.webp",
 "desconto": 53,
 "em": "2026-12-22T11:53",
-"nova": true
-},
-{
-"titulo": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
-"link": "https://meli.la/1fdoHbk",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
-"desconto": 63,
-"em": "2026-12-22T11:52",
 "nova": true
 },
 {
@@ -2887,14 +2886,6 @@ window.OFERTAS = [
 "em": "2026-12-13T12:20:55"
 },
 {
-"titulo": "camiseta tática  camiseta caveira  camiseta masculina caveira   camiseta militar   camiseta estilo militar",
-"link": "https://s.shopee.com.br/70MOU1IjuO",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mug5t2077dogd0",
-"desconto": "",
-"em": "2026-12-13T12:05:50"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3331,15 +3322,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2WxkRMM",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "SmartWatch HUAWEI WATCH FIT 4 Modos Esportivos Aprimorados Assistente de Bem-Estar Emocional Bateria com Autonomia de Até 10 Dias Compatível com iOS e Android Preto",
-"link": "https://meli.la/25tiXnn",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_911565-MLA96098171167_102025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
