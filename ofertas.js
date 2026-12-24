@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit ate 10 Cuecas Boxer de Microfibra- Conforto e Alta Elasticidade",
+"link": "https://s.shopee.com.br/8VBXEqScTH",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8257u-mr1jtpkok26924",
+"desconto": 70,
+"em": "2026-12-24T16:53:18"
+},
+{
 "titulo": "Combo Aspirador De Pó E Soprador Portátil Linha Premium 120W Ótimo Presente Custo Benefício Barato",
 "link": "https://s.shopee.com.br/8VBVZn0PKP",
 "categoria": "Ferramentas",
@@ -2707,14 +2715,6 @@ window.OFERTAS = [
 "em": "2026-12-13T16:00:12"
 },
 {
-"titulo": "Kit Parafusadeira/Furadeira A Bateria 12V 3/8 Polegadas 10Mm + Jogo De Ferramentas 169 Peças Com Maleta The Black Tools",
-"link": "https://meli.la/22kXLfo",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_854053-MLA116500660104_092026-V.webp",
-"desconto": "",
-"em": "2026-12-13T15:45:16"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2746,15 +2746,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1uwTHuj",
 "categoria": "",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_794689-MLB93115522705_092025-O-tnis-casual-branco-masculino-feminino-academ-skate-sneakers.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Short De Linho Masculino Bermuda Leve Praia Verão Voker",
-"link": "https://meli.la/2mfWFtJ",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_703223-MLB102910728049_122025-O-short-de-linho-masculino-bermuda-leve-praia-vero-voker.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -2971,15 +2962,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1xXNWaS",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_746183-MLA112569438669_062026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Pijama Masculino Poliéster Manga Curta Short Verão Adulto",
-"link": "https://meli.la/2S6MzmX",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_698081-MLB115479681666_082026-O-pijama-masculino-poliester-manga-curta-short-verao-adulto.webp",
 "desconto": "",
 "em": "",
 "nova": true
