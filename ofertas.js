@@ -1,20 +1,19 @@
 window.OFERTAS = [
 {
+"titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
+"link": "https://meli.la/2FWUVqf",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_918725-MLA121779457091_112026-O.webp",
+"desconto": 51,
+"em": "2026-12-24T15:50:15"
+},
+{
 "titulo": "Corta Vento Jaqueta Masculino Lisa com Capuz e Bolso e ziper",
 "link": "https://s.shopee.com.br/6L71ILSYe1",
 "categoria": "Roupas masculinas",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lybjriz2dalh29",
 "desconto": 40,
 "em": "2026-12-24T15:33:17"
-},
-{
-"titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
-"link": "https://meli.la/2FWUVqf",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_918725-MLA121779457091_112026-O.webp",
-"desconto": 51,
-"em": "2026-12-24T15:05",
-"nova": true
 },
 {
 "titulo": "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100",
@@ -2840,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_660718-MLA99503122958_112025-V.webp",
 "desconto": "",
 "em": "2026-12-13T15:25:12"
-},
-{
-"titulo": "Parafusadeira Furadeira Impacto Sem Fio 2 Baterias Recarregável 48v Bivolt Velocidade Ajustavel Com Travas Mandril Resistente Woosh",
-"link": "https://meli.la/1J1g591",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_956285-MLA115392782062_082026-V.webp",
-"desconto": "",
-"em": "2026-12-13T15:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
