@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
+"link": "https://meli.la/1uq8Yvj",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-O.webp",
+"desconto": 29,
+"em": "2026-12-24T17:30:34"
+},
+{
 "titulo": "Luva Escova Pet Nano Magnética – Remove Pelos de Gatos e Cachorros com Facilidade",
 "link": "https://s.shopee.com.br/5LEV8QfPAx",
 "categoria": "Petshop",
@@ -483,15 +491,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1xT8w34",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
-"desconto": 29,
-"em": "2026-12-23T17:06",
-"nova": true
-},
-{
-"titulo": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
-"link": "https://meli.la/1uq8Yvj",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-O.webp",
 "desconto": 29,
 "em": "2026-12-23T17:06",
 "nova": true
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-823oq-mopm4jtwcu8cd6",
 "desconto": "",
 "em": "2026-12-13T18:20:11"
-},
-{
-"titulo": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
-"link": "https://meli.la/2aWgk5d",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_684905-MLA106055190360_022026-V.webp",
-"desconto": "",
-"em": "2026-12-13T18:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
