@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
+"link": "https://meli.la/2FWUVqf",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_918725-MLA121779457091_112026-O.webp",
+"desconto": 51,
+"em": "2026-12-24T15:05",
+"nova": true
+},
+{
 "titulo": "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100",
 "link": "https://s.shopee.com.br/2VuIUqvRSM",
 "categoria": "Casa",
@@ -604,84 +613,12 @@ window.OFERTAS = [
 "em": "2026-12-23T15:15:30"
 },
 {
-"titulo": "Mouse Gamer Redragon Cobra, Chroma RGB, 12400 DPI, 8 Botões, Preto - M711",
-"link": "https://magazineluiza.onelink.me/589508454/zspwhacp",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/mouse-gamer-redragon-cobra-chroma-rgb-12400-dpi-8-botoes-preto-m711/kabum/94555/fa9ae93857c68faf0517ec6f73bcedf9.jpeg",
-"desconto": 56,
-"em": "2026-12-23T15:11",
-"nova": true
-},
-{
-"titulo": "Webcam Full HD Logitech C920s com Microfone Embutido, Proteção de Privacidade, Widescreen 1080p, Compatível Logitech Capture - 960-001257",
-"link": "https://magazineluiza.onelink.me/589508454/f2hnajaj",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/webcam-full-hd-logitech-c920s-com-microfone-embutido-protecao-de-privacidade-widescreen-1080p-compativel-logitech-capture-960-001257/kabum/103431/0585d81a6abfd3411ec044ab306e64a3.jpeg",
-"desconto": 14,
-"em": "2026-12-23T15:10",
-"nova": true
-},
-{
-"titulo": "Red Bull Energético Tropical 250ml 4 latas",
-"link": "https://magazineluiza.onelink.me/589508454/lcpmlm5s",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/red-bull-energetico-tropical-250ml-4-latas/magazineluiza/227154600/4834f60c9eb1bb24ee35fc754355ace3.jpg",
-"desconto": 18,
-"em": "2026-12-23T15:09",
-"nova": true
-},
-{
-"titulo": "Cápsula Nescafé Dolce Gusto Café Au Lait 10 Cápsulas",
-"link": "https://magazineluiza.onelink.me/589508454/u7lh6p5q",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/capsula-nescafe-dolce-gusto-cafe-au-lait-10-capsulas/magazineluiza/236554600/b2a162074b99ec499ea45f94ed65407e.jpg",
-"desconto": 28,
-"em": "2026-12-23T15:09",
-"nova": true
-},
-{
-"titulo": "Red Bull Energético Energy Drink 355ml 4 latas",
-"link": "https://magazineluiza.onelink.me/589508454/hsld94iv",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/red-bull-energetico-energy-drink-355ml-4-latas/magazineluiza/227150900/91fea07b18a1dab2136be393c90c87f7.jpg",
-"desconto": 16,
-"em": "2026-12-23T15:09",
-"nova": true
-},
-{
 "titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
 "link": "https://meli.la/17W9Bda",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
 "desconto": 25,
 "em": "2026-12-23T15:08",
-"nova": true
-},
-{
-"titulo": "Multímetro Digital Profissional Portátil Bateria Bip Md-180l - BE PLACE Telecom",
-"link": "https://magazineluiza.onelink.me/589508454/eidtx3ma",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-profissional-portatil-bateria-bip-md-180l-be-place-telecom/beplaceshopping/7899718700608/fc20c021ee6f5f56eb9f02b222a3ffa0.jpeg",
-"desconto": 38,
-"em": "2026-12-23T15:07",
-"nova": true
-},
-{
-"titulo": "Multímetro Digital Foxlux co Medição AC/DC, Resistência e Display LCD",
-"link": "https://magazineluiza.onelink.me/589508454/qw7betak",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-foxlux-co-medicao-ac-dc-resistencia-e-display-lcd/lismateriasparaconstrucao/multimetrofox41/334e9be6b6913fe351b7229ec3c311db.jpeg",
-"desconto": 42,
-"em": "2026-12-23T15:07",
-"nova": true
-},
-{
-"titulo": "Cortina Blackout em Tecido com Voil 2,80m x 2,30m - Marias Enxoval Cortinas",
-"link": "https://magazineluiza.onelink.me/589508454/3t55ite1",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/cortina-blackout-em-tecido-com-voil-280m-x-230m-marias-enxoval-cortinas/mcasaenxovais/bvl-280230m-br/f0fe94593d6320fcdc07dbe49b78200f.jpeg",
-"desconto": 28,
-"em": "2026-12-23T15:05",
 "nova": true
 },
 {
@@ -859,7 +796,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2GEk3yV",
 "categoria": "Informática",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_859282-MLA105409191484_012026-O.webp",
-"desconto": 41,
+"desconto": "",
 "em": "2026-12-22T15:05",
 "nova": true
 },
