@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Repetidor de Sinal Wi-Fi Roteador Wireless 2.4G Sem Fio 4 Antenas Longo Alcance Potente Fácil Instalação",
+"link": "https://s.shopee.com.br/115SuqXMJ3",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mq6n6kfmt8u821",
+"desconto": 22,
+"em": "2026-12-24T13:07:18"
+},
+{
+"titulo": "Batom Líquido Vinyl Ink 16h Vegano 35 Cheeky SuperStay Maybelline 4,2ml",
+"link": "https://meli.la/2qmyFAB",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
+"desconto": 23,
+"em": "2026-12-24T13:05",
+"nova": true
+},
+{
 "titulo": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
 "link": "https://meli.la/1fksDij",
 "categoria": "Cosméticos",
@@ -2885,14 +2902,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
 "desconto": "",
 "em": "2026-12-13T13:25:13"
-},
-{
-"titulo": "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43",
-"link": "https://meli.la/2mJusjx",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_963872-MLB113955789959_062026-V-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43.webp",
-"desconto": "",
-"em": "2026-12-13T12:50:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
