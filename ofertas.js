@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Película Privacidade De Vidro 3d Anti Espião Para iPhone",
+"link": "https://meli.la/2NM24gz",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_910263-MLB118567212142_102026-O-pelicula-privacidade-de-vidro-3d-anti-espiao-para-iphone.webp",
+"desconto": 16,
+"em": "2026-12-24T11:06",
+"nova": true
+},
+{
+"titulo": "Esmerilhadeira Angular Makita 115MM 850W Azul M9510B",
+"link": "https://meli.la/1oSbvE6",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_786954-MLA99508488746_112025-O.webp",
+"desconto": 14,
+"em": "2026-12-24T11:05",
+"nova": true
+},
+{
 "titulo": "Soprador de Folhas a Gasolina 26cc 0,9HP Lateral Portátil Leve Potente e Profissional Carbon Fak",
 "link": "https://magazineluiza.onelink.me/589508454/fmwp5cik",
 "categoria": "Ferramentas",
