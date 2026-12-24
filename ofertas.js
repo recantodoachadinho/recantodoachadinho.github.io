@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Soprador de Folhas a Gasolina 26cc 0,9HP Lateral Portátil Leve Potente e Profissional Carbon Fak",
+"link": "https://magazineluiza.onelink.me/589508454/fmwp5cik",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/soprador-de-folhas-a-gasolina-26cc-09hp-lateral-portatil-leve-potente-e-profissional-carbon-fak/valencestore001/606629/42284b936bd9fdc5d9edf1fc7116fe99.jpeg",
+"desconto": 50,
+"em": "2026-12-24T10:29:21"
+},
+{
 "titulo": "Kit Sachê Friskies Sachê para Gatos Ração Úmida para Gatos Sachê 15 Unidades Sabores Friskies Sachê",
 "link": "https://s.shopee.com.br/4VfMqT4TNO",
 "categoria": "Petshop",
@@ -563,15 +571,6 @@ window.OFERTAS = [
 "categoria": "Ferramentas",
 "imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-profissional-portatil-bateria-bip-md-180l-be-place-telecom/beplaceshopping/7899718700608/fc20c021ee6f5f56eb9f02b222a3ffa0.jpeg",
 "desconto": 38,
-"em": "2026-12-23T15:07",
-"nova": true
-},
-{
-"titulo": "Soprador de Folhas a Gasolina 26cc 0,9HP Lateral Portátil Leve Potente e Profissional Carbon Fak",
-"link": "https://magazineluiza.onelink.me/589508454/fmwp5cik",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/soprador-de-folhas-a-gasolina-26cc-09hp-lateral-portatil-leve-potente-e-profissional-carbon-fak/valencestore001/606629/42284b936bd9fdc5d9edf1fc7116fe99.jpeg",
-"desconto": 50,
 "em": "2026-12-23T15:07",
 "nova": true
 },
@@ -2887,14 +2886,6 @@ window.OFERTAS = [
 "em": "2026-12-13T12:41:00"
 },
 {
-"titulo": "Havaianas Top Branca Original Em Promoção",
-"link": "https://meli.la/2NT1K86",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
-"desconto": "",
-"em": "2026-12-13T12:30:33"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3223,15 +3214,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2vHNPPh",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_926036-MLB118128097977_092026-O-kit-2-calca-flare-fitness-feminina-legging-cintura-alta.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Kit Ferramentas Profissional 6 Em 1 Brushless War Shark 48v 4 Baterias Com Maleta Amarelo",
-"link": "https://meli.la/15cUzS5",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_967429-MLA120346317931_102026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
