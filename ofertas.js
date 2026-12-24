@@ -1,11 +1,47 @@
 window.OFERTAS = [
 {
+"titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
+"link": "https://meli.la/2UTpTnh",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_628878-MLA114426044122_082026-O.webp",
+"desconto": 15,
+"em": "2026-12-24T18:07",
+"nova": true
+},
+{
 "titulo": "Lovito Vestido Feminino Midi Romântico Estampado DRB5BR180",
 "link": "https://s.shopee.com.br/50bdo3biQb",
 "categoria": "Roupas femininas",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mth1gbs535kw17",
 "desconto": 52,
 "em": "2026-12-24T18:06:08"
+},
+{
+"titulo": "Garrafa Portátil Pet 3 Em 1 Bebedouro Comedouro Saquinhos",
+"link": "https://meli.la/1nSLcCD",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_656802-MLB120452659754_112026-O-garrafa-portatil-pet-3-em-1-bebedouro-comedouro-saquinhos.webp",
+"desconto": 35,
+"em": "2026-12-24T18:06",
+"nova": true
+},
+{
+"titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
+"link": "https://meli.la/1wLafP8",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-O.webp",
+"desconto": 53,
+"em": "2026-12-24T18:05",
+"nova": true
+},
+{
+"titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+"link": "https://meli.la/2FYAx7H",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-O.webp",
+"desconto": 50,
+"em": "2026-12-24T18:05",
+"nova": true
 },
 {
 "titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
@@ -467,15 +503,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_995275-MLB78826872515_082024-O-colar-choker-feminino-elo-coracao-40cm-folheado-a-prata-925.webp",
 "desconto": 75,
 "em": "2026-12-23T18:29:23"
-},
-{
-"titulo": "Edredom c/ Bordado Casal Queen Dupla Face Avulso Avelã - MICROFIBRA - Ateliê e cia",
-"link": "https://magazineluiza.onelink.me/589508454/352fonv1",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/edredom-c-bordado-casal-queen-dupla-face-avulso-avela-microfibra-atelie-e-cia/atelieeciabordadosltda/16016985660/bfeba7c3fb7402ce809e41b33b32a43e.jpeg",
-"desconto": 27,
-"em": "2026-12-23T18:06",
-"nova": true
 },
 {
 "titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
