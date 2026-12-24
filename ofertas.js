@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
+"link": "https://meli.la/2UTpTnh",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_628878-MLA114426044122_082026-O.webp",
+"desconto": 15,
+"em": "2026-12-24T19:50:14"
+},
+{
 "titulo": "Lacta Bombom Ouro Branco 1kg com Cobertura Crocante de Chocolate Branco",
 "link": "https://s.shopee.com.br/6VQJ7foyR3",
 "categoria": "Mercado",
@@ -31,15 +39,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvilmf4jpedde6",
 "desconto": 25,
 "em": "2026-12-24T19:03:15"
-},
-{
-"titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
-"link": "https://meli.la/2UTpTnh",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_628878-MLA114426044122_082026-O.webp",
-"desconto": 15,
-"em": "2026-12-24T18:07",
-"nova": true
 },
 {
 "titulo": "Lovito Vestido Feminino Midi Romântico Estampado DRB5BR180",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_703837-MLU72885258074_112023-V.webp",
 "desconto": "",
 "em": "2026-12-14T09:45:13"
-},
-{
-"titulo": "Aspirador De Pó E Água Wap Gtw Inox 12 1400w 127v Q11 Aço Inoxidável/preto/amar",
-"link": "https://meli.la/1sYs6mn",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_933991-MLA99990557667_112025-V.webp",
-"desconto": "",
-"em": "2026-12-14T08:50:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
