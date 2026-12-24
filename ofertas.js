@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "2 Pçs Feminino Retângulo Relógio De Quartzo Pulseira Conjunto Strass Moda Jóias Presente Elegante",
+"link": "https://s.shopee.com.br/6Anaxok19c",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvilmf4jpedde6",
+"desconto": 25,
+"em": "2026-12-24T19:03:15"
+},
+{
 "titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
 "link": "https://meli.la/2UTpTnh",
 "categoria": "Informática",
@@ -2732,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617549-MLA99451837846_112025-V.webp",
 "desconto": "",
 "em": "2026-12-14T08:09:09"
-},
-{
-"titulo": "Fone de Ouvido Bluetooth Dapon H02D, Bluetooth 5.1, Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
-"link": "https://meli.la/1fRfmC3",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-V.webp",
-"desconto": "",
-"em": "2026-12-13T20:35:28"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
