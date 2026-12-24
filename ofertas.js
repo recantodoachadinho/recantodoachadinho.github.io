@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sérum Facial Fortalecedor Vichy Minéral 89",
+"link": "https://magazineluiza.onelink.me/589508454/593trj50",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/serum-facial-fortalecedor-vichy-mineral-89/epocacosmeticos-integra/24491/00eb1be116481d20dd9ffaa97c75df77.jpeg",
+"desconto": 21,
+"em": "2026-12-24T14:27:01"
+},
+{
 "titulo": "Urso Gigante Travesseiro Nasa Almofada Dog Xuxão Pelúcia",
 "link": "https://meli.la/1fDFVYp",
 "categoria": "Kids",
@@ -388,15 +396,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-O.webp",
 "desconto": 29,
 "em": "2026-12-23T17:06",
-"nova": true
-},
-{
-"titulo": "Sérum Facial Fortalecedor Vichy Minéral 89",
-"link": "https://magazineluiza.onelink.me/589508454/593trj50",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/serum-facial-fortalecedor-vichy-mineral-89/epocacosmeticos-integra/24491/00eb1be116481d20dd9ffaa97c75df77.jpeg",
-"desconto": 21,
-"em": "2026-12-23T17:05",
 "nova": true
 },
 {
@@ -2930,14 +2929,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_969245-MLA99639655414_122025-V.webp",
 "desconto": "",
 "em": "2026-12-13T14:05:13"
-},
-{
-"titulo": "Tenis Infantil Masculino Led Menino Aranha Tenis De Menino Masculino Tenis Infantil Menino",
-"link": "https://s.shopee.com.br/6q2zslxdKf",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrinmyko7pc401",
-"desconto": "",
-"em": "2026-12-13T13:55:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
