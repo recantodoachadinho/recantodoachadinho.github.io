@@ -1,5 +1,6 @@
 // Catálogo da bio. O mais novo fica em cima. Campos: nome, categoria, descricao (1 linha), palavra (a do vídeo), link (afiliado), imagem (em img/), data (aaaa-mm-dd).
 window.PRODUTOS = [
+  {nome: "Carregador portátil com cabo embutido", categoria: "Eletrônicos", descricao: "20.000 mAh, carga rápida de 22,5 W e telinha que mostra a carga.", palavra: "CARREGADOR", link: "https://meli.la/2YAKqVW", imagem: "img/power-bank.jpg", data: "2026-12-23"},
   {nome: "Extratora de sujeira portátil", categoria: "Casa", descricao: "Borrifa, esfrega e puxa a água suja de sofá, tapete e banco de carro.", palavra: "EXTRATORA", link: "https://meli.la/1615j9S", imagem: "img/extratora.jpg", data: "2026-12-21"},
   {nome: "Mini astronauta projetor de estrelas", categoria: "Natal", descricao: "Projeta nebulosa e estrelas no teto, com controle remoto e cabo USB.", palavra: "ASTRONAUTA", link: "https://meli.la/2czp84G", imagem: "img/mini-astronauta.jpg", data: "2026-12-20"},
   {nome: "Cortina de luz de Natal 3x3 m", categoria: "Natal", descricao: "Trezentos LEDs, liga no USB e tem controle remoto com oito modos e timer.", palavra: "CORTINA", link: "https://meli.la/2853Nwu", imagem: "img/cortina-luz.jpg", data: "2026-12-20"},
