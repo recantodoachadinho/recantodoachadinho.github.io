@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "【Sete pulseiras】 Smartwatch S20 PRO MINI Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
+"link": "https://s.shopee.com.br/2LasIZV0Wg",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgda5zivalts04",
+"desconto": 66,
+"em": "2026-12-24T17:36:32"
+},
+{
 "titulo": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
 "link": "https://meli.la/1uq8Yvj",
 "categoria": "Cosméticos",
@@ -2705,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
 "desconto": "",
 "em": "2026-12-13T18:30:11"
-},
-{
-"titulo": "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega",
-"link": "https://s.shopee.com.br/9KkMSiyq6z",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-823oq-mopm4jtwcu8cd6",
-"desconto": "",
-"em": "2026-12-13T18:20:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
