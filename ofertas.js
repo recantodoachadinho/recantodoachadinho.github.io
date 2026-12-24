@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100",
+"link": "https://s.shopee.com.br/2VuIUqvRSM",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-muw81gu2o9hf5b",
+"desconto": 37,
+"em": "2026-12-24T14:47:22"
+},
+{
 "titulo": "Colchão de Pet Animal Grande Porte Preto Cama Lavável 100cm - SB",
 "link": "https://magazineluiza.onelink.me/589508454/b5mfi2js",
 "categoria": "Petshop",
@@ -665,15 +673,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/multimetro-digital-foxlux-co-medicao-ac-dc-resistencia-e-display-lcd/lismateriasparaconstrucao/multimetrofox41/334e9be6b6913fe351b7229ec3c311db.jpeg",
 "desconto": 42,
 "em": "2026-12-23T15:07",
-"nova": true
-},
-{
-"titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
-"link": "https://meli.la/1RHhmBe",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
-"desconto": 30,
-"em": "2026-12-23T15:06",
 "nova": true
 },
 {
@@ -2912,14 +2911,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636676-MLA116721406480_092026-V.webp",
 "desconto": "",
 "em": "2026-12-13T14:45:12"
-},
-{
-"titulo": "GM Bear Multímetro Digital Com Iluminação Bip Profissional Portátil,Multimetro Digital Lcd Display, Para Teste Medição",
-"link": "https://s.shopee.com.br/AKcsBHomsm",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mscfys9bl6o4fc",
-"desconto": "",
-"em": "2026-12-13T14:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
