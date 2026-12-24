@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Luva Escova Pet Nano Magnética – Remove Pelos de Gatos e Cachorros com Facilidade",
+"link": "https://s.shopee.com.br/5LEV8QfPAx",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwn-m18q6a14c97ba2",
+"desconto": 33,
+"em": "2026-12-24T17:16:18"
+},
+{
 "titulo": "Mouse Sem Fio Bluetooth Recarregável  Gamer Ergonômico 2.4g",
 "link": "https://meli.la/2C8BgMo",
 "categoria": "Informática",
@@ -2716,14 +2724,6 @@ window.OFERTAS = [
 "em": "2026-12-13T18:00:12"
 },
 {
-"titulo": "Ajazz-Ak820, Keyboard Gaming,Teclado 75%,Teclado Com Fio,Compatível Com Hot-Swap",
-"link": "https://s.shopee.com.br/3VmV1FFmxo",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mv5vo8g52z9f88",
-"desconto": "",
-"em": "2026-12-13T17:50:32"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2872,15 +2872,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2uNwami",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_745417-MLA99485407418_112025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Garrafa Pet Portatil Bebedouro Comedouro 2 Em 1 Agua E Racao",
-"link": "https://meli.la/1d2H4MY",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_864849-MLB119788002017_102026-O-garrafa-pet-portatil-bebedouro-comedouro-2-em-1-agua-e-racao.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -3070,15 +3061,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2WxkRMM",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_905142-MLB122399535667_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Defenza MSD Antipulgas e Carrapatos Cães 10 a 20kg",
-"link": "https://meli.la/1ryu6gn",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_825287-MLA120240896570_112026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
