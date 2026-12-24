@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina",
+"link": "https://s.shopee.com.br/4LLwc8pT1q",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mpnszoiek9og7e",
+"desconto": 66,
+"em": "2026-12-24T09:04:16"
+},
+{
 "titulo": "Tapete Higiênico para Cachorro 50 Unidades 60x55cm com Gel Absorvente Fralda Manta Pet Cão Com Fitas Adesivas Anti Odor Atrativo Canino borda absorvente",
 "link": "https://meli.la/1NDf3GT",
 "categoria": "Petshop",
@@ -2885,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mug5t2077dogd0",
 "desconto": "",
 "em": "2026-12-13T12:05:50"
-},
-{
-"titulo": "Deo Colônia Natura Hoje Masculino 100ml",
-"link": "https://meli.la/2UVuHvh",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_809219-MLU72675777427_112023-V.webp",
-"desconto": "",
-"em": "2026-12-13T12:01:02"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
