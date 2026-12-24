@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Combo Aspirador De Pó E Soprador Portátil Linha Premium 120W Ótimo Presente Custo Benefício Barato",
+"link": "https://s.shopee.com.br/8VBVZn0PKP",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824iq-mpero5j0kflu27",
+"desconto": 44,
+"em": "2026-12-24T16:36:18"
+},
+{
 "titulo": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio",
 "link": "https://meli.la/1AxudbZ",
 "categoria": "Fitness",
@@ -149,15 +157,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_910263-MLB118567212142_102026-O-pelicula-privacidade-de-vidro-3d-anti-espiao-para-iphone.webp",
 "desconto": 16,
 "em": "2026-12-24T11:06",
-"nova": true
-},
-{
-"titulo": "Esmerilhadeira Angular Makita 115MM 850W Azul M9510B",
-"link": "https://meli.la/1oSbvE6",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_786954-MLA99508488746_112025-O.webp",
-"desconto": 14,
-"em": "2026-12-24T11:05",
 "nova": true
 },
 {
@@ -529,15 +528,6 @@ window.OFERTAS = [
 "em": "2026-12-23T15:15:30"
 },
 {
-"titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
-"link": "https://meli.la/17W9Bda",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
-"desconto": 25,
-"em": "2026-12-23T15:08",
-"nova": true
-},
-{
 "titulo": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient ECM10",
 "link": "https://meli.la/1gPuknn",
 "categoria": "Casa",
@@ -584,15 +574,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve5-ljmfyg33vvgq69",
 "desconto": 66,
 "em": "2026-12-23T14:08:36"
-},
-{
-"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
-"link": "https://meli.la/2iGts9B",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
-"desconto": 42,
-"em": "2026-12-23T14:05",
-"nova": true
 },
 {
 "titulo": "Jogo de 3 Alicates Robust Universal Bico Reto Corte Diagonal",
@@ -2732,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_854053-MLA116500660104_092026-V.webp",
 "desconto": "",
 "em": "2026-12-13T15:45:16"
-},
-{
-"titulo": "Parafusadeira e Furadeira c 2 Baterias + Maleta ou Parafusadeira c Jogo de Ferramentas Profissional",
-"link": "https://s.shopee.com.br/2Laaim6CK3",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95035ynuhvmda",
-"desconto": "",
-"em": "2026-12-13T15:35:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
