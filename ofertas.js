@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Chocolate Em Pó 50% Cacau 1,01kg - Sicao",
+"link": "https://meli.la/2p7s4Kz",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_839177-MLA99334736794_112025-O.webp",
+"desconto": 14,
+"em": "2026-12-24T08:08:41"
+},
+{
 "titulo": "Detergente para Lava Louças em Pó Finish Power Powder Advanced 1kg",
 "link": "https://magazineluiza.onelink.me/589508454/ilevvn12",
 "categoria": "Mercado",
@@ -453,15 +461,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/mouse-gamer-redragon-cobra-chroma-rgb-12400-dpi-8-botoes-preto-m711/kabum/94555/fa9ae93857c68faf0517ec6f73bcedf9.jpeg",
 "desconto": 56,
 "em": "2026-12-23T15:11",
-"nova": true
-},
-{
-"titulo": "Chocolate Em Pó 50% Cacau 1,01kg - Sicao",
-"link": "https://meli.la/2p7s4Kz",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_839177-MLA99334736794_112025-O.webp",
-"desconto": 14,
-"em": "2026-12-23T15:10",
 "nova": true
 },
 {
@@ -2894,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_657199-MLA109111927843_032026-V.webp",
 "desconto": "",
 "em": "2026-12-12T17:50:16"
-},
-{
-"titulo": "BASIKE Fone bluetooth barato Fones de ouvido sem fio Bluetooth com clipe para cancelamento de ruído e ganchos de orelha",
-"link": "https://s.shopee.com.br/gSMpuBlDZ",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mmk4b0te89hcc3",
-"desconto": "",
-"em": "2026-12-12T17:40:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
