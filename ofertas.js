@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Branco E Preto Base Antiderrapante Suporte Ergonômico Altura Regulável",
+"link": "https://meli.la/2RWNzX6",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_929109-MLA113249552236_072026-O.webp",
+"desconto": 36,
+"em": "2026-12-24T10:06",
+"nova": true
+},
+{
 "titulo": "Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso",
 "link": "https://meli.la/2MQvLjz",
 "categoria": "Celular",
