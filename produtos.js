@@ -1,5 +1,8 @@
 // Catálogo da bio. O mais novo fica em cima. Campos: nome, categoria, descricao (1 linha), palavra (a do vídeo), link (afiliado), imagem (em img/), data (aaaa-mm-dd).
 window.PRODUTOS = [
+  {nome: "Lanterna forte recarregável", categoria: "Ferramentas", descricao: "Cinco modos de luz, foco ajustável e cordão de pulso; carrega no cabo USB.", palavra: "LANTERNA", link: "https://meli.la/2iGts9B", imagem: "img/lanterna.jpg", data: "2026-12-24"},
+  {nome: "Kit 5 sacos a vácuo com bomba", categoria: "Casa", descricao: "Sacos reutilizáveis de 40 x 60 cm para ganhar espaço no guarda-roupa e na mala.", palavra: "VÁCUO", link: "https://meli.la/1TxWjF3", imagem: "img/sacos-vacuo.jpg", data: "2026-12-24"},
+  {nome: "Escova tira pelos para cães e gatos", categoria: "Petshop", descricao: "Dentes de aço que puxam o pelo solto e ajudam a desfazer os nós.", palavra: "ESCOVA", link: "https://meli.la/2NuNAbz", imagem: "img/escova-pet.jpg", data: "2026-12-24"},
   {nome: "Carregador portátil com cabo embutido", categoria: "Eletrônicos", descricao: "20.000 mAh, carga rápida de 22,5 W e telinha que mostra a carga.", palavra: "CARREGADOR", link: "https://meli.la/2YAKqVW", imagem: "img/power-bank.jpg", data: "2026-12-23"},
   {nome: "Extratora de sujeira portátil", categoria: "Casa", descricao: "Borrifa, esfrega e puxa a água suja de sofá, tapete e banco de carro.", palavra: "EXTRATORA", link: "https://meli.la/1615j9S", imagem: "img/extratora.jpg", data: "2026-12-21"},
   {nome: "Mini astronauta projetor de estrelas", categoria: "Natal", descricao: "Projeta nebulosa e estrelas no teto, com controle remoto e cabo USB.", palavra: "ASTRONAUTA", link: "https://meli.la/2czp84G", imagem: "img/mini-astronauta.jpg", data: "2026-12-20"},
