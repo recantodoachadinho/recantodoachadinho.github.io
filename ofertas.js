@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Principia Kit 2 Protetores solares corporal PS-03 FPS60",
+"link": "https://s.shopee.com.br/1gLBXQgxmd",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6h2am6f9nhsc8",
+"desconto": 20,
+"em": "2026-12-24T13:36:31"
+},
+{
 "titulo": "Repetidor de Sinal Wi-Fi Roteador Wireless 2.4G Sem Fio 4 Antenas Longo Alcance Potente Fácil Instalação",
 "link": "https://s.shopee.com.br/115SuqXMJ3",
 "categoria": "Informática",
@@ -2894,14 +2902,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_996599-MLB88495135003_072025-V-calca-jeans-masculina-tradicional-corte-reto.webp",
 "desconto": "",
 "em": "2026-12-13T13:45:12"
-},
-{
-"titulo": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
-"link": "https://meli.la/1tEbxiX",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
-"desconto": "",
-"em": "2026-12-13T13:25:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
