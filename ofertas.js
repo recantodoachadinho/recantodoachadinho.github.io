@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Legging Com Saia Fitness Feminina Poliamida Leg Premium",
+"link": "https://meli.la/1v2gF1p",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_675106-MLB113075132096_072026-O-legging-com-saia-fitness-feminina-poliamida-leg-premium.webp",
+"desconto": 55,
+"em": "2026-12-24T19:17:14"
+},
+{
+"titulo": "Perfume Sedutor Árabe Sabah 100ml Original Feminino",
+"link": "https://meli.la/2LZjD5n",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O-perfume-sedutor-arabe-sabah-100ml-original-feminino.webp",
+"desconto": 31,
+"em": "2026-12-24T19:06",
+"nova": true
+},
+{
 "titulo": "2 Pçs Feminino Retângulo Relógio De Quartzo Pulseira Conjunto Strass Moda Jóias Presente Elegante",
 "link": "https://s.shopee.com.br/6Anaxok19c",
 "categoria": "Acessórios de moda",
@@ -488,15 +505,6 @@ window.OFERTAS = [
 "em": "2026-12-23T19:06:31"
 },
 {
-"titulo": "100% Whey Protein Concentrado Max Titanium 900g - Baunilha",
-"link": "https://magazineluiza.onelink.me/589508454/ozymi56r",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/100-whey-protein-concentrado-max-titanium-900g-baunilha/magazineluiza/230921000/dda4d7d4efc5b67efb2e0aaac6d837ad.jpg",
-"desconto": 37,
-"em": "2026-12-23T19:05",
-"nova": true
-},
-{
 "titulo": "Multivitaminico Multivitamin 60 tabs Dark Lab",
 "link": "https://magazineluiza.onelink.me/589508454/vxwshgym",
 "categoria": "Fitness",
@@ -719,7 +727,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1GVMhpv",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_948500-MLB121158477548_122026-O-kit-6-brinquedos-para-filhote-cachorro-pet-mordedor.webp",
-"desconto": 11,
+"desconto": "",
 "em": "2026-12-22T19:06",
 "nova": true
 },
@@ -2734,14 +2742,6 @@ window.OFERTAS = [
 "em": "2026-12-14T08:35:35"
 },
 {
-"titulo": "Tanquinho Colormaq 15kg Prateado",
-"link": "https://meli.la/29LaLwo",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617549-MLA99451837846_112025-V.webp",
-"desconto": "",
-"em": "2026-12-14T08:09:09"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2863,15 +2863,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1pn3zuh",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_786869-MLB74750438979_022024-O-suti-lupo-original-sem-costura-alca-fina-macia-confortavel.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Legging Com Saia Fitness Feminina Poliamida Leg Premium",
-"link": "https://meli.la/1v2gF1p",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_675106-MLB113075132096_072026-O-legging-com-saia-fitness-feminina-poliamida-leg-premium.webp",
 "desconto": "",
 "em": "",
 "nova": true
