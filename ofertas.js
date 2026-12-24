@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Corta Vento Jaqueta Masculino Lisa com Capuz e Bolso e ziper",
+"link": "https://s.shopee.com.br/6L71ILSYe1",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lybjriz2dalh29",
+"desconto": 40,
+"em": "2026-12-24T15:33:17"
+},
+{
 "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
 "link": "https://meli.la/2FWUVqf",
 "categoria": "Casa",
@@ -2840,14 +2848,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_956285-MLA115392782062_082026-V.webp",
 "desconto": "",
 "em": "2026-12-13T15:05:12"
-},
-{
-"titulo": "Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Oficina Profissional ajustes e reparos diversos montagens",
-"link": "https://meli.la/1a9nSZ6",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636676-MLA116721406480_092026-V.webp",
-"desconto": "",
-"em": "2026-12-13T14:45:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
