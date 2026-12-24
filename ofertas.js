@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio",
+"link": "https://meli.la/1AxudbZ",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-O-esteira-ergometrica-eletrica-dobravel-residencial-cardio.webp",
+"desconto": 54,
+"em": "2026-12-24T16:26:19"
+},
+{
+"titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
+"link": "https://meli.la/1RHhmBe",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
+"desconto": 27,
+"em": "2026-12-24T16:05",
+"nova": true
+},
+{
 "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
 "link": "https://meli.la/2FWUVqf",
 "categoria": "Casa",
@@ -470,114 +487,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mt9nlkezrfuocc",
 "desconto": 29,
 "em": "2026-12-23T16:13:32"
-},
-{
-"titulo": "Carregador Turbo Fonte 30w Usb-c+ Cabo Compatível com IPhone 11 12 13 14 Pro X XR XS - agold",
-"link": "https://magazineluiza.onelink.me/589508454/68z3ws78",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-turbo-fonte-30w-usb-c-cabo-compativel-com-iphone-11-12-13-14-pro-x-xr-xs-agold/santoficial/30wcompleto/4e00c172516b44a8439b4b2fb05d5ce2.jpeg",
-"desconto": 55,
-"em": "2026-12-23T16:10",
-"nova": true
-},
-{
-"titulo": "Carregador Turbo iPhone Fonte 40w Duplo Usb-c + Cabo Lightning Compatível 11 12 13 Pro Max X XR XS - agold",
-"link": "https://magazineluiza.onelink.me/589508454/vqcvg3s6",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-turbo-iphone-fonte-40w-duplo-usb-c-cabo-lightning-compativel-11-12-13-pro-max-x-xr-xs-agold/santoficial/40wcompleto02/957f9ffe9a609edd608b2944c8499156.jpeg",
-"desconto": 46,
-"em": "2026-12-23T16:10",
-"nova": true
-},
-{
-"titulo": "Kit Camiseta Hering Básica 3 Peças Feminina",
-"link": "https://magazineluiza.onelink.me/589508454/2ymi791c",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-camiseta-hering-basica-3-pecas-feminina/zattini/9nc-2693-014-03/514b284450c4cf8ca25b2227b51750b4.jpeg",
-"desconto": 35,
-"em": "2026-12-23T16:09",
-"nova": true
-},
-{
-"titulo": "Kit Camiseta Hering Básica Feminina 3 Peças",
-"link": "https://magazineluiza.onelink.me/589508454/e61nzsor",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-camiseta-hering-basica-feminina-3-pecas/zattini/ari-8415-026-09/168526432ad25b5d6b818c0e99f592d1.jpeg",
-"desconto": 31,
-"em": "2026-12-23T16:09",
-"nova": true
-},
-{
-"titulo": "Calça Cargo Masculina Sarja Larga Streetwear Militar Tática Bolsos Laterais Baggy Casual Skatista - Nobrand",
-"link": "https://magazineluiza.onelink.me/589508454/t96pzlap",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/calca-cargo-masculina-sarja-larga-streetwear-militar-tatica-bolsos-laterais-baggy-casual-skatista-nobrand/primestaroficial/cargojeansescuragg/aa4d6ab1c9b754c390c04a5792e4d709.jpeg",
-"desconto": 24,
-"em": "2026-12-23T16:08",
-"nova": true
-},
-{
-"titulo": "Kit Atacado 3 Calça Jeans Masculina Tradicional (sortidas) - Almix",
-"link": "https://magazineluiza.onelink.me/589508454/pwlrgne7",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-atacado-3-calca-jeans-masculina-tradicional-sortidas-almix/almixconfeccoes/008caljeansmask4/b1b427e71a71ca96ad11c73bf8cba9ec.jpeg",
-"desconto": 12,
-"em": "2026-12-23T16:08",
-"nova": true
-},
-{
-"titulo": "Ração GranPlus para Gatos Adultos Castrados Frango e Arroz - 10Kg - Gran Plus",
-"link": "https://magazineluiza.onelink.me/589508454/4h69gc62",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-granplus-para-gatos-adultos-castrados-frango-e-arroz-10kg-gran-plus/petz/20001310000147/e769088ab31aad7a2f2759b940188544.jpeg",
-"desconto": 23,
-"em": "2026-12-23T16:07",
-"nova": true
-},
-{
-"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
-"link": "https://magazineluiza.onelink.me/589508454/rg07n0ew",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
-"desconto": 11,
-"em": "2026-12-23T16:07",
-"nova": true
-},
-{
-"titulo": "Bolsa Feminina Alça Transversal Tiracolo Elegante Couro Pu - Bolsas Company",
-"link": "https://magazineluiza.onelink.me/589508454/173ghccr",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bolsa-feminina-alca-transversal-tiracolo-elegante-couro-pu-bolsas-company/bolsascompany/872c766ed3a611eb957d4201ac18500e/9954e15a8ca856c2881a078e23b7df4e.jpeg",
-"desconto": 40,
-"em": "2026-12-23T16:06",
-"nova": true
-},
-{
-"titulo": "Relógio Mondaine Feminino Original Dourado À Prova DÁgua com NF + Kit Colar 608D 99913LPMKDE1K1",
-"link": "https://magazineluiza.onelink.me/589508454/bt8xrxn3",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/relogio-mondaine-feminino-original-dourado-a-prova-dagua-com-nf-kit-colar-608d-99913lpmkde1k1/emporiogrife/608d/6af18565c635eb1e2288af2f88e80e36.jpeg",
-"desconto": 30,
-"em": "2026-12-23T16:06",
-"nova": true
-},
-{
-"titulo": "Barra de Porta Ajustável Fixa Pegada Macia Foam Odin Fit",
-"link": "https://magazineluiza.onelink.me/589508454/i0feq1uv",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-porta-ajustavel-fixa-pegada-macia-foam-odin-fit/odinfit2/bp003/b038df2f8b7272fe3603b5f403accaf2.jpeg",
-"desconto": 21,
-"em": "2026-12-23T16:05",
-"nova": true
-},
-{
-"titulo": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio",
-"link": "https://meli.la/1AxudbZ",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-O-esteira-ergometrica-eletrica-dobravel-residencial-cardio.webp",
-"desconto": 54,
-"em": "2026-12-23T16:05",
-"nova": true
 },
 {
 "titulo": "BGM-Desodorante Natural Pedra Cristal De Sal 60g Unisex Hi Cool,Anti Odor / Mau Odor / Sem Alumínio",
@@ -2831,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95035ynuhvmda",
 "desconto": "",
 "em": "2026-12-13T15:35:13"
-},
-{
-"titulo": "Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessórios E Maleta TB-21PZW The Black Tools",
-"link": "https://meli.la/2vKqizS",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_660718-MLA99503122958_112025-V.webp",
-"desconto": "",
-"em": "2026-12-13T15:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
