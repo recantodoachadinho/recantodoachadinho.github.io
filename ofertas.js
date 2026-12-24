@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lacta Bombom Ouro Branco 1kg com Cobertura Crocante de Chocolate Branco",
+"link": "https://s.shopee.com.br/6VQJ7foyR3",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztk-mkqt4i038flt2e",
+"desconto": 27,
+"em": "2026-12-24T19:23:15"
+},
+{
 "titulo": "Legging Com Saia Fitness Feminina Poliamida Leg Premium",
 "link": "https://meli.la/1v2gF1p",
 "categoria": "Roupas femininas",
@@ -2732,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_933991-MLA99990557667_112025-V.webp",
 "desconto": "",
 "em": "2026-12-14T08:50:18"
-},
-{
-"titulo": "Luminária Solar 100 Led Com Sensor Prova D'Água Refletor Solar Parede Luz Led Solar Luminaria para Jardim Solar",
-"link": "https://s.shopee.com.br/9AQwFWzlGZ",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0smusv8pvp61",
-"desconto": "",
-"em": "2026-12-14T08:35:35"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
