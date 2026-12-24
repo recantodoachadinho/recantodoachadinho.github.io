@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Piscina de Bolinha Barbie 25 Bolinhas - Fun",
+"link": "https://magazineluiza.onelink.me/589508454/ppnn12oy",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/piscina-de-bolinha-barbie-25-bolinhas-fun/magazineluiza/181301100/3d202be3f06609bf449e1de169ff85fc.jpg",
+"desconto": 27,
+"em": "2026-12-24T13:45:46"
+},
+{
 "titulo": "Principia Kit 2 Protetores solares corporal PS-03 FPS60",
 "link": "https://s.shopee.com.br/1gLBXQgxmd",
 "categoria": "Cosméticos",
@@ -300,15 +308,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/fd3b8270a757b19ab4e21306fc73eff4",
 "desconto": 59,
 "em": "2026-12-23T17:13:18"
-},
-{
-"titulo": "Piscina de Bolinha Barbie 25 Bolinhas - Fun",
-"link": "https://magazineluiza.onelink.me/589508454/ppnn12oy",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/piscina-de-bolinha-barbie-25-bolinhas-fun/magazineluiza/181301100/3d202be3f06609bf449e1de169ff85fc.jpg",
-"desconto": 27,
-"em": "2026-12-23T17:09",
-"nova": true
 },
 {
 "titulo": "Jogo De Tabuleiro War O Jogo Da Estratégia Inteligencia Grow",
@@ -2896,14 +2895,6 @@ window.OFERTAS = [
 "em": "2026-12-13T13:55:12"
 },
 {
-"titulo": "Calça Jeans Masculina Tradicional Corte Reto",
-"link": "https://meli.la/1gaTYpw",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_996599-MLB88495135003_072025-V-calca-jeans-masculina-tradicional-corte-reto.webp",
-"desconto": "",
-"em": "2026-12-13T13:45:12"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3115,60 +3106,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2gQU8j9",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_952709-MLB111931514555_052026-O-camisetas-termicas-masculina-segunda-pele-camisa.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Brinquedo Educativo de Madeira Montessori 6 em 1, Tabuleiro Pedagógico Infantil com Números, Formas Geométricas, Argolas e Pesca Magnética, Brinquedo de Encaixe para Crianças",
-"link": "https://meli.la/2B49hXk",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_882382-MLA121194677842_122026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Brinquedo Magnético Labirinto Educativo Infantil Montessori",
-"link": "https://meli.la/2Ce1aif",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_843394-MLB121041302324_122026-O-brinquedo-magnetico-labirinto-educativo-infantil-montessori.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Jogo Da Vida Tabuleiro Digital App Estrela",
-"link": "https://meli.la/18fqmcw",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_810547-MLA111587164306_062026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Pista Corrida Carrinhos Looping 360 Lançador Infantil Maleta - VERMELHO",
-"link": "https://meli.la/2ZRdZ5w",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_730948-MLA115100499228_082026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Vestido Infantil Menina Princesa Luxo Festa Casamento Verão",
-"link": "https://meli.la/2MVbiTY",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_758616-MLB117661770799_092026-O-vestido-infantil-menina-princesa-luxo-festa-casamento-verao.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Boneca Bebê Reborn Realista Olhos Fechados",
-"link": "https://meli.la/27KzmYw",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_883910-MLA96895883840_112025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
