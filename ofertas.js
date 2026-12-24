@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Sachê Friskies Sachê para Gatos Ração Úmida para Gatos Sachê 15 Unidades Sabores Friskies Sachê",
+"link": "https://s.shopee.com.br/4VfMqT4TNO",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-muw83ws92bk684",
+"desconto": 46,
+"em": "2026-12-24T10:23:17"
+},
+{
 "titulo": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Branco E Preto Base Antiderrapante Suporte Ergonômico Altura Regulável",
 "link": "https://meli.la/2RWNzX6",
 "categoria": "Celular",
@@ -2885,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
 "desconto": "",
 "em": "2026-12-13T12:30:33"
-},
-{
-"titulo": "Sandalia Feminina Slide Laço Ortopedico Sola Antiderrapante",
-"link": "https://meli.la/1HVvfWs",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_946400-MLB121221004094_122026-V-sandalia-feminina-slide-laco-ortopedico-sola-antiderrapante.webp",
-"desconto": "",
-"em": "2026-12-13T12:20:55"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
