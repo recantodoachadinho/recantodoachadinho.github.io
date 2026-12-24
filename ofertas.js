@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lovito Vestido Feminino Midi Romântico Estampado DRB5BR180",
+"link": "https://s.shopee.com.br/50bdo3biQb",
+"categoria": "Roupas femininas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mth1gbs535kw17",
+"desconto": 52,
+"em": "2026-12-24T18:06:08"
+},
+{
 "titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
 "link": "https://meli.la/2ugkLyq",
 "categoria": "Fitness",
@@ -2705,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-V.webp",
 "desconto": "",
 "em": "2026-12-13T20:35:28"
-},
-{
-"titulo": "Fone De Ouvido Gamer Headset Led Rgb Computador Microfone Pc Preto",
-"link": "https://meli.la/1iE4CxP",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_822880-MLA117527276721_092026-V.webp",
-"desconto": "",
-"em": "2026-12-13T18:45:22"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
