@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
+"link": "https://meli.la/2ugkLyq",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_989007-MLA99405715766_112025-O.webp",
+"desconto": 74,
+"em": "2026-12-24T17:50:16"
+},
+{
 "titulo": "【Sete pulseiras】 Smartwatch S20 PRO MINI Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
 "link": "https://s.shopee.com.br/2LasIZV0Wg",
 "categoria": "Celular",
@@ -2707,14 +2715,6 @@ window.OFERTAS = [
 "em": "2026-12-13T18:45:22"
 },
 {
-"titulo": "Bettdow Teclado Mágico para ipad A16 2025 Pro 11 Air 4 5 6 10th Gen  Caso Teclado Bluetooth Sem Fio iPad não incluíd",
-"link": "https://s.shopee.com.br/4fySPOBLbB",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
-"desconto": "",
-"em": "2026-12-13T18:30:11"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2931,15 +2931,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Mini Band Média - Everlast Cor Cinza-escuro",
-"link": "https://meli.la/33Vt4bZ",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_996687-MLA100107438143_122025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
 "titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
 "link": "https://meli.la/1xXNWaS",
 "categoria": "Mercado",
@@ -2980,15 +2971,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2iWCVRE",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_763947-MLB114158579263_072026-O-jaqueta-yoga-fitness-feminina-ziper-manguito-academia.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
-"link": "https://meli.la/2ugkLyq",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_989007-MLA99405715766_112025-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
