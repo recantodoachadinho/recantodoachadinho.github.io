@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
+"link": "https://magazineluiza.onelink.me/589508454/3mfaa9u7",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/whey-vitafor-beijinho-900g-alta-proteina/naturalleenutrition/wp900bj/fa2c633b27b59993d08bf715017bfedc.jpeg",
+"desconto": 25,
+"em": "2026-12-24T17:01:41"
+},
+{
 "titulo": "Kit ate 10 Cuecas Boxer de Microfibra- Conforto e Alta Elasticidade",
 "link": "https://s.shopee.com.br/8VBXEqScTH",
 "categoria": "Roupas masculinas",
@@ -366,15 +374,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_995275-MLB78826872515_082024-O-colar-choker-feminino-elo-coracao-40cm-folheado-a-prata-925.webp",
 "desconto": 75,
 "em": "2026-12-23T18:29:23"
-},
-{
-"titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
-"link": "https://magazineluiza.onelink.me/589508454/3mfaa9u7",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/whey-vitafor-beijinho-900g-alta-proteina/naturalleenutrition/wp900bj/fa2c633b27b59993d08bf715017bfedc.jpeg",
-"desconto": 25,
-"em": "2026-12-23T18:06",
-"nova": true
 },
 {
 "titulo": "Edredom c/ Bordado Casal Queen Dupla Face Avulso Avelã - MICROFIBRA - Ateliê e cia",
@@ -2705,14 +2704,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_855879-MLB119531999820_112026-V.webp",
 "desconto": "",
 "em": "2026-12-13T16:05:12"
-},
-{
-"titulo": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
-"link": "https://meli.la/1VESynu",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_746691-MLA118789821329_102026-V.webp",
-"desconto": "",
-"em": "2026-12-13T16:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
