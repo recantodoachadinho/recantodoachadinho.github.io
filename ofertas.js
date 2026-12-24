@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Tapete Higiênico para Cachorro 50 Unidades 60x55cm com Gel Absorvente Fralda Manta Pet Cão Com Fitas Adesivas Anti Odor Atrativo Canino borda absorvente",
+"link": "https://meli.la/1NDf3GT",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_971200-MLA114202177794_082026-O.webp",
+"desconto": 40,
+"em": "2026-12-24T08:43:21"
+},
+{
+"titulo": "Granola De Cereais Zero Açúcar 1kg - Frutas E Castanhas",
+"link": "https://meli.la/2Uvejr5",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_708288-MLB78296173931_082024-O-granola-de-cereais-zero-acucar-1kg-frutas-e-castanhas.webp",
+"desconto": 15,
+"em": "2026-12-24T08:27",
+"nova": true
+},
+{
 "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
 "link": "https://s.shopee.com.br/907mAg3iEp",
 "categoria": "Fitness",
@@ -40,15 +57,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/rexona-desodorante-power-dry-aerosol-150ml/magazineluiza/221370900/d7cb9049be3b50f8bee70c08b45b9e3b.jpg",
 "desconto": 12,
 "em": "2026-12-23T21:06",
-"nova": true
-},
-{
-"titulo": "Tapete Higiênico para Cachorro 50 Unidades 60x55cm com Gel Absorvente Fralda Manta Pet Cão Com Fitas Adesivas Anti Odor Atrativo Canino borda absorvente",
-"link": "https://meli.la/1NDf3GT",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_971200-MLA114202177794_082026-O.webp",
-"desconto": 40,
-"em": "2026-12-23T21:05",
 "nova": true
 },
 {
@@ -2885,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_809219-MLU72675777427_112023-V.webp",
 "desconto": "",
 "em": "2026-12-13T12:01:02"
-},
-{
-"titulo": "Caixa De Som Led Bluetooth E Nfc Carregador Sem Fio Indução",
-"link": "https://meli.la/1bH4ehK",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_688458-MLB121467017415_112026-V-caixa-de-som-led-bluetooth-e-nfc-carregador-sem-fio-induco.webp",
-"desconto": "",
-"em": "2026-12-12T18:30:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
