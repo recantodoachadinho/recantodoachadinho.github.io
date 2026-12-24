@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
+"link": "https://s.shopee.com.br/907mAg3iEp",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+"desconto": 20,
+"em": "2026-12-24T08:20:16"
+},
+{
 "titulo": "Chocolate Em Pó 50% Cacau 1,01kg - Sicao",
 "link": "https://meli.la/2p7s4Kz",
 "categoria": "Mercado",
@@ -2885,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_688458-MLB121467017415_112026-V-caixa-de-som-led-bluetooth-e-nfc-carregador-sem-fio-induco.webp",
 "desconto": "",
 "em": "2026-12-12T18:30:19"
-},
-{
-"titulo": "Fones De Ouvido Tipo C Intra Auricular Com Microfone Controle Volume Som Estéreo Grave Forte Cabo Nylon Resistente Compatível Android Samsung Xiaomi iPhone 15 16 17 Usb-c Premium Eletric Teck",
-"link": "https://meli.la/1Vhbjep",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_657199-MLA109111927843_032026-V.webp",
-"desconto": "",
-"em": "2026-12-12T17:50:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
