@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tablet 128GB Memoria + 6GB RAM Android 13 com tela IPS de 10,1 polegadas e capa de couro com teclado TECNO",
+"link": "https://s.shopee.com.br/2qX8vX8X3L",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mm16p5zyc5c4e0",
+"desconto": 41,
+"em": "2026-12-25T16:30:01"
+},
+{
 "titulo": "Pulseira Masculina Grossa Elo Grumet Aço Inox 316l Prata",
 "link": "https://meli.la/1WziP2d",
 "categoria": "Acessórios de moda",
@@ -2723,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_843124-MLB93304054552_092025-V-vestido-longo-casual-festa-alca-grossa-fenda-moda-elegante.webp",
 "desconto": "",
 "em": "2026-12-14T14:25:28"
-},
-{
-"titulo": "Mochila Viagem Executiva Grande Notebook Feminina Masculina",
-"link": "https://meli.la/2zYujx1",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_682529-MLB114508614713_072026-V-mochila-viagem-executiva-grande-notebook-feminina-masculina.webp",
-"desconto": "",
-"em": "2026-12-14T14:05:30"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
