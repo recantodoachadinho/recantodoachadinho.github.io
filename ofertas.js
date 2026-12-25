@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
+"link": "https://meli.la/1RHhmBe",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
+"desconto": 27,
+"em": "2026-12-25T16:04:34"
+},
+{
 "titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
 "link": "https://meli.la/17rjcaS",
 "categoria": "Mercado",
@@ -357,15 +365,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-O-esteira-ergometrica-eletrica-dobravel-residencial-cardio.webp",
 "desconto": 54,
 "em": "2026-12-24T16:26:19"
-},
-{
-"titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
-"link": "https://meli.la/1RHhmBe",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
-"desconto": 27,
-"em": "2026-12-24T16:05",
-"nova": true
 },
 {
 "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
@@ -2696,14 +2695,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lu62lss4zvxv83",
 "desconto": "",
 "em": "2026-12-14T13:35:20"
-},
-{
-"titulo": "Relógio Masculino Relogio Pulseira Em Aço 8 UNIDADES Relógio Dourado Relógio Prata de Pulso Qualidad",
-"link": "https://s.shopee.com.br/115Cw8mcQl",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyzdz9eipv6t09",
-"desconto": "",
-"em": "2026-12-14T13:20:14"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
