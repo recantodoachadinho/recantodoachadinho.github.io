@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 2 Regatas Masculina Fitness Dryfit Academia Esportiva",
+"link": "https://s.shopee.com.br/7Ag9kbaZ7x",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msq0f1qstero5d",
+"desconto": 45,
+"em": "2026-12-25T19:43:29"
+},
+{
 "titulo": "Multímetro Digital Portátil Md-180l Exbom",
 "link": "https://meli.la/2bUc7yM",
 "categoria": "Ferramentas",
@@ -2732,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_835659-MLA116548375638_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T16:35:12"
-},
-{
-"titulo": "Parafusadeira Furadeira BOSCH 48V Brushless Kit Completo Com 2 Baterias Profissional Furadeira de Impacto",
-"link": "https://s.shopee.com.br/7VIdeOlqgO",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mukh1qbq2gw8df",
-"desconto": "",
-"em": "2026-12-14T16:20:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
