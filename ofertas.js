@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Multímetro Digital Portátil Md-180l Exbom",
+"link": "https://meli.la/2bUc7yM",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_982076-MLB112116018918_062026-O-multimetro-digital-portatil-md-180l-exbom.webp",
+"desconto": 27,
+"em": "2026-12-25T19:38:42"
+},
+{
 "titulo": "Carpete Tapete Para Sala 2,00x2,50 Fácil De Limpar - Marrom Claro CNM",
 "link": "https://s.shopee.com.br/9fNUYpVfiF",
 "categoria": "Casa",
@@ -40,15 +48,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_808519-MLA99627343204_122025-O.webp",
 "desconto": 33,
 "em": "2026-12-25T17:06",
-"nova": true
-},
-{
-"titulo": "Multímetro Digital Portátil Md-180l Exbom",
-"link": "https://meli.la/2bUc7yM",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_982076-MLB112116018918_062026-O-multimetro-digital-portatil-md-180l-exbom.webp",
-"desconto": 27,
-"em": "2026-12-25T17:05",
 "nova": true
 },
 {
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mukh1qbq2gw8df",
 "desconto": "",
 "em": "2026-12-14T16:20:11"
-},
-{
-"titulo": "Máquina de Assentar Piso Porcelanato Ventosa Suporta 150cm e Até 80kg Assentador De Piso Eletrico a Bateria 21V Portátil 600W 5 Níveis de Vibração 2 Baterias + Kit Completo Com Bolsa de Transporte",
-"link": "https://meli.la/2zr2PYz",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_869896-MLA118977542836_112026-V.webp",
-"desconto": "",
-"em": "2026-12-14T16:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
