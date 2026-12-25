@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carpete Tapete Para Sala 2,00x2,50 Fácil De Limpar - Marrom Claro CNM",
+"link": "https://s.shopee.com.br/9fNUYpVfiF",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrfxujy3rm6f43",
+"desconto": 22,
+"em": "2026-12-25T18:35:22"
+},
+{
 "titulo": "Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu",
 "link": "https://s.shopee.com.br/qm6CrVxSP",
 "categoria": "Ferramentas",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_869896-MLA118977542836_112026-V.webp",
 "desconto": "",
 "em": "2026-12-14T16:05:12"
-},
-{
-"titulo": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-"link": "https://meli.la/28YoQad",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-V-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
-"desconto": "",
-"em": "2026-12-14T16:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
