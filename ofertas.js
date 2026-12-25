@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Secador de Cabelos Mondial Preto 2000W SCN-01",
+"link": "https://meli.la/2HPTd1g",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931087-MLA100025900529_122025-O.webp",
+"desconto": 42,
+"em": "2026-12-25T14:13:15"
+},
+{
 "titulo": "Película Privacidade De Vidro 3d Anti Espião Para iPhone",
 "link": "https://meli.la/2NM24gz",
 "categoria": "Celular",
@@ -585,15 +593,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/fd3b8270a757b19ab4e21306fc73eff4",
 "desconto": 59,
 "em": "2026-12-23T17:13:18"
-},
-{
-"titulo": "Secador de Cabelos Mondial Preto 2000W SCN-01",
-"link": "https://meli.la/2HPTd1g",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_931087-MLA100025900529_122025-O.webp",
-"desconto": 42,
-"em": "2026-12-23T17:07",
-"nova": true
 },
 {
 "titulo": "Desodorante Antitranspirante Aerossol sérum pró-ceramidas + ácido hialurônico, 2 em 1: antitranspirante e skincare Dove Original proteção de 72h com 1/4 de creme hidratante 250ml",
@@ -2662,14 +2661,6 @@ window.OFERTAS = [
 "em": "2026-12-14T12:20:13"
 },
 {
-"titulo": "Kit Glow Kokeshi Colágeno Anti Olheiras Hidratação Completa",
-"link": "https://meli.la/1xdHU4G",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874552-MLA112631499862_062026-V.webp",
-"desconto": "",
-"em": "2026-12-14T12:10:11"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2890,15 +2881,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2vHNPPh",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_926036-MLB118128097977_092026-O-kit-2-calca-flare-fitness-feminina-legging-cintura-alta.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Perfume Masculino Azzaro Wanted Edt 100ml",
-"link": "https://meli.la/1C6iU9t",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_970371-MLA114307069732_082026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
