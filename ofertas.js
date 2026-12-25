@@ -1,5 +1,41 @@
 window.OFERTAS = [
 {
+"titulo": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
+"link": "https://meli.la/2C5YGCT",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_670795-MLA118280603132_102026-O.webp",
+"desconto": 42,
+"em": "2026-12-25T17:07",
+"nova": true
+},
+{
+"titulo": "Serra Tico-tico Philco Force 3000gpm 450w Ptt01",
+"link": "https://meli.la/2vozDpX",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_773422-MLA123340687885_122026-O.webp",
+"desconto": 23,
+"em": "2026-12-25T17:06",
+"nova": true
+},
+{
+"titulo": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
+"link": "https://meli.la/2DiqFg6",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_808519-MLA99627343204_122025-O.webp",
+"desconto": 33,
+"em": "2026-12-25T17:06",
+"nova": true
+},
+{
+"titulo": "Multímetro Digital Portátil Md-180l Exbom",
+"link": "https://meli.la/2bUc7yM",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_982076-MLB112116018918_062026-O-multimetro-digital-portatil-md-180l-exbom.webp",
+"desconto": 27,
+"em": "2026-12-25T17:05",
+"nova": true
+},
+{
 "titulo": "PAR Caneleira de Peso Tornozeleira Musculaçao Ginastica Exercicios Treino Profissional Academia",
 "link": "https://s.shopee.com.br/2BHQEtlzhF",
 "categoria": "Fitness",
@@ -717,7 +753,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1xT8w34",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
-"desconto": 29,
+"desconto": "",
 "em": "2026-12-23T17:06",
 "nova": true
 },
