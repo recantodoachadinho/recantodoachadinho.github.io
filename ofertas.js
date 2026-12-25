@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Estabilizador Gimbal Dobrável de 3 Eixos para Celular com Rastreamento Facial por IA e Tripé",
+"link": "https://vt.tiktok.com/ZS9aEfvNBMa5B-FgsvG/",
+"categoria": "Celular",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEfvNBMa5B-FgsvG.jpg",
+"desconto": 66,
+"em": "2026-12-25T08:45:39"
+},
+{
 "titulo": "Cômoda Infantil para Bebê 4 Gavetas 2 Portas com Colchão Trocador Cabideiro e Corrediças Telescópicas",
 "link": "https://vt.tiktok.com/ZS9aEafErWYCy-45il2/",
 "categoria": "Kids",
@@ -24,15 +32,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_735040-MLB111085248047_042026-O-mousepad-gamer-profissional-90x40-cm-desk-pad-alta-qualidade.webp",
 "desconto": 22,
 "em": "2026-12-25T00:05",
-"nova": true
-},
-{
-"titulo": "Estabilizador Gimbal Dobrável de 3 Eixos para Celular com Rastreamento Facial por IA e Tripé",
-"link": "https://vt.tiktok.com/ZS9aEfvNBMa5B-FgsvG/",
-"categoria": "Celular",
-"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEfvNBMa5B-FgsvG.jpg",
-"desconto": 66,
-"em": "2026-12-24T23:50",
 "nova": true
 },
 {
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-V.webp",
 "desconto": "",
 "em": "2026-12-14T09:55:11"
-},
-{
-"titulo": "Cafeteira Espresso Luna Preta - TRES 3 Corações",
-"link": "https://meli.la/2WMk4b8",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_703837-MLU72885258074_112023-V.webp",
-"desconto": "",
-"em": "2026-12-14T09:45:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
