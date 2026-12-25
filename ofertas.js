@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
+"link": "https://meli.la/22tHT4G",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
+"desconto": 40,
+"em": "2026-12-25T16:50:18"
+},
+{
 "titulo": "Tablet 128GB Memoria + 6GB RAM Android 13 com tela IPS de 10,1 polegadas e capa de couro com teclado TECNO",
 "link": "https://s.shopee.com.br/2qX8vX8X3L",
 "categoria": "Informática",
@@ -358,24 +366,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
 "desconto": 71,
 "em": "2026-12-24T17:10:31"
-},
-{
-"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
-"link": "https://meli.la/2iGts9B",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
-"desconto": 42,
-"em": "2026-12-24T17:06",
-"nova": true
-},
-{
-"titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
-"link": "https://meli.la/22tHT4G",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_931163-MLA99456481844_112025-O.webp",
-"desconto": 40,
-"em": "2026-12-24T17:06",
-"nova": true
 },
 {
 "titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
@@ -2723,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_676505-MLB114897655807_072026-V-bolsa-feminina-baguete-transversal-tiracolo-pequena-festa.webp",
 "desconto": "",
 "em": "2026-12-14T14:40:17"
-},
-{
-"titulo": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
-"link": "https://meli.la/1WUfzM6",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_843124-MLB93304054552_092025-V-vestido-longo-casual-festa-alca-grossa-fenda-moda-elegante.webp",
-"desconto": "",
-"em": "2026-12-14T14:25:28"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
