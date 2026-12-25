@@ -420,42 +420,6 @@ window.OFERTAS = [
 "em": "2026-12-24T08:08:41"
 },
 {
-"titulo": "Detergente para Lava Louças em Pó Finish Power Powder Advanced 1kg",
-"link": "https://magazineluiza.onelink.me/589508454/ilevvn12",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/detergente-para-lava-loucas-em-po-finish-power-powder-advanced-1kg/magazineluiza/225553700/a49a3fa2ddd7841fb906d3296db1a907.jpg",
-"desconto": 38,
-"em": "2026-12-23T21:07",
-"nova": true
-},
-{
-"titulo": "Cabo Micro USB Universal 1m Geonav Essential Espacial",
-"link": "https://magazineluiza.onelink.me/589508454/il0qb5yt",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/cabo-micro-usb-universal-1m-geonav-essential-espacial/magazineluiza/218465500/24377e40c4830f60efadefc5dbcabac0.jpg",
-"desconto": 35,
-"em": "2026-12-23T21:06",
-"nova": true
-},
-{
-"titulo": "Rexona Desodorante Power Dry Aerosol 150ml",
-"link": "https://magazineluiza.onelink.me/589508454/w6p490bb",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/rexona-desodorante-power-dry-aerosol-150ml/magazineluiza/221370900/d7cb9049be3b50f8bee70c08b45b9e3b.jpg",
-"desconto": 12,
-"em": "2026-12-23T21:06",
-"nova": true
-},
-{
-"titulo": "HD Externo WD Elements, 2TB, USB 3.0, Preto - WDBU6Y0020BBK",
-"link": "https://magazineluiza.onelink.me/589508454/o3vxne8n",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/hd-externo-wd-elements-2tb-usb-3-0-preto-wdbu6y0020bbk/kabum/93575/7624434ffdc95937e6b10e7087f90a6c.jpeg",
-"desconto": 25,
-"em": "2026-12-23T21:05",
-"nova": true
-},
-{
 "titulo": "KIT 5: Cropped Alça Grossa Suplex - Cropped Feminino - Croppeds de Alça Larga - Diversas Combinações",
 "link": "https://s.shopee.com.br/70MdGr0nPe",
 "categoria": "Roupas femininas",
