@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
+"link": "https://meli.la/1EXfk2r",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_787121-MLB87574985017_072025-O-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina.webp",
+"desconto": 15,
+"em": "2026-12-25T11:40:15"
+},
+{
 "titulo": "Tecido Carpete Arranhador Autoadesivo para Gatos Usado em Sofás Camas Paredes",
 "link": "https://s.shopee.com.br/8VBXKzbA3x",
 "categoria": "Petshop",
@@ -38,15 +46,6 @@ window.OFERTAS = [
 "imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEafErWYCy-45il2.jpg",
 "desconto": 35,
 "em": "2026-12-25T00:11",
-"nova": true
-},
-{
-"titulo": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
-"link": "https://meli.la/1EXfk2r",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_787121-MLB87574985017_072025-O-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina.webp",
-"desconto": 15,
-"em": "2026-12-25T00:07",
 "nova": true
 },
 {
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_753132-MLA99450295832_112025-V.webp",
 "desconto": "",
 "em": "2026-12-14T11:05:12"
-},
-{
-"titulo": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB",
-"link": "https://meli.la/1B3jiJA",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_830395-MLA104870269405_012026-V.webp",
-"desconto": "",
-"em": "2026-12-14T10:55:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
