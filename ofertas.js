@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 6 Brinquedos Para Filhote Cachorro Pet Mordedor",
+"link": "https://meli.la/1GVMhpv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_948500-MLB121158477548_122026-O-kit-6-brinquedos-para-filhote-cachorro-pet-mordedor.webp",
+"desconto": 11,
+"em": "2026-12-25T08:50:17"
+},
+{
 "titulo": "Estabilizador Gimbal Dobrável de 3 Eixos para Celular com Rastreamento Facial por IA e Tripé",
 "link": "https://vt.tiktok.com/ZS9aEfvNBMa5B-FgsvG/",
 "categoria": "Celular",
@@ -736,15 +744,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw02a7fbn8xt8f",
 "desconto": 37,
 "em": "2026-12-22T19:12:16"
-},
-{
-"titulo": "Kit 6 Brinquedos Para Filhote Cachorro Pet Mordedor",
-"link": "https://meli.la/1GVMhpv",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_948500-MLB121158477548_122026-O-kit-6-brinquedos-para-filhote-cachorro-pet-mordedor.webp",
-"desconto": "",
-"em": "2026-12-22T19:06",
-"nova": true
 },
 {
 "titulo": "Desembolador Removedor Pelos Pet Rake Escova Subpelos Cães",
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvpvjh5gqlmp07",
 "desconto": "",
 "em": "2026-12-14T10:10:12"
-},
-{
-"titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
-"link": "https://meli.la/23KZXaP",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-V.webp",
-"desconto": "",
-"em": "2026-12-14T09:55:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
