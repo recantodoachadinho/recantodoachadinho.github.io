@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Granola De Cereais Zero Açúcar 1kg - Frutas E Castanhas",
+"link": "https://meli.la/2Uvejr5",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_708288-MLB78296173931_082024-O-granola-de-cereais-zero-acucar-1kg-frutas-e-castanhas.webp",
+"desconto": 15,
+"em": "2026-12-25T11:50:14"
+},
+{
 "titulo": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
 "link": "https://meli.la/1EXfk2r",
 "categoria": "Roupas femininas",
@@ -460,15 +468,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_971200-MLA114202177794_082026-O.webp",
 "desconto": 40,
 "em": "2026-12-24T08:43:21"
-},
-{
-"titulo": "Granola De Cereais Zero Açúcar 1kg - Frutas E Castanhas",
-"link": "https://meli.la/2Uvejr5",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_708288-MLB78296173931_082024-O-granola-de-cereais-zero-acucar-1kg-frutas-e-castanhas.webp",
-"desconto": 15,
-"em": "2026-12-24T08:27",
-"nova": true
 },
 {
 "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
@@ -2705,14 +2704,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mufej0g59o8w1f",
 "desconto": "",
 "em": "2026-12-14T11:20:12"
-},
-{
-"titulo": "Máscara de Reconstrução Profunda para Cabelos Danificados, Força e Elasticidade Résistance Thérapiste Kérastase 200ml",
-"link": "https://meli.la/2vWrTj1",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_753132-MLA99450295832_112025-V.webp",
-"desconto": "",
-"em": "2026-12-14T11:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
