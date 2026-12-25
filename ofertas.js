@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cômoda Infantil para Bebê 4 Gavetas 2 Portas com Colchão Trocador Cabideiro e Corrediças Telescópicas",
+"link": "https://vt.tiktok.com/ZS9aEafErWYCy-45il2/",
+"categoria": "Kids",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEafErWYCy-45il2.jpg",
+"desconto": 35,
+"em": "2026-12-25T19:50:30"
+},
+{
 "titulo": "Kit 2 Regatas Masculina Fitness Dryfit Academia Esportiva",
 "link": "https://s.shopee.com.br/7Ag9kbaZ7x",
 "categoria": "Roupas masculinas",
@@ -317,15 +325,6 @@ window.OFERTAS = [
 "imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEfvNBMa5B-FgsvG.jpg",
 "desconto": 66,
 "em": "2026-12-25T08:45:39"
-},
-{
-"titulo": "Cômoda Infantil para Bebê 4 Gavetas 2 Portas com Colchão Trocador Cabideiro e Corrediças Telescópicas",
-"link": "https://vt.tiktok.com/ZS9aEafErWYCy-45il2/",
-"categoria": "Kids",
-"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEafErWYCy-45il2.jpg",
-"desconto": 35,
-"em": "2026-12-25T00:11",
-"nova": true
 },
 {
 "titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_981459-MLA117136184907_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T16:45:47"
-},
-{
-"titulo": "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Simake",
-"link": "https://meli.la/2GfSYmR",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_835659-MLA116548375638_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T16:35:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
