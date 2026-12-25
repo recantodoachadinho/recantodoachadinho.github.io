@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Lençol + 2 Fronhas Casal|Queen|King e Solteiro +1 Fronha",
+"link": "https://vt.tiktok.com/ZS9aEATxfjCY4-RXLpX/",
+"categoria": "Casa",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEATxfjCY4-RXLpX.jpg",
+"desconto": 64,
+"em": "2026-12-24T23:27",
+"nova": true
+},
+{
 "titulo": "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas gigabit, cobertura até 140 m2, 60 dispositivos, configuração em 3 etapas, EasyMesh, baixa latência",
 "link": "https://meli.la/2UTpTnh",
 "categoria": "Informática",
