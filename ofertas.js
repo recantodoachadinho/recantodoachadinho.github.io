@@ -1,5 +1,41 @@
 window.OFERTAS = [
 {
+"titulo": "Cômoda Infantil para Bebê 4 Gavetas 2 Portas com Colchão Trocador Cabideiro e Corrediças Telescópicas",
+"link": "https://vt.tiktok.com/ZS9aEafErWYCy-45il2/",
+"categoria": "Kids",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEafErWYCy-45il2.jpg",
+"desconto": 35,
+"em": "2026-12-25T00:11",
+"nova": true
+},
+{
+"titulo": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
+"link": "https://meli.la/1EXfk2r",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_787121-MLB87574985017_072025-O-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina.webp",
+"desconto": 15,
+"em": "2026-12-25T00:07",
+"nova": true
+},
+{
+"titulo": "Mousepad Gamer Profissional 90x40 Cm Desk Pad Alta Qualidade",
+"link": "https://meli.la/2DSx21c",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_735040-MLB111085248047_042026-O-mousepad-gamer-profissional-90x40-cm-desk-pad-alta-qualidade.webp",
+"desconto": 22,
+"em": "2026-12-25T00:05",
+"nova": true
+},
+{
+"titulo": "Estabilizador Gimbal Dobrável de 3 Eixos para Celular com Rastreamento Facial por IA e Tripé",
+"link": "https://vt.tiktok.com/ZS9aEfvNBMa5B-FgsvG/",
+"categoria": "Celular",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEfvNBMa5B-FgsvG.jpg",
+"desconto": 66,
+"em": "2026-12-24T23:50",
+"nova": true
+},
+{
 "titulo": "Lençol + 2 Fronhas Casal|Queen|King e Solteiro +1 Fronha",
 "link": "https://vt.tiktok.com/ZS9aEATxfjCY4-RXLpX/",
 "categoria": "Casa",
