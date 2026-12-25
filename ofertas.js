@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carteira Feminina De Couro Mini Cor Simples Com Múltiplos Espaços PU",
+"link": "https://s.shopee.com.br/5LEVvnfefU",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzuwyk89iydxb5",
+"desconto": 57,
+"em": "2026-12-25T09:18:17"
+},
+{
 "titulo": "Kit 6 Brinquedos Para Filhote Cachorro Pet Mordedor",
 "link": "https://meli.la/1GVMhpv",
 "categoria": "Petshop",
@@ -2714,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_983545-MLA99938837383_112025-V.webp",
 "desconto": "",
 "em": "2026-12-14T10:40:12"
-},
-{
-"titulo": "Watersy Garrafa térmica de aço inoxidável 316 Copo Térmico Com Tampa Pop-up garrafa 500ml Quente e Frio copo térmico",
-"link": "https://s.shopee.com.br/5LEDgcomxq",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvpvjh5gqlmp07",
-"desconto": "",
-"em": "2026-12-14T10:10:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
