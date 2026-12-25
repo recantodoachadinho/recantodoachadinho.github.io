@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "PAR Caneleira de Peso Tornozeleira Musculaçao Ginastica Exercicios Treino Profissional Academia",
+"link": "https://s.shopee.com.br/2BHQEtlzhF",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mqxwd9fcwdfo70",
+"desconto": 46,
+"em": "2026-12-25T17:00:52"
+},
+{
 "titulo": "Lixadeira Orbital ELO 250 FW008918 Cinza, Amarelo e Preto Wap 127V",
 "link": "https://meli.la/22tHT4G",
 "categoria": "Ferramentas",
@@ -2705,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_860155-CBT117168162753_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T15:45:30"
-},
-{
-"titulo": "Bolsa Feminina Baguete Transversal Tiracolo Pequena Festa",
-"link": "https://meli.la/1HESTac",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_676505-MLB114897655807_072026-V-bolsa-feminina-baguete-transversal-tiracolo-pequena-festa.webp",
-"desconto": "",
-"em": "2026-12-14T14:40:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
