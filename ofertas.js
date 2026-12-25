@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Macarrão de Piscina 2, 3 e 4 Unidades Com Furo - Cores à Escolha - Boia Espaguete Flutuador 1,60m - Artesanato",
+"link": "https://s.shopee.com.br/8fUu0tbWxU",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mucqe8fkp0qq53",
+"desconto": 50,
+"em": "2026-12-25T13:31:24"
+},
+{
 "titulo": "Areia Higiênica Granulado Para Gatos 4kg Mandioca + Minerais Controle De Odores Alta Absorção Econômica Biodegradável Não Suja Patinhas Rende Mais Banheiro Sanitário Pet Super Premium",
 "link": "https://meli.la/1f3PnVG",
 "categoria": "Petshop",
@@ -2669,14 +2677,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T11:55:12"
-},
-{
-"titulo": "Shampoo Tonalizante Grecin Control GX Reduz Grisalho 118ml",
-"link": "https://meli.la/1Sk8QPr",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_631595-MLA99350047876_112025-V.webp",
-"desconto": "",
-"em": "2026-12-14T11:45:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
