@@ -94,6 +94,11 @@ h1{font:clamp(34px,7.6vw,62px)/1.04 var(--forte);letter-spacing:-.03em;margin-to
 .card>img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:5px 20px 5px 20px}
 .card .off{top:6px;left:6px;font-size:13px;padding:3px 10px}
 .card h3{font:700 14px/1.35 system-ui,sans-serif;margin:9px 5px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .loja,.mini .loja{display:block;width:fit-content;margin:8px 5px 0;padding:2px 8px;border-radius:4px 10px 4px 10px;font:700 11.5px/1.4 system-ui,sans-serif}
+.card .loja+h3{margin-top:5px}
+.mini .loja{margin:6px 4px 0}
+.mini .loja+span{padding-top:3px}
+.l-ml{background:#ffe600;color:#2d3277}.l-shopee{background:#d0340f;color:#fff}.l-magalu{background:#0a66c9;color:#fff}.l-tiktok{background:#111;color:#fff}
 .card p{font-size:13px;line-height:1.35;color:var(--fraco);margin:4px 5px 0}
 .ver{margin-top:auto;padding-top:10px}
 .ver span{display:block;text-align:center;font:15px/1 var(--forte);background:var(--botao);color:#fff;padding:12px 8px;border-radius:5px 18px 5px 18px}
@@ -195,8 +200,12 @@ function foto(src, alt) {
   return el("img", {alt, loading: "lazy", referrerPolicy: "no-referrer", onerror() { if (reservas.length) this.src = reservas.shift(); }, src: leve(src)});
 }
 const selo = d => d ? [el("span", {className: "off", textContent: `▼${d}%`})] : [];
+// A loja sai do endereço do link (os mesmos do loja_de, no promos.py). Endereço desconhecido fica sem etiqueta.
+const LOJAS = [["ml", "Mercado Livre", /(^|\.)(meli\.la|mercadolivre\.com(\.br)?)$/], ["shopee", "Shopee", /(^|\.)(shopee\.com\.br|shp\.ee)$/],
+  ["magalu", "Magalu", /(^|\.)(magazineluiza\.onelink\.me|magazineluiza\.com\.br|magazinevoce\.com\.br)$/], ["tiktok", "TikTok Shop", /(^|\.)tiktok\.com$/]];
+const loja = link => LOJAS.filter(l => l[2].test(new URL(link).hostname)).map(l => el("span", {className: "loja l-" + l[0], textContent: l[1]}));
 const cartao = (link, img, nome, desconto, ...textos) => el("a", {className: "card", href: link, target: "_blank", rel: "sponsored noopener"},
-  ...selo(desconto), foto(img, ""), el("h3", {textContent: nome}), ...textos.map(t => el("p", {textContent: t})),
+  ...selo(desconto), foto(img, ""), ...loja(link), el("h3", {textContent: nome}), ...textos.map(t => el("p", {textContent: t})),
   el("div", {className: "ver"}, el("span", {textContent: "Ver oferta"})));
 const cartaoVideo = p => cartao(p.link, p.imagem, p.nome, 0, p.descricao);
 const cartaoOferta = o => cartao(o.link, o.imagem, o.titulo, o.desconto, o.nova ? "✨ Novidade" : "Enviada em " + dia(o.em));
@@ -214,7 +223,7 @@ function andar(id, faz) {
 // Os mesmos produtos da vitrine logo abaixo: aqui o link é só para toque e mouse, para teclado e leitor de tela não passarem duas vezes.
 andar("faixa", o => el("a", {href: o.link, target: "_blank", rel: "sponsored noopener", tabIndex: -1}, "⚡ " + curto(o.titulo) + " ", el("b", {textContent: `▼${o.desconto}%`})));
 andar("vitrine", o => el("a", {className: "mini", href: o.link, target: "_blank", rel: "sponsored noopener"},
-  ...selo(o.desconto), foto(o.imagem, ""), el("span", {textContent: o.titulo})));
+  ...selo(o.desconto), foto(o.imagem, ""), ...loja(o.link), el("span", {textContent: o.titulo})));
 document.querySelector(".olho").hidden = !quentes.length;
 
 // Mostra só uma leva; o botão "Ver mais" troca de lugar com a próxima, sem refazer o que já está na tela.
