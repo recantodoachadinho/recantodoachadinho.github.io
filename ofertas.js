@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lençol + 2 Fronhas Casal|Queen|King e Solteiro +1 Fronha",
+"link": "https://vt.tiktok.com/ZS9aEATxfjCY4-RXLpX/",
+"categoria": "Casa",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEATxfjCY4-RXLpX.jpg",
+"desconto": 64,
+"em": "2026-12-25T14:30:15"
+},
+{
 "titulo": "Bicicleta Ergométrica Spinning Inércia 5kg Velocron V500 Preto",
 "link": "https://meli.la/1FDmBN4",
 "categoria": "Fitness",
@@ -111,15 +119,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_735040-MLB111085248047_042026-O-mousepad-gamer-profissional-90x40-cm-desk-pad-alta-qualidade.webp",
 "desconto": 22,
 "em": "2026-12-25T00:05",
-"nova": true
-},
-{
-"titulo": "Lençol + 2 Fronhas Casal|Queen|King e Solteiro +1 Fronha",
-"link": "https://vt.tiktok.com/ZS9aEATxfjCY4-RXLpX/",
-"categoria": "Casa",
-"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEATxfjCY4-RXLpX.jpg",
-"desconto": 64,
-"em": "2026-12-24T23:27",
 "nova": true
 },
 {
@@ -2642,14 +2641,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_878043-MLB99141729548_112025-V-bolsa-feminina-baguete-de-ombro-com-detalhes-em-dourado.webp",
 "desconto": "",
 "em": "2026-12-14T13:05:12"
-},
-{
-"titulo": "Ez Silver Essence - Eau De Parfum 100ml Exclusivo",
-"link": "https://meli.la/1DofDTf",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_601521-MLA95794149872_102025-V.webp",
-"desconto": "",
-"em": "2026-12-14T12:35:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
