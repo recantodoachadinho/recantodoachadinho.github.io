@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Película Privacidade De Vidro 3d Anti Espião Para iPhone",
+"link": "https://meli.la/2NM24gz",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_910263-MLB118567212142_102026-O-pelicula-privacidade-de-vidro-3d-anti-espiao-para-iphone.webp",
+"desconto": 16,
+"em": "2026-12-25T13:54:16"
+},
+{
 "titulo": "Kit Macarrão de Piscina 2, 3 e 4 Unidades Com Furo - Cores à Escolha - Boia Espaguete Flutuador 1,60m - Artesanato",
 "link": "https://s.shopee.com.br/8fUu0tbWxU",
 "categoria": "Mercado",
@@ -407,15 +415,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-O.webp",
 "desconto": 31,
 "em": "2026-12-24T12:15:36"
-},
-{
-"titulo": "Película Privacidade De Vidro 3d Anti Espião Para iPhone",
-"link": "https://meli.la/2NM24gz",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_910263-MLB118567212142_102026-O-pelicula-privacidade-de-vidro-3d-anti-espiao-para-iphone.webp",
-"desconto": 16,
-"em": "2026-12-24T11:06",
-"nova": true
 },
 {
 "titulo": "Soprador de Folhas a Gasolina 26cc 0,9HP Lateral Portátil Leve Potente e Profissional Carbon Fak",
@@ -2669,14 +2668,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_874552-MLA112631499862_062026-V.webp",
 "desconto": "",
 "em": "2026-12-14T12:10:11"
-},
-{
-"titulo": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
-"link": "https://meli.la/2cRofQo",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T11:55:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
