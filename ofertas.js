@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bicicleta Ergométrica Spinning Inércia 5kg Velocron V500 Preto",
+"link": "https://meli.la/1FDmBN4",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_699115-MLA107760441255_022026-O.webp",
+"desconto": 76,
+"em": "2026-12-25T14:21:15"
+},
+{
 "titulo": "Secador de Cabelos Mondial Preto 2000W SCN-01",
 "link": "https://meli.la/2HPTd1g",
 "categoria": "Cosméticos",
@@ -220,15 +228,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
 "desconto": 71,
 "em": "2026-12-24T17:10:31"
-},
-{
-"titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
-"link": "https://meli.la/1csZFfY",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
-"desconto": 47,
-"em": "2026-12-24T17:07",
-"nova": true
 },
 {
 "titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
@@ -2653,14 +2652,6 @@ window.OFERTAS = [
 "em": "2026-12-14T12:35:13"
 },
 {
-"titulo": "Gel de Limpeza Facial Pele Oleosa 3 Ceramidas e Niacinamida CeraVe 454g",
-"link": "https://meli.la/1gMGuDa",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_774939-MLA118798395997_102026-V.webp",
-"desconto": "",
-"em": "2026-12-14T12:20:13"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2755,15 +2746,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2XKPWkv",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_832652-MLB42377273476_062020-O-leite-de-coco-em-po-1kg---100-puro-premium.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Bicicleta Ergométrica Spinning Inércia 5kg Velocron V500 Preto",
-"link": "https://meli.la/1FDmBN4",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_699115-MLA107760441255_022026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
