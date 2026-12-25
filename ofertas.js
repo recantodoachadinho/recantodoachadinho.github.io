@@ -1,5 +1,77 @@
 window.OFERTAS = [
 {
+"titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
+"link": "https://meli.la/17rjcaS",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_897040-MLA99434557006_112025-O.webp",
+"desconto": 25,
+"em": "2026-12-25T15:11",
+"nova": true
+},
+{
+"titulo": "Cabo Turbo Baseus P/ iPhone Usb-c P/ Lightning 20w 2m",
+"link": "https://meli.la/33BmsMT",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_834692-MLA99568255010_122025-O.webp",
+"desconto": 32,
+"em": "2026-12-25T15:10",
+"nova": true
+},
+{
+"titulo": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
+"link": "https://meli.la/1c7ihh6",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_637631-MLA100084669157_122025-O.webp",
+"desconto": 12,
+"em": "2026-12-25T15:09",
+"nova": true
+},
+{
+"titulo": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
+"link": "https://meli.la/2tmpKAm",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_721350-MLB83171713101_032025-O-kit-4-cuecas-boxer-lupo-algodo-confortavel-box-original.webp",
+"desconto": 74,
+"em": "2026-12-25T15:09",
+"nova": true
+},
+{
+"titulo": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume e Definição, Não Empelota, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
+"link": "https://meli.la/2MWj7pR",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_986725-MLA112454845899_052026-O.webp",
+"desconto": 39,
+"em": "2026-12-25T15:08",
+"nova": true
+},
+{
+"titulo": "Mantecorp Epidrat Calm B5 Hidratante Facial Pele Sensível 50ml",
+"link": "https://meli.la/2ezvcme",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_670612-MLB74162425659_012024-O.webp",
+"desconto": 24,
+"em": "2026-12-25T15:08",
+"nova": true
+},
+{
+"titulo": "Luva TOPSAND Activewear Unissex de Neoprene, para Academia e Treino Antiderrapante",
+"link": "https://meli.la/1qtW6s2",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
+"desconto": 11,
+"em": "2026-12-25T15:07",
+"nova": true
+},
+{
+"titulo": "Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato",
+"link": "https://meli.la/1DBDTUv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_820836-MLA118246315219_092026-O.webp",
+"desconto": 36,
+"em": "2026-12-25T15:06",
+"nova": true
+},
+{
 "titulo": "Mousepad Gamer Profissional 90x40 Cm Desk Pad Alta Qualidade",
 "link": "https://meli.la/2DSx21c",
 "categoria": "Informática",
