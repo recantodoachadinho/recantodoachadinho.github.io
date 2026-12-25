@@ -1,5 +1,49 @@
 window.OFERTAS = [
 {
+"titulo": "Pulseira Masculina Grossa Elo Grumet Aço Inox 316l Prata",
+"link": "https://meli.la/1WziP2d",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
+"desconto": 62,
+"em": "2026-12-25T16:24:22"
+},
+{
+"titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia",
+"link": "https://meli.la/2KcJfjy",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLB89986300360_082025-O-kit-conjunto-fitness-feminino-camiseta-roupa-academia.webp",
+"desconto": 11,
+"em": "2026-12-25T16:07",
+"nova": true
+},
+{
+"titulo": "Ração Golden Premium Especial Castrado Carne Frango Gato Adulto 10,1kg",
+"link": "https://meli.la/1cbd1KL",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_638840-MLA118579827896_102026-O.webp",
+"desconto": 44,
+"em": "2026-12-25T16:06",
+"nova": true
+},
+{
+"titulo": "Halter Peso 1kg Bola Emborrachado Par Exercício Em Casa Academia Ginástica Fisioterapia Crossfit Cor Preto",
+"link": "https://meli.la/1TvC2u8",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_674221-MLB96638767269_102025-O-halter-peso-1kg-bola-emborrachado-par-exercicio-em-casa-academia-ginastica-fisioterapia-crossfit-cor-preto.webp",
+"desconto": 12,
+"em": "2026-12-25T16:06",
+"nova": true
+},
+{
+"titulo": "Garrafa Portátil Pet 3 Em 1 Bebedouro Comedouro Saquinhos",
+"link": "https://meli.la/1nSLcCD",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_656802-MLB120452659754_112026-O-garrafa-portatil-pet-3-em-1-bebedouro-comedouro-saquinhos.webp",
+"desconto": 35,
+"em": "2026-12-25T16:05",
+"nova": true
+},
+{
 "titulo": "4 Travesseiros Antialérgico Impermeável 50x70 Super Macio",
 "link": "https://meli.la/1RHhmBe",
 "categoria": "Casa",
@@ -2689,14 +2733,6 @@ window.OFERTAS = [
 "em": "2026-12-14T14:05:30"
 },
 {
-"titulo": "POEDAGAR Relógio Masculino Casual Esportivo Para Homens Relógio De Quartzo De Couro Negócios Moda Relógios De Pulso Impermeável Luminoso Data Cronógrafo Relógios Masculinos De Alta Qualidade",
-"link": "https://s.shopee.com.br/W8wLDoWRi",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lu62lss4zvxv83",
-"desconto": "",
-"em": "2026-12-14T13:35:20"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2728,15 +2764,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1uwTHuj",
 "categoria": "",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_794689-MLB93115522705_092025-O-tnis-casual-branco-masculino-feminino-academ-skate-sneakers.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Pulseira Masculina Grossa Elo Grumet Aço Inox 316l Prata",
-"link": "https://meli.la/1WziP2d",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
 "desconto": "",
 "em": "",
 "nova": true
