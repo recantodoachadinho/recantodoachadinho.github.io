@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mousepad Gamer Profissional 90x40 Cm Desk Pad Alta Qualidade",
+"link": "https://meli.la/2DSx21c",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_735040-MLB111085248047_042026-O-mousepad-gamer-profissional-90x40-cm-desk-pad-alta-qualidade.webp",
+"desconto": 22,
+"em": "2026-12-25T14:55:36"
+},
+{
 "titulo": "Lençol + 2 Fronhas Casal|Queen|King e Solteiro +1 Fronha",
 "link": "https://vt.tiktok.com/ZS9aEATxfjCY4-RXLpX/",
 "categoria": "Casa",
@@ -110,15 +118,6 @@ window.OFERTAS = [
 "imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9aEafErWYCy-45il2.jpg",
 "desconto": 35,
 "em": "2026-12-25T00:11",
-"nova": true
-},
-{
-"titulo": "Mousepad Gamer Profissional 90x40 Cm Desk Pad Alta Qualidade",
-"link": "https://meli.la/2DSx21c",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_735040-MLB111085248047_042026-O-mousepad-gamer-profissional-90x40-cm-desk-pad-alta-qualidade.webp",
-"desconto": 22,
-"em": "2026-12-25T00:05",
 "nova": true
 },
 {
@@ -2633,14 +2632,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyzdz9eipv6t09",
 "desconto": "",
 "em": "2026-12-14T13:20:14"
-},
-{
-"titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
-"link": "https://meli.la/2nkn3MV",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_878043-MLB99141729548_112025-V-bolsa-feminina-baguete-de-ombro-com-detalhes-em-dourado.webp",
-"desconto": "",
-"em": "2026-12-14T13:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
