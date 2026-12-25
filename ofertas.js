@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu",
+"link": "https://s.shopee.com.br/qm6CrVxSP",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-mc48e8dbrsmm93",
+"desconto": 64,
+"em": "2026-12-25T18:28:38"
+},
+{
 "titulo": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
 "link": "https://meli.la/2C5YGCT",
 "categoria": "Casa",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-V-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
 "desconto": "",
 "em": "2026-12-14T16:00:12"
-},
-{
-"titulo": "Generic Folding Plastic Fans 30 Pcs Wedding Favors",
-"link": "https://meli.la/2Cy6VHC",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_860155-CBT117168162753_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T15:45:30"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
