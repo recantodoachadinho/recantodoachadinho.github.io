@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Areia Higiênica Granulado Para Gatos 4kg Mandioca + Minerais Controle De Odores Alta Absorção Econômica Biodegradável Não Suja Patinhas Rende Mais Banheiro Sanitário Pet Super Premium",
+"link": "https://meli.la/1f3PnVG",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_632907-MLA115701618116_092026-O.webp",
+"desconto": 51,
+"em": "2026-12-25T13:21:16"
+},
+{
 "titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
 "link": "https://meli.la/2HP1RvT",
 "categoria": "Roupas masculinas",
@@ -130,15 +138,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mth1gbs535kw17",
 "desconto": 52,
 "em": "2026-12-24T18:06:08"
-},
-{
-"titulo": "Garrafa Portátil Pet 3 Em 1 Bebedouro Comedouro Saquinhos",
-"link": "https://meli.la/1nSLcCD",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_656802-MLB120452659754_112026-O-garrafa-portatil-pet-3-em-1-bebedouro-comedouro-saquinhos.webp",
-"desconto": 35,
-"em": "2026-12-24T18:06",
-"nova": true
 },
 {
 "titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
@@ -919,15 +918,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_806199-MLA117146985971_092026-O.webp",
 "desconto": 59,
 "em": "2026-12-22T11:11:15"
-},
-{
-"titulo": "Areia Higiênica Granulado Para Gatos 4kg Mandioca + Minerais Controle De Odores Alta Absorção Econômica Biodegradável Não Suja Patinhas Rende Mais Banheiro Sanitário Pet Super Premium",
-"link": "https://meli.la/1f3PnVG",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_632907-MLA115701618116_092026-O.webp",
-"desconto": "",
-"em": "2026-12-22T10:57",
-"nova": true
 },
 {
 "titulo": "Coleira Antiparasita Scalibor 65 cm Proteção 4 Meses Pulgas e Mosquitos",
@@ -2687,14 +2677,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_631595-MLA99350047876_112025-V.webp",
 "desconto": "",
 "em": "2026-12-14T11:45:11"
-},
-{
-"titulo": "Cabelo African Beauty Crochet Fibra Organica Cacheado 75cm",
-"link": "https://meli.la/2v9P8yp",
-"categoria": "Beleza e saúde",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_945873-MLB121140805611_112026-V-cabelo-african-beauty-crochet-fibra-organica-cacheado-75cm.webp",
-"desconto": "",
-"em": "2026-12-14T11:30:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
