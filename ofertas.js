@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
+"link": "https://meli.la/2HP1RvT",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-O-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+"desconto": 48,
+"em": "2026-12-25T12:32:17"
+},
+{
 "titulo": "Granola De Cereais Zero Açúcar 1kg - Frutas E Castanhas",
 "link": "https://meli.la/2Uvejr5",
 "categoria": "Mercado",
@@ -222,15 +230,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1RMuAet",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
-"desconto": 48,
-"em": "2026-12-24T17:06",
-"nova": true
-},
-{
-"titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
-"link": "https://meli.la/2HP1RvT",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-O-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
 "desconto": 48,
 "em": "2026-12-24T17:06",
 "nova": true
@@ -2696,14 +2695,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_945873-MLB121140805611_112026-V-cabelo-african-beauty-crochet-fibra-organica-cacheado-75cm.webp",
 "desconto": "",
 "em": "2026-12-14T11:30:11"
-},
-{
-"titulo": "Perfume Árabe Fakhar Rose EDP 100ml Perfume da Sereia Feminino, perfume de mulherão envolvente e sedutor",
-"link": "https://s.shopee.com.br/3B9j6ltjkW",
-"categoria": "Beleza e saúde",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mufej0g59o8w1f",
-"desconto": "",
-"em": "2026-12-14T11:20:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
