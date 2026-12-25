@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tecido Carpete Arranhador Autoadesivo para Gatos Usado em Sofás Camas Paredes",
+"link": "https://s.shopee.com.br/8VBXKzbA3x",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261i-mkcvz47kmfigd3",
+"desconto": 31,
+"em": "2026-12-25T10:02:21"
+},
+{
 "titulo": "Carteira Feminina De Couro Mini Cor Simples Com Múltiplos Espaços PU",
 "link": "https://s.shopee.com.br/5LEVvnfefU",
 "categoria": "Acessórios de moda",
@@ -2714,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_830395-MLA104870269405_012026-V.webp",
 "desconto": "",
 "em": "2026-12-14T10:55:11"
-},
-{
-"titulo": "Placa De Potência Lavadora Lt12f Electrolux 70201326 A99035153 A30556701",
-"link": "https://meli.la/283dD2s",
-"categoria": "Casa e cozinha",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_983545-MLA99938837383_112025-V.webp",
-"desconto": "",
-"em": "2026-12-14T10:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
