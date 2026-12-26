@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+"link": "https://meli.la/2FYAx7H",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-O.webp",
+"desconto": 50,
+"em": "2026-12-26T17:56:15"
+},
+{
 "titulo": "Moletom Masculino Slim Gola Alta com Zíper Premium Casual Inverno",
 "link": "https://s.shopee.com.br/1LiOZ23wMb",
 "categoria": "Roupas masculinas",
@@ -568,15 +576,6 @@ window.OFERTAS = [
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-O.webp",
 "desconto": 53,
-"em": "2026-12-24T18:05",
-"nova": true
-},
-{
-"titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-"link": "https://meli.la/2FYAx7H",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-O.webp",
-"desconto": 50,
 "em": "2026-12-24T18:05",
 "nova": true
 },
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_745672-MLA116507195440_092026-V.webp",
 "desconto": "",
 "em": "2026-12-15T16:25:12"
-},
-{
-"titulo": "Trena Métrica 5 metros Profissional Emborrachada com Trava Fita de Aço",
-"link": "https://s.shopee.com.br/4Vf8Yc2Dpa",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwnh8jslkn0yc4",
-"desconto": "",
-"em": "2026-12-15T16:10:14"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
