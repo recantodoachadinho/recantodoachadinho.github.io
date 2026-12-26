@@ -669,7 +669,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1yWJLe9",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
-"desconto": 53,
+"desconto": "",
 "em": "2026-12-24T14:05",
 "nova": true
 },
