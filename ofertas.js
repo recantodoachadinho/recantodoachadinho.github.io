@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
+"link": "https://meli.la/1csZFfY",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
+"desconto": 47,
+"em": "2026-12-26T15:05",
+"nova": true
+},
+{
 "titulo": "Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial",
 "link": "https://meli.la/1LSvhzn",
 "categoria": "Fitness",
