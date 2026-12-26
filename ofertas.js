@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "ROMANTIC CROWN-Copo Térmico Inox Portátil 1200ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
+"link": "https://vt.tiktok.com/ZS9mLJCxv24nb-nAMJ1/",
+"categoria": "Casa",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9mLJCxv24nb-nAMJ1.jpg",
+"desconto": 56,
+"em": "2026-12-26T17:19:39"
+},
+{
+"titulo": "Avon Supershock Volume Max Máscara Para Cílios",
+"link": "https://meli.la/2RNm216",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_771394-MLA112758206028_062026-O.webp",
+"desconto": 17,
+"em": "2026-12-26T17:05",
+"nova": true
+},
+{
 "titulo": "Attracione Men perfume Masculino Com Feromônios Ativados 25 mL",
 "link": "https://meli.la/1XzYsK9",
 "categoria": "Cosméticos",
@@ -2732,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_845677-MLB121249366366_122026-V-vestido-feminino-curto-alfaiataria-elegante-com-cinto-muscle.webp",
 "desconto": "",
 "em": "2026-12-15T15:30:48"
-},
-{
-"titulo": "Tênis Flyer Runner Mesh Bdp Puma",
-"link": "https://meli.la/12Kobnc",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
-"desconto": "",
-"em": "2026-12-15T15:15:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
