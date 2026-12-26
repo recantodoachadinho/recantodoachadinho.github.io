@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mini Juicer Liquidificador Portátil Copo Caneca 500ml e 450ml Com 10 Lâminas, Tampa, Canudo e Copo",
+"link": "https://s.shopee.com.br/W9HVMnkBX",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8260r-mjkq1zij05qfe2",
+"desconto": 57,
+"em": "2026-12-26T14:29:19"
+},
+{
 "titulo": "Piscina Inflável Splash Pad 250cm com Aspersor Brinquedos Infantil Design de Animais Adoráveis Superfície Lisa e Segura Compatível com Tubos de Água Padrão",
 "link": "https://vt.tiktok.com/ZS9mRbdTumsAm-tC0Md/",
 "categoria": "Kids",
@@ -633,7 +641,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1fDFVYp",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_893059-MLB104524505909_012026-O-urso-gigante-travesseiro-nasa-almofada-dog-xuxo-pelucia.webp",
-"desconto": 36,
+"desconto": "",
 "em": "2026-12-24T14:07",
 "nova": true
 },
@@ -642,7 +650,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2w16WbF",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_969364-MLB118825476649_102026-O-fantasia-vestido-princesa-infantil-com-capa-e-acessorios.webp",
-"desconto": 55,
+"desconto": "",
 "em": "2026-12-24T14:06",
 "nova": true
 },
@@ -651,7 +659,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2dYEcts",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_916503-MLB106850902022_022026-O-kit-blocos-magneticos-pecas-de-montar-construcao-brinquedo.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-24T14:06",
 "nova": true
 },
@@ -660,7 +668,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2LWhtNJ",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
-"desconto": 31,
+"desconto": "",
 "em": "2026-12-24T14:06",
 "nova": true
 },
@@ -2732,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_807882-MLB89806143762_082025-V-kit-2-camisa-polo-piquet-masculina-casual-premium.webp",
 "desconto": "",
 "em": "2026-12-15T14:00:36"
-},
-{
-"titulo": "Chinelo Anatômico Feminino Macio Leve Chinelo Feminino Ortopédico Chinelo Para Idoso Confortável",
-"link": "https://s.shopee.com.br/5LEAZ983J7",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mt8vo4rg3cw216",
-"desconto": "",
-"em": "2026-12-15T13:30:51"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
