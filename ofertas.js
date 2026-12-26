@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
+"link": "https://meli.la/2uvw13t",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_830350-MLB121134043115_112026-O-vestido-longo-feminino-de-manguinhas-multiuso-de-luxo.webp",
+"desconto": 34,
+"em": "2026-12-26T19:07",
+"nova": true
+},
+{
+"titulo": "Bicicleta Ergométrica Spinning Profissional Fitness Academia Sport 120 Kgs Preto Premium Bike academia para Cardio e Musculação com base + brinde SQUEEZEBAR",
+"link": "https://meli.la/1dp2Mbe",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_692054-MLA99720253775_112025-O.webp",
+"desconto": 52,
+"em": "2026-12-26T19:06",
+"nova": true
+},
+{
 "titulo": "Cadeira Gamer Wells Preta Healer",
 "link": "https://meli.la/2GEk3yV",
 "categoria": "Informática",
