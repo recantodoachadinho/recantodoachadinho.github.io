@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pré Treino Evolution 300g Soldiers Nutrition Pre Workout Termogênico Energia Foco Resistência Academia",
+"link": "https://s.shopee.com.br/3qPjNGhSOA",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcarsxyap52j9f",
+"desconto": 44,
+"em": "2026-12-26T17:38:32"
+},
+{
 "titulo": "Perfurador Furador de Papel Alicate 1 Furo em Metal Aço Resistente MasterPrint",
 "link": "https://s.shopee.com.br/8fUzENvq4X",
 "categoria": "Ferramentas",
@@ -39,15 +47,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
 "desconto": 61,
 "em": "2026-12-26T15:39:21"
-},
-{
-"titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
-"link": "https://meli.la/1csZFfY",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
-"desconto": 47,
-"em": "2026-12-26T15:05",
-"nova": true
 },
 {
 "titulo": "Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial",
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673085-CBT116010742368_092026-V.webp",
 "desconto": "",
 "em": "2026-12-15T15:55:47"
-},
-{
-"titulo": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
-"link": "https://meli.la/2nDhpLu",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_637374-MLB118786785999_102026-V-calca-jeans-feminina-wide-leg-reta-cintura-alta.webp",
-"desconto": "",
-"em": "2026-12-15T15:45:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
