@@ -1,5 +1,31 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Golden Premium Especial Castrado Carne Frango Gato Adulto 10,1kg",
+"link": "https://meli.la/1cbd1KL",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_638840-MLA118579827896_102026-O.webp",
+"desconto": 44,
+"em": "2026-12-26T08:53:34"
+},
+{
+"titulo": "Kit Jogo De Ferramentas Completo C/ Soquetes E Chaves TBT12940K The Black Tools",
+"link": "https://meli.la/1bMe2jA",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_664367-MLA115530496545_082026-O.webp",
+"desconto": 42,
+"em": "2026-12-26T08:47",
+"nova": true
+},
+{
+"titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira",
+"link": "https://meli.la/2YVAUx6",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_997365-MLB120021998021_102026-O-mala-de-viagem-10kg-promocao-rodas-360-miami-com-frasqueira.webp",
+"desconto": 38,
+"em": "2026-12-26T08:46",
+"nova": true
+},
+{
 "titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
 "link": "https://meli.la/17rjcaS",
 "categoria": "Mercado",
@@ -120,15 +146,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLB89986300360_082025-O-kit-conjunto-fitness-feminino-camiseta-roupa-academia.webp",
 "desconto": 11,
 "em": "2026-12-25T16:07",
-"nova": true
-},
-{
-"titulo": "Ração Golden Premium Especial Castrado Carne Frango Gato Adulto 10,1kg",
-"link": "https://meli.la/1cbd1KL",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_638840-MLA118579827896_102026-O.webp",
-"desconto": 44,
-"em": "2026-12-25T16:06",
 "nova": true
 },
 {
@@ -2705,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736058-CBT117305129419_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T18:00:12"
-},
-{
-"titulo": "Kit Chave Impacto 2 Baterias 48v 10 Células Com Maleta",
-"link": "https://meli.la/2DbeGMD",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_779142-MLB119138431781_102026-V-kit-chave-impacto-2-baterias-48v-10-celulas-com-maleta.webp",
-"desconto": "",
-"em": "2026-12-14T17:40:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
