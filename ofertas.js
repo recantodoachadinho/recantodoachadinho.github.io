@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mantecorp Epidrat Calm B5 Hidratante Facial Pele Sensível 50ml",
+"link": "https://meli.la/2ezvcme",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_670612-MLB74162425659_012024-O.webp",
+"desconto": 24,
+"em": "2026-12-26T19:20:16"
+},
+{
 "titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
 "link": "https://meli.la/2uvw13t",
 "categoria": "Roupas femininas",
@@ -430,15 +438,6 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_986725-MLA112454845899_052026-O.webp",
 "desconto": 39,
-"em": "2026-12-25T15:08",
-"nova": true
-},
-{
-"titulo": "Mantecorp Epidrat Calm B5 Hidratante Facial Pele Sensível 50ml",
-"link": "https://meli.la/2ezvcme",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_670612-MLB74162425659_012024-O.webp",
-"desconto": 24,
 "em": "2026-12-25T15:08",
 "nova": true
 },
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699480-MLA113536583531_062026-V.webp",
 "desconto": "",
 "em": "2026-12-15T17:15:47"
-},
-{
-"titulo": "Furadeira parafusadeira 48V furadeira de impacto 2 Baterias Bosch Original GSB 6-115 elétrica",
-"link": "https://s.shopee.com.br/7fc8dSSVbA",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msgne2ylk93956",
-"desconto": "",
-"em": "2026-12-15T17:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
