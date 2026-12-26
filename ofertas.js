@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Piscina Inflável Splash Pad 250cm com Aspersor Brinquedos Infantil Design de Animais Adoráveis Superfície Lisa e Segura Compatível com Tubos de Água Padrão",
+"link": "https://vt.tiktok.com/ZS9mRbdTumsAm-tC0Md/",
+"categoria": "Kids",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9mRbdTumsAm-tC0Md.jpg",
+"desconto": 65,
+"em": "2026-12-26T13:19:14"
+},
+{
 "titulo": "VETRA Relogio Feminino Original Relógio Luxo a Prova d Água Presente para Mulher Aço Inoxidável Prata Preto Rosé S541",
 "link": "https://s.shopee.com.br/A00MBfzgwX",
 "categoria": "Acessórios de moda",
@@ -82,15 +90,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O-perfume-sedutor-arabe-sabah-100ml-original-feminino.webp",
 "desconto": 31,
 "em": "2026-12-26T09:47:16"
-},
-{
-"titulo": "Piscina Inflável Splash Pad 250cm com Aspersor Brinquedos Infantil Design de Animais Adoráveis Superfície Lisa e Segura Compatível com Tubos de Água Padrão",
-"link": "https://vt.tiktok.com/ZS9mRbdTumsAm-tC0Md/",
-"categoria": "Kids",
-"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9mRbdTumsAm-tC0Md.jpg",
-"desconto": 65,
-"em": "2026-12-26T09:44",
-"nova": true
 },
 {
 "titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mt8vo4rg3cw216",
 "desconto": "",
 "em": "2026-12-15T13:30:51"
-},
-{
-"titulo": "Smart TV PRO LG 55'' 4K Ultra HD AI 55UN85C",
-"link": "https://meli.la/1JpnZiX",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_646395-MLA116823736237_082026-V.webp",
-"desconto": "",
-"em": "2026-12-14T20:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
