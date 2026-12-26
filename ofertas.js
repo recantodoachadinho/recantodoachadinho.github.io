@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Perfurador Furador de Papel Alicate 1 Furo em Metal Aço Resistente MasterPrint",
+"link": "https://s.shopee.com.br/8fUzENvq4X",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-libs2ghk72r486",
+"desconto": 46,
+"em": "2026-12-26T17:26:31"
+},
+{
 "titulo": "ROMANTIC CROWN-Copo Térmico Inox Portátil 1200ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
 "link": "https://vt.tiktok.com/ZS9mLJCxv24nb-nAMJ1/",
 "categoria": "Casa",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_637374-MLB118786785999_102026-V-calca-jeans-feminina-wide-leg-reta-cintura-alta.webp",
 "desconto": "",
 "em": "2026-12-15T15:45:12"
-},
-{
-"titulo": "Vestido Feminino Curto Alfaiataria Elegante Com Cinto Muscle",
-"link": "https://meli.la/1hNRKrE",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_845677-MLB121249366366_122026-V-vestido-feminino-curto-alfaiataria-elegante-com-cinto-muscle.webp",
-"desconto": "",
-"em": "2026-12-15T15:30:48"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
