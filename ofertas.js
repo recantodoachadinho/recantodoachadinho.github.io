@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Moletom Masculino Slim Gola Alta com Zíper Premium Casual Inverno",
+"link": "https://s.shopee.com.br/1LiOZ23wMb",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt46w3i6n6rqc1",
+"desconto": 31,
+"em": "2026-12-26T17:45:23"
+},
+{
 "titulo": "Pré Treino Evolution 300g Soldiers Nutrition Pre Workout Termogênico Energia Foco Resistência Academia",
 "link": "https://s.shopee.com.br/3qPjNGhSOA",
 "categoria": "Fitness",
@@ -2732,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwnh8jslkn0yc4",
 "desconto": "",
 "em": "2026-12-15T16:10:14"
-},
-{
-"titulo": "Kit 8 Chaveiros De Pelúcia Stray Kids Skzoo Kpop",
-"link": "https://meli.la/2VdEnN4",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673085-CBT116010742368_092026-V.webp",
-"desconto": "",
-"em": "2026-12-15T15:55:47"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
