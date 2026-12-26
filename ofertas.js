@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+"link": "https://meli.la/1RMuAet",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
+"desconto": 48,
+"em": "2026-12-26T09:36:34"
+},
+{
 "titulo": "Energético Monster Ultra White Sem Açúcar 6 Latas 473ml Top",
 "link": "https://meli.la/2vCA4V2",
 "categoria": "Mercado",
@@ -473,15 +481,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_802746-MLB94278642600_102025-O-mouse-sem-fio-bluetooth-recarregavel--gamer-ergonomico-24g.webp",
 "desconto": 71,
 "em": "2026-12-24T17:10:31"
-},
-{
-"titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
-"link": "https://meli.la/1RMuAet",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
-"desconto": 48,
-"em": "2026-12-24T17:06",
-"nova": true
 },
 {
 "titulo": "Whey Vitafor Beijinho 900g Alta Proteína",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwm-mifxwd3dxvr8ea",
 "desconto": "",
 "em": "2026-12-14T18:05:11"
-},
-{
-"titulo": "Alicate Desencapador Multifuncional 12 Em 1 Para Eletricista",
-"link": "https://meli.la/1d7S2ba",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_736058-CBT117305129419_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T18:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
