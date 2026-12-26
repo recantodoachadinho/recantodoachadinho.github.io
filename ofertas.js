@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Achocolatado Nescau Profissional Sache 2,01kg",
+"link": "https://s.shopee.com.br/6q3Awfn3tu",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824g2-mpibeh1aerd984",
+"desconto": 24,
+"em": "2026-12-26T18:14:22"
+},
+{
+"titulo": "Estação De Musculação Com 80kg Aparelho Ginastic Cor da estrutura Cinza Cor do estofamento Preto",
+"link": "https://meli.la/1ohoUPj",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_862122-MLA109741238527_032026-O.webp",
+"desconto": 53,
+"em": "2026-12-26T18:05",
+"nova": true
+},
+{
 "titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
 "link": "https://meli.la/2FYAx7H",
 "categoria": "Fitness",
@@ -575,7 +592,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1wLafP8",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-O.webp",
-"desconto": 53,
+"desconto": "",
 "em": "2026-12-24T18:05",
 "nova": true
 },
@@ -2723,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_762863-MLA117647627322_102026-V.webp",
 "desconto": "",
 "em": "2026-12-15T16:45:12"
-},
-{
-"titulo": "Pulverizador Snow Foam Pressão Manual 2l Profissional Preto Lavagem Lavar Carro Regar Horta Arisca",
-"link": "https://meli.la/1jzKCAq",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_745672-MLA116507195440_092026-V.webp",
-"desconto": "",
-"em": "2026-12-15T16:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
