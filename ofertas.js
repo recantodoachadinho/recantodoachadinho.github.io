@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial",
+"link": "https://meli.la/1LSvhzn",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-O.webp",
+"desconto": 75,
+"em": "2026-12-26T14:58:15"
+},
+{
 "titulo": "Mini Juicer Liquidificador Portátil Copo Caneca 500ml e 450ml Com 10 Lâminas, Tampa, Canudo e Copo",
 "link": "https://s.shopee.com.br/W9HVMnkBX",
 "categoria": "Casa",
@@ -2734,14 +2742,6 @@ window.OFERTAS = [
 "em": "2026-12-15T14:35:30"
 },
 {
-"titulo": "Kit 2 Camisa Polo Piquet Masculina Casual Premium",
-"link": "https://meli.la/1N9BZ8b",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_807882-MLB89806143762_082025-V-kit-2-camisa-polo-piquet-masculina-casual-premium.webp",
-"desconto": "",
-"em": "2026-12-15T14:00:36"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2863,15 +2863,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2uNwami",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_745417-MLA99485407418_112025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial",
-"link": "https://meli.la/1LSvhzn",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
