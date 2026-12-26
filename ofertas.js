@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia",
+"link": "https://meli.la/2KcJfjy",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLB89986300360_082025-O-kit-conjunto-fitness-feminino-camiseta-roupa-academia.webp",
+"desconto": 11,
+"em": "2026-12-26T18:28:20"
+},
+{
 "titulo": "Achocolatado Nescau Profissional Sache 2,01kg",
 "link": "https://s.shopee.com.br/6q3Awfn3tu",
 "categoria": "Mercado",
@@ -336,15 +344,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
 "desconto": 62,
 "em": "2026-12-25T16:24:22"
-},
-{
-"titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia",
-"link": "https://meli.la/2KcJfjy",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLB89986300360_082025-O-kit-conjunto-fitness-feminino-camiseta-roupa-academia.webp",
-"desconto": 11,
-"em": "2026-12-25T16:07",
-"nova": true
 },
 {
 "titulo": "Halter Peso 1kg Bola Emborrachado Par Exercício Em Casa Academia Ginástica Fisioterapia Crossfit Cor Preto",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_789465-MLA117424750853_092026-V.webp",
 "desconto": "",
 "em": "2026-12-15T16:55:12"
-},
-{
-"titulo": "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Completo Multifuncional Led Eixo Flexível Vários Níveis Torque Para Parafusos Telhados Manutenção Pc - Mackie ferramentas",
-"link": "https://meli.la/21exVRv",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_762863-MLA117647627322_102026-V.webp",
-"desconto": "",
-"em": "2026-12-15T16:45:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
