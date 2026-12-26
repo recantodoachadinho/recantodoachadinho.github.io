@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bionatural Prime Cães Adultos Raças Médias Grandes 15kg",
+"link": "https://s.shopee.com.br/AKdCeO5oRB",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlggy4sauyh168",
+"desconto": 45,
+"em": "2026-12-26T12:38:35"
+},
+{
 "titulo": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
 "link": "https://meli.la/2Fc4Yp8",
 "categoria": "Celular",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_674559-MLA114054123735_072026-V.webp",
 "desconto": "",
 "em": "2026-12-14T19:40:12"
-},
-{
-"titulo": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado  Com 68 Teclados Mecânicos",
-"link": "https://s.shopee.com.br/1BOf5sFj8j",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbazbekcn5d9",
-"desconto": "",
-"em": "2026-12-14T19:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
