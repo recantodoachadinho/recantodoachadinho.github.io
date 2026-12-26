@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
+"link": "https://meli.la/2Fc4Yp8",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_922337-MLA117833547829_092026-O.webp",
+"desconto": 62,
+"em": "2026-12-26T12:06",
+"nova": true
+},
+{
+"titulo": "Jogo Soquete De Impacto Longo Sextavado 1/2 8-24mm 10 Peças",
+"link": "https://meli.la/2NHFUNz",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_847628-MLB117325710223_092026-O-jogo-soquete-de-impacto-longo-sextavado-12-8-24mm-10-pecas.webp",
+"desconto": 20,
+"em": "2026-12-26T12:05",
+"nova": true
+},
+{
 "titulo": "Kit Jogo De Ferramentas Completo C/ Soquetes E Chaves TBT12940K The Black Tools",
 "link": "https://meli.la/1bMe2jA",
 "categoria": "Ferramentas",
