@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "VETRA Relogio Feminino Original Relógio Luxo a Prova d Água Presente para Mulher Aço Inoxidável Prata Preto Rosé S541",
+"link": "https://s.shopee.com.br/A00MBfzgwX",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn9adwopfwx6e",
+"desconto": 43,
+"em": "2026-12-26T13:09:17"
+},
+{
 "titulo": "Bionatural Prime Cães Adultos Raças Médias Grandes 15kg",
 "link": "https://s.shopee.com.br/AKdCeO5oRB",
 "categoria": "Petshop",
@@ -695,7 +703,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2qmyFAB",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
-"desconto": 23,
+"desconto": "",
 "em": "2026-12-24T13:05",
 "nova": true
 },
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_646395-MLA116823736237_082026-V.webp",
 "desconto": "",
 "em": "2026-12-14T20:40:12"
-},
-{
-"titulo": "Caixa De Som Amplificada Mondial Cm-220-n Bluetooth",
-"link": "https://meli.la/2jLvziM",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_674559-MLA114054123735_072026-V.webp",
-"desconto": "",
-"em": "2026-12-14T19:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
