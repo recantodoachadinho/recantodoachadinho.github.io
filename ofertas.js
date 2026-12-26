@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Energético Monster Ultra White Sem Açúcar 6 Latas 473ml Top",
+"link": "https://meli.la/2vCA4V2",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_631420-MLA80064520176_102024-O.webp",
+"desconto": 19,
+"em": "2026-12-26T09:06",
+"nova": true
+},
+{
+"titulo": "Filtro Bebedouro Gato New Pet Reposição 4 Unidades Filtragem 3 Camadas",
+"link": "https://meli.la/2fAJv8w",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_680455-MLA100108468961_122025-O.webp",
+"desconto": 47,
+"em": "2026-12-26T09:05",
+"nova": true
+},
+{
 "titulo": "Ração Golden Premium Especial Castrado Carne Frango Gato Adulto 10,1kg",
 "link": "https://meli.la/1cbd1KL",
 "categoria": "Petshop",
@@ -661,7 +679,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1EwAJAS",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_757750-MLB120013899658_112026-O-cama-pet-cachorro-e-gato-impermeavel-antifriagem-media.webp",
-"desconto": 37,
+"desconto": "",
 "em": "2026-12-24T09:05",
 "nova": true
 },
