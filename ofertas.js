@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Attracione Men perfume Masculino Com Feromônios Ativados 25 mL",
+"link": "https://meli.la/1XzYsK9",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_948198-MLA81769955450_012025-O.webp",
+"desconto": 69,
+"em": "2026-12-26T16:45:34"
+},
+{
 "titulo": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
 "link": "https://s.shopee.com.br/40j80kPo4E",
 "categoria": "Celular",
@@ -89,15 +97,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-msbwmmolzx8m23",
 "desconto": 20,
 "em": "2026-12-26T11:06:27"
-},
-{
-"titulo": "Attracione Men perfume Masculino Com Feromônios Ativados 25 mL",
-"link": "https://meli.la/1XzYsK9",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_948198-MLA81769955450_012025-O.webp",
-"desconto": 69,
-"em": "2026-12-26T10:07",
-"nova": true
 },
 {
 "titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
 "desconto": "",
 "em": "2026-12-15T15:15:12"
-},
-{
-"titulo": "Suporte para relógio Caixa para armazenamento de relógio Caixa para relógio Caixa para relógio unissex",
-"link": "https://s.shopee.com.br/BW5wbpn7c",
-"categoria": "Moda e calçados",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-mdhm964tzzl03d",
-"desconto": "",
-"em": "2026-12-15T15:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
