@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Base Liquida Melu Ruby Rose RR872",
+"link": "https://s.shopee.com.br/qm5ySruAw",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lmhimjpug2ra31",
+"desconto": 66,
+"em": "2026-12-25T20:59:52"
+},
+{
 "titulo": "Cômoda Infantil para Bebê 4 Gavetas 2 Portas com Colchão Trocador Cabideiro e Corrediças Telescópicas",
 "link": "https://vt.tiktok.com/ZS9aEafErWYCy-45il2/",
 "categoria": "Kids",
@@ -2723,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mv8ndqlqhcld4c",
 "desconto": "",
 "em": "2026-12-14T17:00:12"
-},
-{
-"titulo": "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo",
-"link": "https://meli.la/1NNDqtd",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_981459-MLA117136184907_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T16:45:47"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
