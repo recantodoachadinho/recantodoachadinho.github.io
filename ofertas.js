@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Jogo De Ferramentas Completo C/ Soquetes E Chaves TBT12940K The Black Tools",
+"link": "https://meli.la/1bMe2jA",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_664367-MLA115530496545_082026-O.webp",
+"desconto": 42,
+"em": "2026-12-26T11:10:51"
+},
+{
 "titulo": "Kit SOS Cachos Coco Profundo Shampoo e Condicionador Litrão Salon Line",
 "link": "https://s.shopee.com.br/AKdDME7fun",
 "categoria": "Cosméticos",
@@ -83,15 +91,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_638840-MLA118579827896_102026-O.webp",
 "desconto": 44,
 "em": "2026-12-26T08:53:34"
-},
-{
-"titulo": "Kit Jogo De Ferramentas Completo C/ Soquetes E Chaves TBT12940K The Black Tools",
-"link": "https://meli.la/1bMe2jA",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_664367-MLA115530496545_082026-O.webp",
-"desconto": 42,
-"em": "2026-12-26T08:47",
-"nova": true
 },
 {
 "titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbazbekcn5d9",
 "desconto": "",
 "em": "2026-12-14T19:25:12"
-},
-{
-"titulo": "Computador Completo Intel Core I5, 8gb Ram, Ssd 240gb, Monitor 19 Led, Windows 10 Pro - Bluepc Plus Cdbp-plu101",
-"link": "https://meli.la/1kD8Nx7",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
-"desconto": "",
-"em": "2026-12-14T18:55:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
