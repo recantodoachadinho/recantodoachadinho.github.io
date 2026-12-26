@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Amplificador / Suporte Notebook De Imagem Da Tela Do Celular Lupa 3D Promoção",
+"link": "https://s.shopee.com.br/8poPIRQWAw",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mwdxyzk2pmhbe4",
+"desconto": 62,
+"em": "2026-12-26T19:48:21"
+},
+{
 "titulo": "Mantecorp Epidrat Calm B5 Hidratante Facial Pele Sensível 50ml",
 "link": "https://meli.la/2ezvcme",
 "categoria": "Cosméticos",
@@ -2723,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894333-MLA115546000124_082026-V.webp",
 "desconto": "",
 "em": "2026-12-15T17:35:11"
-},
-{
-"titulo": "Kit Jogo Ferramentas 46 Peças Com Soquetes Bits e Chaves Para Uso Domestico e Profissional Carro e Casa Hexon",
-"link": "https://meli.la/22Rv4Z7",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699480-MLA113536583531_062026-V.webp",
-"desconto": "",
-"em": "2026-12-15T17:15:47"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
