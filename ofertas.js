@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cadeira Gamer Wells Preta Healer",
+"link": "https://meli.la/2GEk3yV",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_859282-MLA105409191484_012026-O.webp",
+"desconto": 41,
+"em": "2026-12-26T18:36:15"
+},
+{
 "titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia",
 "link": "https://meli.la/2KcJfjy",
 "categoria": "Roupas femininas",
@@ -1186,15 +1194,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7raue-mb1oscmu7hcg31",
 "desconto": 50,
 "em": "2026-12-22T15:24:32"
-},
-{
-"titulo": "Cadeira Gamer Wells Preta Healer",
-"link": "https://meli.la/2GEk3yV",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_859282-MLA105409191484_012026-O.webp",
-"desconto": "",
-"em": "2026-12-22T15:05",
-"nova": true
 },
 {
 "titulo": "Conjunto Menina Infantil Conjunto Alfaiataria Feminino Conjunto infantil menina Colete 4 ao 12",
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msgne2ylk93956",
 "desconto": "",
 "em": "2026-12-15T17:05:12"
-},
-{
-"titulo": "Pulverizador Borrifador Alta Pressão Snow Foam 2L Manual Profissional Com 2 Bicos Espuma Ativa Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Híbrido 2 Em 1 Cor Preto Drop Shopy",
-"link": "https://meli.la/2UpGVhd",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_789465-MLA117424750853_092026-V.webp",
-"desconto": "",
-"em": "2026-12-15T16:55:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
