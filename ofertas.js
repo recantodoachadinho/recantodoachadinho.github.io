@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Perfume Sedutor Árabe Sabah 100ml Original Feminino",
+"link": "https://meli.la/2LZjD5n",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O-perfume-sedutor-arabe-sabah-100ml-original-feminino.webp",
+"desconto": 31,
+"em": "2026-12-26T09:47:16"
+},
+{
+"titulo": "Piscina Inflável Splash Pad 250cm com Aspersor Brinquedos Infantil Design de Animais Adoráveis Superfície Lisa e Segura Compatível com Tubos de Água Padrão",
+"link": "https://vt.tiktok.com/ZS9mRbdTumsAm-tC0Md/",
+"categoria": "Kids",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9mRbdTumsAm-tC0Md.jpg",
+"desconto": 65,
+"em": "2026-12-26T09:44",
+"nova": true
+},
+{
 "titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
 "link": "https://meli.la/1RMuAet",
 "categoria": "Roupas masculinas",
@@ -398,15 +415,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_675106-MLB113075132096_072026-O-legging-com-saia-fitness-feminina-poliamida-leg-premium.webp",
 "desconto": 55,
 "em": "2026-12-24T19:17:14"
-},
-{
-"titulo": "Perfume Sedutor Árabe Sabah 100ml Original Feminino",
-"link": "https://meli.la/2LZjD5n",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_753960-MLB78002610612_082024-O-perfume-sedutor-arabe-sabah-100ml-original-feminino.webp",
-"desconto": 31,
-"em": "2026-12-24T19:06",
-"nova": true
 },
 {
 "titulo": "2 Pçs Feminino Retângulo Relógio De Quartzo Pulseira Conjunto Strass Moda Jóias Presente Elegante",
@@ -2723,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_829406-MLA116062248430_092026-V.webp",
 "desconto": "",
 "em": "2026-12-14T18:25:12"
-},
-{
-"titulo": "Carregador de Pilhas AA AAA e Bateria 9V Universal Bivolt Recarregável",
-"link": "https://s.shopee.com.br/3B9hoSGnAD",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwm-mifxwd3dxvr8ea",
-"desconto": "",
-"em": "2026-12-14T18:05:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
