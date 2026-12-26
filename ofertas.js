@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
+"link": "https://meli.la/17rjcaS",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_897040-MLA99434557006_112025-O.webp",
+"desconto": 25,
+"em": "2026-12-26T08:45:13"
+},
+{
 "titulo": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
 "link": "https://meli.la/2DiqFg6",
 "categoria": "Acessórios de moda",
@@ -148,15 +156,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
 "desconto": 27,
 "em": "2026-12-25T16:04:34"
-},
-{
-"titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
-"link": "https://meli.la/17rjcaS",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_897040-MLA99434557006_112025-O.webp",
-"desconto": 25,
-"em": "2026-12-25T15:11",
-"nova": true
 },
 {
 "titulo": "Cabo Turbo Baseus P/ iPhone Usb-c P/ Lightning 20w 2m",
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_779142-MLB119138431781_102026-V-kit-chave-impacto-2-baterias-48v-10-celulas-com-maleta.webp",
 "desconto": "",
 "em": "2026-12-14T17:40:11"
-},
-{
-"titulo": "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável",
-"link": "https://meli.la/2d2WcrH",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-V.webp",
-"desconto": "",
-"em": "2026-12-14T17:30:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
