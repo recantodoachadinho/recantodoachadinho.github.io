@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
+"link": "https://meli.la/2Fc4Yp8",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_922337-MLA117833547829_092026-O.webp",
+"desconto": 62,
+"em": "2026-12-26T20:30:17"
+},
+{
 "titulo": "Amplificador / Suporte Notebook De Imagem Da Tela Do Celular Lupa 3D Promoção",
 "link": "https://s.shopee.com.br/8poPIRQWAw",
 "categoria": "Informática",
@@ -170,15 +178,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlggy4sauyh168",
 "desconto": 45,
 "em": "2026-12-26T12:38:35"
-},
-{
-"titulo": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
-"link": "https://meli.la/2Fc4Yp8",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_922337-MLA117833547829_092026-O.webp",
-"desconto": 62,
-"em": "2026-12-26T12:06",
-"nova": true
 },
 {
 "titulo": "Jogo Soquete De Impacto Longo Sextavado 1/2 8-24mm 10 Peças",
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_856835-CBT119673183212_112026-V.webp",
 "desconto": "",
 "em": "2026-12-15T17:55:11"
-},
-{
-"titulo": "Lavadora De Alta Pressão Kärcher Prática Black 1500 Psi 1400w 300l/h Com Aplicador De Detergente E Lança Regulável",
-"link": "https://meli.la/2v2HjMW",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894333-MLA115546000124_082026-V.webp",
-"desconto": "",
-"em": "2026-12-15T17:35:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
