@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
+"link": "https://s.shopee.com.br/40j80kPo4E",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
+"desconto": 61,
+"em": "2026-12-26T15:39:21"
+},
+{
 "titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
 "link": "https://meli.la/1csZFfY",
 "categoria": "Fitness",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-mdhm964tzzl03d",
 "desconto": "",
 "em": "2026-12-15T15:00:12"
-},
-{
-"titulo": "Shorts Jeans Feminino Cordão Cintura Alta Levanta Bumbum",
-"link": "https://meli.la/2EjadJC",
-"categoria": "Moda e calçados",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_926089-MLB117273011854_102026-V-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum.webp",
-"desconto": "",
-"em": "2026-12-15T14:35:30"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
