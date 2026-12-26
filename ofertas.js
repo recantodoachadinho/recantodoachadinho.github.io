@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
+"link": "https://meli.la/2DiqFg6",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_808519-MLA99627343204_122025-O.webp",
+"desconto": 33,
+"em": "2026-12-26T08:36:40"
+},
+{
 "titulo": "Base Liquida Melu Ruby Rose RR872",
 "link": "https://s.shopee.com.br/qm5ySruAw",
 "categoria": "Cosméticos",
@@ -62,15 +70,6 @@ window.OFERTAS = [
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_773422-MLA123340687885_122026-O.webp",
 "desconto": 23,
-"em": "2026-12-25T17:06",
-"nova": true
-},
-{
-"titulo": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
-"link": "https://meli.la/2DiqFg6",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_808519-MLA99627343204_122025-O.webp",
-"desconto": 33,
 "em": "2026-12-25T17:06",
 "nova": true
 },
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-V.webp",
 "desconto": "",
 "em": "2026-12-14T17:30:12"
-},
-{
-"titulo": "Furadeira Parafusadeira bosch 48V Parafusadeira 2 baterias Furadeira de Impacto bosch Original 100%",
-"link": "https://s.shopee.com.br/1Li3WwA0Lt",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mv8ndqlqhcld4c",
-"desconto": "",
-"em": "2026-12-14T17:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
