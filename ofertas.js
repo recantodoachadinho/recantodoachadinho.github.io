@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cortina Rolo Blackout De Medida 1,70x1,40blecaute 0% Luz",
+"link": "https://meli.la/2Uhwx7d",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_934680-MLB85112490810_052025-O-cortina-rolo-blackout-de-medida-170x140blecaute-0-luz.webp",
+"desconto": 53,
+"em": "2026-12-26T20:48:15"
+},
+{
 "titulo": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
 "link": "https://meli.la/2Fc4Yp8",
 "categoria": "Celular",
@@ -2716,14 +2724,6 @@ window.OFERTAS = [
 "em": "2026-12-15T18:05:12"
 },
 {
-"titulo": "Refratômetro Digital Medidor Brix 0 A 32%",
-"link": "https://meli.la/2fw7SuR",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_856835-CBT119673183212_112026-V.webp",
-"desconto": "",
-"em": "2026-12-15T17:55:11"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2782,15 +2782,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1H8JQ1d",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Cortina Rolo Blackout De Medida 1,70x1,40blecaute 0% Luz",
-"link": "https://meli.la/2Uhwx7d",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_934680-MLB85112490810_052025-O-cortina-rolo-blackout-de-medida-170x140blecaute-0-luz.webp",
 "desconto": "",
 "em": "",
 "nova": true
