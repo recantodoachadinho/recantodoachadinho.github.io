@@ -1,5 +1,39 @@
 window.OFERTAS = [
 {
+"titulo": "Kit SOS Cachos Coco Profundo Shampoo e Condicionador Litrão Salon Line",
+"link": "https://s.shopee.com.br/AKdDME7fun",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-msbwmmolzx8m23",
+"desconto": 20,
+"em": "2026-12-26T11:06:27"
+},
+{
+"titulo": "Attracione Men perfume Masculino Com Feromônios Ativados 25 mL",
+"link": "https://meli.la/1XzYsK9",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_948198-MLA81769955450_012025-O.webp",
+"desconto": 69,
+"em": "2026-12-26T10:07",
+"nova": true
+},
+{
+"titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
+"link": "https://meli.la/2CAwWob",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_878492-MLB108664426620_032026-O-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
+"desconto": 30,
+"em": "2026-12-26T10:05",
+"nova": true
+},
+{
+"titulo": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Branco E Preto Base Antiderrapante Suporte Ergonômico Altura Regulável",
+"link": "https://meli.la/2RWNzX6",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_929109-MLA113249552236_072026-O.webp",
+"desconto": 36,
+"em": "2026-12-26T09:57:14"
+},
+{
 "titulo": "Perfume Sedutor Árabe Sabah 100ml Original Feminino",
 "link": "https://meli.la/2LZjD5n",
 "categoria": "Cosméticos",
@@ -663,15 +697,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-muw83ws92bk684",
 "desconto": 46,
 "em": "2026-12-24T10:23:17"
-},
-{
-"titulo": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Branco E Preto Base Antiderrapante Suporte Ergonômico Altura Regulável",
-"link": "https://meli.la/2RWNzX6",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_929109-MLA113249552236_072026-O.webp",
-"desconto": 36,
-"em": "2026-12-24T10:06",
-"nova": true
 },
 {
 "titulo": "Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso",
@@ -2715,22 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_699626-MLA112398705327_052026-AB.webp",
 "desconto": "",
 "em": "2026-12-14T18:55:12"
-},
-{
-"titulo": "Mini Power Bank 10000mAh para Viagens Recarga Sem Fio e Cabo iPhone e Tipo-C 2em1",
-"link": "https://s.shopee.com.br/2LaaouOHp3",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825b4-mq6qbwwggglo23",
-"desconto": "",
-"em": "2026-12-14T18:45:12"
-},
-{
-"titulo": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
-"link": "https://meli.la/1q8bu3c",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_829406-MLA116062248430_092026-V.webp",
-"desconto": "",
-"em": "2026-12-14T18:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
