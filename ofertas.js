@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cabo Turbo Baseus P/ iPhone Usb-c P/ Lightning 20w 2m",
+"link": "https://meli.la/33BmsMT",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_834692-MLA99568255010_122025-O.webp",
+"desconto": 32,
+"em": "2026-12-27T15:49:15"
+},
+{
 "titulo": "Energético Monster Ultra White Sem Açúcar 6 Latas 473ml Top",
 "link": "https://meli.la/2vCA4V2",
 "categoria": "Mercado",
@@ -600,15 +608,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
 "desconto": 27,
 "em": "2026-12-25T16:04:34"
-},
-{
-"titulo": "Cabo Turbo Baseus P/ iPhone Usb-c P/ Lightning 20w 2m",
-"link": "https://meli.la/33BmsMT",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_834692-MLA99568255010_122025-O.webp",
-"desconto": "",
-"em": "2026-12-25T15:10",
-"nova": true
 },
 {
 "titulo": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mmiyo9lcvjeof1",
 "desconto": "",
 "em": "2026-12-16T11:25:19"
-},
-{
-"titulo": "Webcam com Microfone Full HD 1080p Giratória 360° Ajuste de Ângulo Livre para PC Notebook e Home Office",
-"link": "https://s.shopee.com.br/4LLiWZRs65",
-"categoria": "Informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-82618-mk4ye2ybngudc3",
-"desconto": "",
-"em": "2026-12-16T11:15:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
