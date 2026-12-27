@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo Soquete De Impacto Longo Sextavado 1/2 8-24mm 10 Peças",
+"link": "https://meli.la/2NHFUNz",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_847628-MLB117325710223_092026-O-jogo-soquete-de-impacto-longo-sextavado-12-8-24mm-10-pecas.webp",
+"desconto": 20,
+"em": "2026-12-27T14:34:15"
+},
+{
 "titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
 "link": "https://s.shopee.com.br/5Av8OJ65Uk",
 "categoria": "Casa",
@@ -108,15 +116,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
 "desconto": 53,
 "em": "2026-12-27T11:36:35"
-},
-{
-"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
-"link": "https://meli.la/2iGts9B",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
-"desconto": 42,
-"em": "2026-12-27T11:07",
-"nova": true
 },
 {
 "titulo": "Impressora Multifuncional HP Smart Tank 584 - Preta",
@@ -363,15 +362,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlggy4sauyh168",
 "desconto": 45,
 "em": "2026-12-26T12:38:35"
-},
-{
-"titulo": "Jogo Soquete De Impacto Longo Sextavado 1/2 8-24mm 10 Peças",
-"link": "https://meli.la/2NHFUNz",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_847628-MLB117325710223_092026-O-jogo-soquete-de-impacto-longo-sextavado-12-8-24mm-10-pecas.webp",
-"desconto": 20,
-"em": "2026-12-26T12:05",
-"nova": true
 },
 {
 "titulo": "Kit Jogo De Ferramentas Completo C/ Soquetes E Chaves TBT12940K The Black Tools",
@@ -2741,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn0zqj0pxxh63",
 "desconto": "",
 "em": "2026-12-16T10:40:12"
-},
-{
-"titulo": "Café Aromatizado Cafe Torrado e Moido Café Italle Sabores Aroma 250g",
-"link": "https://s.shopee.com.br/8VBK3RoWWA",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-msk4rn9veubr65",
-"desconto": "",
-"em": "2026-12-16T10:35:47"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
