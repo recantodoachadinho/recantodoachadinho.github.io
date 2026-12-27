@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato",
+"link": "https://meli.la/1DBDTUv",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_820836-MLA118246315219_092026-O.webp",
+"desconto": 36,
+"em": "2026-12-27T08:48:18"
+},
+{
 "titulo": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 473ml - Hidratação 48h",
 "link": "https://meli.la/2E1kTyR",
 "categoria": "Cosméticos",
@@ -489,15 +497,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
 "desconto": 11,
 "em": "2026-12-25T15:07",
-"nova": true
-},
-{
-"titulo": "Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato",
-"link": "https://meli.la/1DBDTUv",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_820836-MLA118246315219_092026-O.webp",
-"desconto": 36,
-"em": "2026-12-25T15:06",
 "nova": true
 },
 {
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
 "desconto": "",
 "em": "2026-12-15T18:31:51"
-},
-{
-"titulo": "Impressora multifuncional cor Epson EcoTank L3250",
-"link": "https://meli.la/1EnnaA6",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_827740-MLA99943629541_112025-V.webp",
-"desconto": "",
-"em": "2026-12-15T18:15:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
