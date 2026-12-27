@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
+"link": "https://meli.la/2uvw13t",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_830350-MLB121134043115_112026-O-vestido-longo-feminino-de-manguinhas-multiuso-de-luxo.webp",
+"desconto": 34,
+"em": "2026-12-27T14:49:16"
+},
+{
 "titulo": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
 "link": "https://meli.la/1M8Bj1b",
 "categoria": "Casa",
@@ -205,15 +213,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_670612-MLB74162425659_012024-O.webp",
 "desconto": 24,
 "em": "2026-12-26T19:20:16"
-},
-{
-"titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
-"link": "https://meli.la/2uvw13t",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_830350-MLB121134043115_112026-O-vestido-longo-feminino-de-manguinhas-multiuso-de-luxo.webp",
-"desconto": 34,
-"em": "2026-12-26T19:07",
-"nova": true
 },
 {
 "titulo": "Bicicleta Ergométrica Spinning Profissional Fitness Academia Sport 120 Kgs Preto Premium Bike academia para Cardio e Musculação com base + brinde SQUEEZEBAR",
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mqdmtop5v2maa8",
 "desconto": "",
 "em": "2026-12-16T10:55:13"
-},
-{
-"titulo": "Camiseta Americana Canelada Ribana Algodão Justa Premium",
-"link": "https://meli.la/2g84fGK",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764765-MLB121938874517_112026-V-camiseta-americana-canelada-ribana-algodo-justa-premium.webp",
-"desconto": "",
-"em": "2026-12-16T10:45:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
