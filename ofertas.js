@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bold Barra de Proteina Trufa de Chocolate 14g Kit com 4 Unidades",
+"link": "https://s.shopee.com.br/50beZQypgr",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-ms4md7qhp8g7d6",
+"desconto": 60,
+"em": "2026-12-27T13:55:41"
+},
+{
 "titulo": "Gel Creme Hidratante Facial Antimanchas Toque Seco Vitamina C, Controla a Oleosidade e Uniformiza a Pele, Garnier, 85g",
 "link": "https://s.shopee.com.br/7fcT8ViVHn",
 "categoria": "Cosméticos",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnmiset3m495d",
 "desconto": "",
 "em": "2026-12-16T10:30:13"
-},
-{
-"titulo": "Cooktop 4 Bocas Atlas Agile Up Mesa Vidro Mega Chama Bivolt",
-"link": "https://meli.la/1KR7ZZC",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_662369-MLA99422748970_112025-V.webp",
-"desconto": "",
-"em": "2026-12-16T10:00:53"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
