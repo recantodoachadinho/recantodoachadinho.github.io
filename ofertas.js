@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "CURREN Relógios Masculinos Originais Marca De Luxo Cronógrafo Genuíno Código Apontadores Luminosos Negócios Casuais De Moda Em Aço Inoxidável Quartzo À Prova D'água 8402 XC",
+"link": "https://s.shopee.com.br/8fV0SZ6GvQ",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lwwn2zuykobnfc",
+"desconto": 54,
+"em": "2026-12-27T11:53:19"
+},
+{
 "titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amortecedores 4x4 Brinquedo Kizumba",
 "link": "https://meli.la/1yWJLe9",
 "categoria": "Kids",
@@ -354,15 +362,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_638840-MLA118579827896_102026-O.webp",
 "desconto": 44,
 "em": "2026-12-26T08:53:34"
-},
-{
-"titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira",
-"link": "https://meli.la/2YVAUx6",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_997365-MLB120021998021_102026-O-mala-de-viagem-10kg-promocao-rodas-360-miami-com-frasqueira.webp",
-"desconto": 38,
-"em": "2026-12-26T08:46",
-"nova": true
 },
 {
 "titulo": "Red Bull Energético, Sugar Free, Sem Açúcar, 250ml, 4 latas",
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_715127-MLA99993935381_112025-V.webp",
 "desconto": "",
 "em": "2026-12-15T20:45:15"
-},
-{
-"titulo": "Kit Mouse Gamer + Mouse Pad Led Kit Gamer LED Iluminado RGB Para Jogos 1200DPI",
-"link": "https://s.shopee.com.br/6q35CLJiFo",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-moy8ifkag4cg98",
-"desconto": "",
-"em": "2026-12-15T20:35:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
