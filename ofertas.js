@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
+"link": "https://meli.la/2iGts9B",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_654641-MLA105556742941_012026-O.webp",
+"desconto": 42,
+"em": "2026-12-27T11:07",
+"nova": true
+},
+{
+"titulo": "Impressora Multifuncional HP Smart Tank 584 - Preta",
+"link": "https://meli.la/2Awji8N",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_797897-MLA116198687211_082026-O.webp",
+"desconto": 41,
+"em": "2026-12-27T11:05",
+"nova": true
+},
+{
 "titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
 "link": "https://meli.la/1wLafP8",
 "categoria": "Fitness",
