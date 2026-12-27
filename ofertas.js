@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lavadora de Alta Pressão Kit Completo com Maleta e Bateria Recarregável para Carros e Uso Doméstico",
+"link": "https://s.shopee.com.br/9pgy9LJEyx",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82586-mrb9x5c4h6o4e7",
+"desconto": 53,
+"em": "2026-12-27T10:01:18"
+},
+{
 "titulo": "Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato",
 "link": "https://meli.la/1DBDTUv",
 "categoria": "Petshop",
@@ -385,15 +393,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_670795-MLA118280603132_102026-O.webp",
 "desconto": 42,
 "em": "2026-12-25T17:07",
-"nova": true
-},
-{
-"titulo": "Serra Tico-tico Philco Force 3000gpm 450w Ptt01",
-"link": "https://meli.la/2vozDpX",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_773422-MLA123340687885_122026-O.webp",
-"desconto": 23,
-"em": "2026-12-25T17:06",
 "nova": true
 },
 {
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_873573-MLA99453655932_112025-V.webp",
 "desconto": "",
 "em": "2026-12-15T19:00:12"
-},
-{
-"titulo": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
-"link": "https://s.shopee.com.br/8po6DqKz0A",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
-"desconto": "",
-"em": "2026-12-15T18:31:51"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
