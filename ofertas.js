@@ -1,5 +1,31 @@
 window.OFERTAS = [
 {
+"titulo": "Caixa de transporte Transportadora Pet do 1 ao 5 Cachorro e Gato",
+"link": "https://s.shopee.com.br/qm96A2aV6",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mstqcixcpjpg90",
+"desconto": 53,
+"em": "2026-12-27T18:09:31"
+},
+{
+"titulo": "Batom Avon Ultra Color Matte Fps30 3,6g",
+"link": "https://meli.la/1qnBz9q",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_707640-MLB122026541463_112026-O-batom-avon-ultra-color-matte-fps30-36g.webp",
+"desconto": 35,
+"em": "2026-12-27T18:07",
+"nova": true
+},
+{
+"titulo": "Pijama Masculino Hering Curto Verão Promoção Dia Dos Pais",
+"link": "https://meli.la/2HLjRjF",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
+"desconto": 28,
+"em": "2026-12-27T18:06",
+"nova": true
+},
+{
 "titulo": "Luva TOPSAND Activewear Unissex de Neoprene, para Academia e Treino Antiderrapante",
 "link": "https://meli.la/1qtW6s2",
 "categoria": "Fitness",
@@ -2723,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mpko6kc2obuq45",
 "desconto": "",
 "em": "2026-12-16T12:40:12"
-},
-{
-"titulo": "Escova Secadora Elétrica Alisadora de Cabelo Prancha Multiuso Ondula Alisa Seca 3 em 1 Alisador 220V",
-"link": "https://s.shopee.com.br/W8xvrdUWi",
-"categoria": "Cosméticos",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95d1z7h4s8y6e",
-"desconto": "",
-"em": "2026-12-16T12:30:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
