@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
+"link": "https://meli.la/2xGR4T6",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
+"desconto": 75,
+"em": "2026-12-27T16:45:14"
+},
+{
 "titulo": "Óculos de sol polarizados Ray-Ban Justin Classic Rb4165l Degradê",
 "link": "https://meli.la/2ZGGNgJ",
 "categoria": "Acessórios de moda",
@@ -182,15 +190,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_923263-MLA99474168604_112025-O.webp",
 "desconto": 45,
 "em": "2026-12-27T13:02:42"
-},
-{
-"titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
-"link": "https://meli.la/2xGR4T6",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
-"desconto": 75,
-"em": "2026-12-27T12:08",
-"nova": true
 },
 {
 "titulo": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_801758-MLB92130112595_092025-V-kit-10-pecas-infantil-menina-blusa-shorts-vero-estampado.webp",
 "desconto": "",
 "em": "2026-12-16T12:15:13"
-},
-{
-"titulo": "Macacão Feminino Longo com alça Elegante moda feminina tendência Veste do P ao G",
-"link": "https://s.shopee.com.br/9V3rFCV4KZ",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlwtvmhcwxza1b",
-"desconto": "",
-"em": "2026-12-16T12:10:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
