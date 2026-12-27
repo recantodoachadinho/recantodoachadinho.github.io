@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
+"link": "https://s.shopee.com.br/5Av8OJ65Uk",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
+"desconto": 47,
+"em": "2026-12-27T14:17:17"
+},
+{
 "titulo": "Bold Barra de Proteina Trufa de Chocolate 14g Kit com 4 Unidades",
 "link": "https://s.shopee.com.br/50beZQypgr",
 "categoria": "Fitness",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-msk4rn9veubr65",
 "desconto": "",
 "em": "2026-12-16T10:35:47"
-},
-{
-"titulo": "Bermuda Tactel Masculina Short Mauricinho Masculino Praia Verão Lisa Com Bolsos Short Tactel Masculino",
-"link": "https://s.shopee.com.br/9fNHRPjzKg",
-"categoria": "Roupas masculinas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnmiset3m495d",
-"desconto": "",
-"em": "2026-12-16T10:30:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
