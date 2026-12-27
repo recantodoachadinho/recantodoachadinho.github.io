@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amortecedores 4x4 Brinquedo Kizumba",
+"link": "https://meli.la/1yWJLe9",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
+"desconto": 53,
+"em": "2026-12-27T11:36:35"
+},
+{
 "titulo": "Lanterna Mais Forte Do Mundo Recarregável Tática Potente T9 - Apfer",
 "link": "https://meli.la/2iGts9B",
 "categoria": "Ferramentas",
@@ -830,15 +838,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
 "desconto": "",
 "em": "2026-12-24T14:06",
-"nova": true
-},
-{
-"titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amortecedores 4x4 Brinquedo Kizumba",
-"link": "https://meli.la/1yWJLe9",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
-"desconto": "",
-"em": "2026-12-24T14:05",
 "nova": true
 },
 {
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-moy8ifkag4cg98",
 "desconto": "",
 "em": "2026-12-15T20:35:12"
-},
-{
-"titulo": "JIOYE Smartwatch Relogio Chamada Bluetooth à Prova d'Água Fitness Esporte Relógio Smartwatch Redondo",
-"link": "https://s.shopee.com.br/1qeNcE1HPA",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrv0axfwypza99",
-"desconto": "",
-"em": "2026-12-15T20:15:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
