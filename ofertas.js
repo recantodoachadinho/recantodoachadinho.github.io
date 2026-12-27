@@ -1,5 +1,31 @@
 window.OFERTAS = [
 {
+"titulo": "Percarbonato com Sabão em Pó Ox Ativo Cheiroso",
+"link": "https://s.shopee.com.br/8VBaasrpEp",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mucemsqo70ub01",
+"desconto": 41,
+"em": "2026-12-27T16:09:15"
+},
+{
+"titulo": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
+"link": "https://meli.la/21VKrGH",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
+"desconto": 57,
+"em": "2026-12-27T16:06",
+"nova": true
+},
+{
+"titulo": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
+"link": "https://meli.la/1NDuTuR",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_939131-MLB121389215977_112026-O-suti-plus-size-base-cruzada-reforcado-up-cbojo-do-p-ao-56.webp",
+"desconto": 25,
+"em": "2026-12-27T16:05",
+"nova": true
+},
+{
 "titulo": "Cabo Turbo Baseus P/ iPhone Usb-c P/ Lightning 20w 2m",
 "link": "https://meli.la/33BmsMT",
 "categoria": "Celular",
@@ -588,7 +614,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1TvC2u8",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_674221-MLB96638767269_102025-O-halter-peso-1kg-bola-emborrachado-par-exercicio-em-casa-academia-ginastica-fisioterapia-crossfit-cor-preto.webp",
-"desconto": 12,
+"desconto": "",
 "em": "2026-12-25T16:06",
 "nova": true
 },
@@ -597,7 +623,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1nSLcCD",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_656802-MLB120452659754_112026-O-garrafa-portatil-pet-3-em-1-bebedouro-comedouro-saquinhos.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-25T16:05",
 "nova": true
 },
@@ -2714,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msf9ormjint054",
 "desconto": "",
 "em": "2026-12-16T11:40:12"
-},
-{
-"titulo": "Smartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”",
-"link": "https://s.shopee.com.br/6q365rEp8y",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mmiyo9lcvjeof1",
-"desconto": "",
-"em": "2026-12-16T11:25:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
