@@ -1,5 +1,32 @@
 window.OFERTAS = [
 {
+"titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
+"link": "https://meli.la/2xGR4T6",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
+"desconto": 75,
+"em": "2026-12-27T12:08",
+"nova": true
+},
+{
+"titulo": "Óculos de sol polarizados Ray-Ban Justin Classic Rb4165l Degradê",
+"link": "https://meli.la/2ZGGNgJ",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_776851-MLA99465166204_112025-O.webp",
+"desconto": 62,
+"em": "2026-12-27T12:06",
+"nova": true
+},
+{
+"titulo": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
+"link": "https://meli.la/1J3vUEL",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
+"desconto": 34,
+"em": "2026-12-27T12:06",
+"nova": true
+},
+{
 "titulo": "CURREN Relógios Masculinos Originais Marca De Luxo Cronógrafo Genuíno Código Apontadores Luminosos Negócios Casuais De Moda Em Aço Inoxidável Quartzo À Prova D'água 8402 XC",
 "link": "https://s.shopee.com.br/8fV0SZ6GvQ",
 "categoria": "Acessórios de moda",
