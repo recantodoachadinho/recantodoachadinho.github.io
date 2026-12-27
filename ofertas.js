@@ -1,5 +1,41 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 10 Massinhas Modelar + Moldes Brinde Coloridas Infantil",
+"link": "https://meli.la/1Goy8U2",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_951658-MLB112570132813_062026-O-kit-10-massinhas-modelar-moldes-brinde-coloridas-infantil.webp",
+"desconto": 30,
+"em": "2026-12-27T17:09",
+"nova": true
+},
+{
+"titulo": "Detergente Ypê Neutro 5 Litros",
+"link": "https://meli.la/1Cz8us7",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_941769-MLA99925691215_112025-O.webp",
+"desconto": 16,
+"em": "2026-12-27T17:08",
+"nova": true
+},
+{
+"titulo": "Óculos Sol Polarizado Masculino Pesca Esportivo Uv400 + Case",
+"link": "https://meli.la/2rGvytR",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_658939-MLB116060138676_092026-O-oculos-sol-polarizado-masculino-pesca-esportivo-uv400-case.webp",
+"desconto": 48,
+"em": "2026-12-27T17:06",
+"nova": true
+},
+{
+"titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
+"link": "https://meli.la/2WkCM8b",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-O.webp",
+"desconto": 27,
+"em": "2026-12-27T17:05",
+"nova": true
+},
+{
 "titulo": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
 "link": "https://meli.la/2tmpKAm",
 "categoria": "Roupas masculinas",
