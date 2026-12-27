@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Óculos de sol polarizados Ray-Ban Justin Classic Rb4165l Degradê",
+"link": "https://meli.la/2ZGGNgJ",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_776851-MLA99465166204_112025-O.webp",
+"desconto": 62,
+"em": "2026-12-27T16:37:13"
+},
+{
 "titulo": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
 "link": "https://meli.la/1c7ihh6",
 "categoria": "Informática",
@@ -182,15 +190,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
 "desconto": 75,
 "em": "2026-12-27T12:08",
-"nova": true
-},
-{
-"titulo": "Óculos de sol polarizados Ray-Ban Justin Classic Rb4165l Degradê",
-"link": "https://meli.la/2ZGGNgJ",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_776851-MLA99465166204_112025-O.webp",
-"desconto": 62,
-"em": "2026-12-27T12:06",
 "nova": true
 },
 {
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlwtvmhcwxza1b",
 "desconto": "",
 "em": "2026-12-16T12:10:12"
-},
-{
-"titulo": "kit 2,4,6,8 Nécessaire Transparente Plastico Grosso Espessura 0.15 Nécessaire Enfermagem Plástico Cristal",
-"link": "https://s.shopee.com.br/3qPUUY9pZo",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvkwf8u1ix2db",
-"desconto": "",
-"em": "2026-12-16T12:00:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
