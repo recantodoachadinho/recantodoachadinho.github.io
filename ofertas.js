@@ -5,8 +5,7 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_991488-MLA123127676377_122026-O.webp",
 "desconto": 44,
-"em": "2026-12-26T21:07",
-"nova": true
+"em": "2026-12-27T08:16:40"
 },
 {
 "titulo": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_827740-MLA99943629541_112025-V.webp",
 "desconto": "",
 "em": "2026-12-15T18:15:12"
-},
-{
-"titulo": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
-"link": "https://meli.la/1xXAnGJ",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_750767-MLA120880534596_112026-V.webp",
-"desconto": "",
-"em": "2026-12-15T18:05:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
