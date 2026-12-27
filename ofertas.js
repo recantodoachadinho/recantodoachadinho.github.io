@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Energético Monster Ultra White Sem Açúcar 6 Latas 473ml Top",
+"link": "https://meli.la/2vCA4V2",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_631420-MLA80064520176_102024-O.webp",
+"desconto": 19,
+"em": "2026-12-27T15:37:13"
+},
+{
 "titulo": "Desodorante Antitranspirante Aerossol sérum pró-ceramidas + ácido hialurônico, 2 em 1: antitranspirante e skincare Dove Original proteção de 72h com 1/4 de creme hidratante 250ml",
 "link": "https://meli.la/1xT8w34",
 "categoria": "Cosméticos",
@@ -453,15 +461,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
 "desconto": 48,
 "em": "2026-12-26T09:36:34"
-},
-{
-"titulo": "Energético Monster Ultra White Sem Açúcar 6 Latas 473ml Top",
-"link": "https://meli.la/2vCA4V2",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_631420-MLA80064520176_102024-O.webp",
-"desconto": 19,
-"em": "2026-12-26T09:06",
-"nova": true
 },
 {
 "titulo": "Filtro Bebedouro Gato New Pet Reposição 4 Unidades Filtragem 3 Camadas",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82618-mk4ye2ybngudc3",
 "desconto": "",
 "em": "2026-12-16T11:15:13"
-},
-{
-"titulo": "Varão Extensível Inox Cortina Pia de Cozinha, Cortina Box Banheiro, Cortina de Porta Retrátil",
-"link": "https://s.shopee.com.br/8KrqciNzl2",
-"categoria": "Casa",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-820lb-mr7om7a8kkck4e",
-"desconto": "",
-"em": "2026-12-16T11:05:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
