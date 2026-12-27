@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Emeet Pixy 4k 30Fps Ai Tracking Autofoco Dual Ptz Webcam 300° 1080P 60Fps Camera Para Pc Com Tripé Microfone Kit VideoConferencia",
+"link": "https://meli.la/33tSj7r",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_699626-MLA112398705327_052026-O.webp",
+"desconto": 39,
+"em": "2026-12-27T10:27:22"
+},
+{
 "titulo": "Lavadora de Alta Pressão Kit Completo com Maleta e Bateria Recarregável para Carros e Uso Doméstico",
 "link": "https://s.shopee.com.br/9pgy9LJEyx",
 "categoria": "Ferramentas",
@@ -2716,14 +2724,6 @@ window.OFERTAS = [
 "em": "2026-12-15T19:55:12"
 },
 {
-"titulo": "Pc Gamer Completo Setup Ninja Shadow Ii, Intel Core I5, 16gb Ram, Ssd 240gb, Placa De Vídeo 4gb, Monitor 19 , Kit Periféricos",
-"link": "https://meli.la/17KsiBf",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_873573-MLA99453655932_112025-V.webp",
-"desconto": "",
-"em": "2026-12-15T19:00:12"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2926,15 +2926,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2iWCVRE",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_763947-MLB114158579263_072026-O-jaqueta-yoga-fitness-feminina-ziper-manguito-academia.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Emeet Pixy 4k 30Fps Ai Tracking Autofoco Dual Ptz Webcam 300° 1080P 60Fps Camera Para Pc Com Tripé Microfone Kit VideoConferencia",
-"link": "https://meli.la/33tSj7r",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_699626-MLA112398705327_052026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
