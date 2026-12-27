@@ -1,5 +1,40 @@
 window.OFERTAS = [
 {
+"titulo": "SSD SATA III de alto desempenho 512 GB/480 GB/256 GB 2.5 \"unidade de estado sólido integrada",
+"link": "https://s.shopee.com.br/9pgyHUrAx6",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mjxvamxwp3446d",
+"desconto": 52,
+"em": "2026-12-27T13:46:51"
+},
+{
+"titulo": "Bt Transition - Paleta De Sombras Bruna Tavares 10 Cores",
+"link": "https://meli.la/1aG9FD5",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_767783-MLA81331853932_122024-O.webp",
+"desconto": 10,
+"em": "2026-12-27T13:07",
+"nova": true
+},
+{
+"titulo": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
+"link": "https://meli.la/1M8Bj1b",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890455-MLA105354548757_012026-O.webp",
+"desconto": 14,
+"em": "2026-12-27T13:06",
+"nova": true
+},
+{
+"titulo": "Corda de Pular Segmentada Crossover Freestyle Ajustável Fidje",
+"link": "https://meli.la/26HfC8E",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931835-MLA116582255427_082026-O.webp",
+"desconto": 17,
+"em": "2026-12-27T13:06",
+"nova": true
+},
+{
 "titulo": "Cafeteira elétrica Electrolux inox filtro permanente removivel corta pingos capacidade 600ml 15 xicaras função manter aquecido sistema ECM10",
 "link": "https://meli.la/1uEmv4d",
 "categoria": "Casa",
@@ -2714,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4n-m77812nhwln6b1",
 "desconto": "",
 "em": "2026-12-16T09:45:13"
-},
-{
-"titulo": "Organizador Bolsas Acrílico Transparente Multiuso 3 Divisórias",
-"link": "https://s.shopee.com.br/6L6ksUfhpX",
-"categoria": "Casa e cozinha",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mraarnmbun7r2d",
-"desconto": "",
-"em": "2026-12-16T09:20:30"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
