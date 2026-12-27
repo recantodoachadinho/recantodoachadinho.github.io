@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
+"link": "https://meli.la/1M8Bj1b",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_890455-MLA105354548757_012026-O.webp",
+"desconto": 14,
+"em": "2026-12-27T14:40:15"
+},
+{
 "titulo": "Jogo Soquete De Impacto Longo Sextavado 1/2 8-24mm 10 Peças",
 "link": "https://meli.la/2NHFUNz",
 "categoria": "Ferramentas",
@@ -46,15 +54,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_767783-MLA81331853932_122024-O.webp",
 "desconto": 10,
 "em": "2026-12-27T13:07",
-"nova": true
-},
-{
-"titulo": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
-"link": "https://meli.la/1M8Bj1b",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_890455-MLA105354548757_012026-O.webp",
-"desconto": 14,
-"em": "2026-12-27T13:06",
 "nova": true
 },
 {
@@ -2723,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764765-MLB121938874517_112026-V-camiseta-americana-canelada-ribana-algodo-justa-premium.webp",
 "desconto": "",
 "em": "2026-12-16T10:45:12"
-},
-{
-"titulo": "60 Unidades Tapete Higiênico Ultra Pad KIT 60 un 80x60cm Lavanda Cães Tapete Higienico - Cachorro",
-"link": "https://s.shopee.com.br/2Vu6u9QY9p",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn0zqj0pxxh63",
-"desconto": "",
-"em": "2026-12-16T10:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
