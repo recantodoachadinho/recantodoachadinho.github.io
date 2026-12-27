@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
+"link": "https://meli.la/2tmpKAm",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_721350-MLB83171713101_032025-O-kit-4-cuecas-boxer-lupo-algodo-confortavel-box-original.webp",
+"desconto": 74,
+"em": "2026-12-27T16:56:15"
+},
+{
 "titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
 "link": "https://meli.la/2xGR4T6",
 "categoria": "Kids",
@@ -640,15 +648,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
 "desconto": 27,
 "em": "2026-12-25T16:04:34"
-},
-{
-"titulo": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
-"link": "https://meli.la/2tmpKAm",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_721350-MLB83171713101_032025-O-kit-4-cuecas-boxer-lupo-algodo-confortavel-box-original.webp",
-"desconto": "",
-"em": "2026-12-25T15:09",
-"nova": true
 },
 {
 "titulo": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume e Definição, Não Empelota, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
@@ -2705,14 +2704,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8p4ye7cq5qp9c",
 "desconto": "",
 "em": "2026-12-16T12:25:12"
-},
-{
-"titulo": "Kit 10 Peças Infantil Menina Blusa Shorts Verão Estampado",
-"link": "https://meli.la/1FwtHpW",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_801758-MLB92130112595_092025-V-kit-10-pecas-infantil-menina-blusa-shorts-vero-estampado.webp",
-"desconto": "",
-"em": "2026-12-16T12:15:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
