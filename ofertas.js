@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Gel Creme Hidratante Facial Antimanchas Toque Seco Vitamina C, Controla a Oleosidade e Uniformiza a Pele, Garnier, 85g",
+"link": "https://s.shopee.com.br/7fcT8ViVHn",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mpmmalx2jda990",
+"desconto": 18,
+"em": "2026-12-27T13:50:28"
+},
+{
 "titulo": "SSD SATA III de alto desempenho 512 GB/480 GB/256 GB 2.5 \"unidade de estado sólido integrada",
 "link": "https://s.shopee.com.br/9pgyHUrAx6",
 "categoria": "Informática",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_662369-MLA99422748970_112025-V.webp",
 "desconto": "",
 "em": "2026-12-16T10:00:53"
-},
-{
-"titulo": "Cabo USB C para USB C Turbo P A71 Note 10 Note 20 A70 A80 S10 S20 Cabo Super Rápido Tipo C para Tipo C",
-"link": "https://s.shopee.com.br/8AYTeoGW7R",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4n-m77812nhwln6b1",
-"desconto": "",
-"em": "2026-12-16T09:45:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
