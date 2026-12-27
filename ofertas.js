@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
+"link": "https://meli.la/1wLafP8",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-O.webp",
+"desconto": 53,
+"em": "2026-12-27T10:47:47"
+},
+{
 "titulo": "Emeet Pixy 4k 30Fps Ai Tracking Autofoco Dual Ptz Webcam 300° 1080P 60Fps Camera Para Pc Com Tripé Microfone Kit VideoConferencia",
 "link": "https://meli.la/33tSj7r",
 "categoria": "Informática",
@@ -657,15 +665,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mth1gbs535kw17",
 "desconto": 52,
 "em": "2026-12-24T18:06:08"
-},
-{
-"titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
-"link": "https://meli.la/1wLafP8",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-O.webp",
-"desconto": "",
-"em": "2026-12-24T18:05",
-"nova": true
 },
 {
 "titulo": "Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab",
@@ -2714,14 +2713,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrv0axfwypza99",
 "desconto": "",
 "em": "2026-12-15T20:15:12"
-},
-{
-"titulo": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
-"link": "https://meli.la/2PaPigD",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_993199-MLA99451678190_112025-V.webp",
-"desconto": "",
-"em": "2026-12-15T19:55:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
