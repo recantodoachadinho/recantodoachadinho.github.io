@@ -1,5 +1,6 @@
 // Catálogo da bio. O mais novo fica em cima. Campos: nome, categoria, descricao (1 linha), palavra (a do vídeo), link (afiliado), imagem (em img/), data (aaaa-mm-dd).
 window.PRODUTOS = [
+  {nome: "Kit 2 arranhadores adesivos para gato", categoria: "Petshop", descricao: "Carpete que cola no sofá e na parede, sem furar; 2 peças de 50 x 30 cm, em seis cores.", palavra: "ARRANHADOR", link: "https://meli.la/31bsyqb", imagem: "img/arranhador-gato.jpg", data: "2026-12-27"},
   {nome: "Organizador de pia em alumínio", categoria: "Cozinha", descricao: "Guarda a esponja, a palha de aço e o sabonete, com barra para o paninho; 23 x 11 x 9 cm.", palavra: "PIA", link: "https://s.shopee.com.br/4B2V7RoIzH", imagem: "img/organizador-pia.jpg", data: "2026-12-26"},
   {nome: "Tábua de corte dupla face com ralador", categoria: "Cozinha", descricao: "Lado de inox para carne crua, lado de plástico para verduras, com ralador de alho e afiador.", palavra: "TÁBUA", link: "https://meli.la/1ktJ2or", imagem: "img/tabua-corte.jpg", data: "2026-12-25"},
   {nome: "Pulverizador de espuma de 2 litros", categoria: "Ferramentas", descricao: "Manual, sem fio e sem bateria; cobre o carro de espuma e tem bico para regar plantas.", palavra: "ESPUMA", link: "https://meli.la/1jzKCAq", imagem: "img/pulverizador-espuma.jpg", data: "2026-12-25"},
