@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
+"link": "https://meli.la/1c7ihh6",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_637631-MLA100084669157_122025-O.webp",
+"desconto": 12,
+"em": "2026-12-27T16:27:16"
+},
+{
 "titulo": "Percarbonato com Sabão em Pó Ox Ativo Cheiroso",
 "link": "https://s.shopee.com.br/8VBaasrpEp",
 "categoria": "Mercado",
@@ -634,15 +642,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_998675-MLB72098223701_102023-O-4-travesseiros-antialergico-impermeavel-50x70-super-macio.webp",
 "desconto": 27,
 "em": "2026-12-25T16:04:34"
-},
-{
-"titulo": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
-"link": "https://meli.la/1c7ihh6",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_637631-MLA100084669157_122025-O.webp",
-"desconto": "",
-"em": "2026-12-25T15:09",
-"nova": true
 },
 {
 "titulo": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvkwf8u1ix2db",
 "desconto": "",
 "em": "2026-12-16T12:00:13"
-},
-{
-"titulo": "Parafusadeira furadeira elétrica 1200W furadeira de impacto martelete rompedor bosch 220V/127V Original",
-"link": "https://s.shopee.com.br/7pvYplRsGD",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msf9ormjint054",
-"desconto": "",
-"em": "2026-12-16T11:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
