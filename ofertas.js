@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cafeteira elétrica Electrolux inox filtro permanente removivel corta pingos capacidade 600ml 15 xicaras função manter aquecido sistema ECM10",
+"link": "https://meli.la/1uEmv4d",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_923263-MLA99474168604_112025-O.webp",
+"desconto": 45,
+"em": "2026-12-27T13:02:42"
+},
+{
 "titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
 "link": "https://meli.la/2xGR4T6",
 "categoria": "Kids",
@@ -107,15 +115,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
 "desconto": 33,
 "em": "2026-12-26T21:06",
-"nova": true
-},
-{
-"titulo": "Cafeteira elétrica Electrolux inox filtro permanente removivel corta pingos capacidade 600ml 15 xicaras função manter aquecido sistema ECM10",
-"link": "https://meli.la/1uEmv4d",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_923263-MLA99474168604_112025-O.webp",
-"desconto": 45,
-"em": "2026-12-26T21:05",
 "nova": true
 },
 {
@@ -453,15 +452,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-mc48e8dbrsmm93",
 "desconto": 64,
 "em": "2026-12-25T18:28:38"
-},
-{
-"titulo": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
-"link": "https://meli.la/2C5YGCT",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_670795-MLA118280603132_102026-O.webp",
-"desconto": 42,
-"em": "2026-12-25T17:07",
-"nova": true
 },
 {
 "titulo": "PAR Caneleira de Peso Tornozeleira Musculaçao Ginastica Exercicios Treino Profissional Academia",
@@ -2732,14 +2722,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mraarnmbun7r2d",
 "desconto": "",
 "em": "2026-12-16T09:20:30"
-},
-{
-"titulo": "Fone Ouvido Akg K414p Retorno Profissional Mini Headphone",
-"link": "https://meli.la/1957AXc",
-"categoria": "Eletrônicos e informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_715127-MLA99993935381_112025-V.webp",
-"desconto": "",
-"em": "2026-12-15T20:45:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
