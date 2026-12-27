@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Luva TOPSAND Activewear Unissex de Neoprene, para Academia e Treino Antiderrapante",
+"link": "https://meli.la/1qtW6s2",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
+"desconto": 11,
+"em": "2026-12-27T17:40:37"
+},
+{
 "titulo": "Kit 10 Massinhas Modelar + Moldes Brinde Coloridas Infantil",
 "link": "https://meli.la/1Goy8U2",
 "categoria": "Kids",
@@ -692,15 +700,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_986725-MLA112454845899_052026-O.webp",
 "desconto": "",
 "em": "2026-12-25T15:08",
-"nova": true
-},
-{
-"titulo": "Luva TOPSAND Activewear Unissex de Neoprene, para Academia e Treino Antiderrapante",
-"link": "https://meli.la/1qtW6s2",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
-"desconto": "",
-"em": "2026-12-25T15:07",
 "nova": true
 },
 {
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95d1z7h4s8y6e",
 "desconto": "",
 "em": "2026-12-16T12:30:15"
-},
-{
-"titulo": "Kit 10 ou 24 Cuecas Boxer Masculina de Microfibra Cueca MEN de Microfibra Confortável Cueca Box",
-"link": "https://s.shopee.com.br/6AnPHLNchh",
-"categoria": "Roupas masculinas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8p4ye7cq5qp9c",
-"desconto": "",
-"em": "2026-12-16T12:25:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
