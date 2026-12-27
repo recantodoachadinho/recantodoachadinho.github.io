@@ -1,5 +1,49 @@
 window.OFERTAS = [
 {
+"titulo": "Desodorante Antitranspirante Aerossol sérum pró-ceramidas + ácido hialurônico, 2 em 1: antitranspirante e skincare Dove Original proteção de 72h com 1/4 de creme hidratante 250ml",
+"link": "https://meli.la/1xT8w34",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
+"desconto": 29,
+"em": "2026-12-27T15:12:15"
+},
+{
+"titulo": "Esmerilhadeira Bosch 4,5\" 220V 710W GWS 700 06013A30E0",
+"link": "https://meli.la/2h9ULBW",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_670719-MLA99986706915_112025-O.webp",
+"desconto": 25,
+"em": "2026-12-27T15:07",
+"nova": true
+},
+{
+"titulo": "Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Com Base e Garra Cor Preto",
+"link": "https://meli.la/1GHmGqF",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_612538-MLA95682157074_102025-O.webp",
+"desconto": 28,
+"em": "2026-12-27T15:06",
+"nova": true
+},
+{
+"titulo": "Soprador Térmico Vonder STV150N 1500W 500C 4 Bocais",
+"link": "https://meli.la/1QVMo97",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_781269-MLA120806615076_112026-O.webp",
+"desconto": 32,
+"em": "2026-12-27T15:06",
+"nova": true
+},
+{
+"titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
+"link": "https://meli.la/1LxTx5r",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831652-MLA119453464213_102026-O.webp",
+"desconto": 33,
+"em": "2026-12-27T15:05",
+"nova": true
+},
+{
 "titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
 "link": "https://meli.la/2uvw13t",
 "categoria": "Roupas femininas",
@@ -563,7 +607,7 @@ window.OFERTAS = [
 "link": "https://meli.la/33BmsMT",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_834692-MLA99568255010_122025-O.webp",
-"desconto": 32,
+"desconto": "",
 "em": "2026-12-25T15:10",
 "nova": true
 },
@@ -572,7 +616,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1c7ihh6",
 "categoria": "Informática",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_637631-MLA100084669157_122025-O.webp",
-"desconto": 12,
+"desconto": "",
 "em": "2026-12-25T15:09",
 "nova": true
 },
@@ -581,7 +625,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2tmpKAm",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_721350-MLB83171713101_032025-O-kit-4-cuecas-boxer-lupo-algodo-confortavel-box-original.webp",
-"desconto": 74,
+"desconto": "",
 "em": "2026-12-25T15:09",
 "nova": true
 },
@@ -590,7 +634,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2MWj7pR",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_986725-MLA112454845899_052026-O.webp",
-"desconto": 39,
+"desconto": "",
 "em": "2026-12-25T15:08",
 "nova": true
 },
@@ -599,7 +643,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1qtW6s2",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
-"desconto": 11,
+"desconto": "",
 "em": "2026-12-25T15:07",
 "nova": true
 },
@@ -1104,15 +1148,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/fd3b8270a757b19ab4e21306fc73eff4",
 "desconto": 59,
 "em": "2026-12-23T17:13:18"
-},
-{
-"titulo": "Desodorante Antitranspirante Aerossol sérum pró-ceramidas + ácido hialurônico, 2 em 1: antitranspirante e skincare Dove Original proteção de 72h com 1/4 de creme hidratante 250ml",
-"link": "https://meli.la/1xT8w34",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
-"desconto": "",
-"em": "2026-12-23T17:06",
-"nova": true
 },
 {
 "titulo": "Refil Remendo Macarrão para Pneus 20, 30, 40 ou 50 Unidades Reparo para Carro, Moto e Bicicleta",
@@ -2705,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134201-820lb-mr7om7a8kkck4e",
 "desconto": "",
 "em": "2026-12-16T11:05:13"
-},
-{
-"titulo": "Achocolatado Pirakids Piracanjuba 200ml | Bebida Láctea Sabor Chocolate Pronta para Beber Lancheira",
-"link": "https://s.shopee.com.br/6AnPHBA8He",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mqdmtop5v2maa8",
-"desconto": "",
-"em": "2026-12-16T10:55:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
