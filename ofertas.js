@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Power Bank 20000mah Carga Rápida 22.5w Para iPhone E Samsung, Com Cabos Embutidos E Display Preto/branco",
+"link": "https://meli.la/2YAKqVW",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_777263-MLA119727893867_102026-O.webp",
+"desconto": 67,
+"em": "2026-12-28T17:59:16"
+},
+{
 "titulo": "Detergente Ypê Neutro 5 Litros",
 "link": "https://meli.la/1Cz8us7",
 "categoria": "Mercado",
@@ -39,15 +47,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_797897-MLA116198687211_082026-O.webp",
 "desconto": 41,
 "em": "2026-12-28T16:02:24"
-},
-{
-"titulo": "Fone Ouvido Bluetooth 5.4 Sem Fio Portatil Estojo De Carregamento Anti Ruido Resistente a agua Compatível Com Ios Samsung Galaxy Android Tws Wireless Air Premium Microfone Touch Marca Pro Phone See",
-"link": "https://meli.la/1q9iHnc",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_892027-MLA123780552109_122026-O.webp",
-"desconto": 40,
-"em": "2026-12-28T15:19",
-"nova": true
 },
 {
 "titulo": "Secador De Cabelos Taiff Black Íon 2000w Cor Preto",
@@ -3022,14 +3021,6 @@ window.OFERTAS = [
 "em": "2026-12-16T14:55:13"
 },
 {
-"titulo": "H'maston Carregador Veicular Turbo 87.5W Duas Entrada USB-C USB-A Carregamento Super rápido Promoção",
-"link": "https://s.shopee.com.br/1CmDyF4iU",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtu8ahdbfpxe40",
-"desconto": "",
-"em": "2026-12-16T14:45:15"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3124,15 +3115,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1Px9uQW",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_762568-MLB109273172352_042026-O-kit-cobre-leito-colcha-cama-queen-240x260-dupla-face-jogo.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Power Bank 20000mah Carga Rápida 22.5w Para iPhone E Samsung, Com Cabos Embutidos E Display Preto/branco",
-"link": "https://meli.la/2YAKqVW",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_777263-MLA119727893867_102026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
