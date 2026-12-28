@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Masculino Colar e Pulseira Aço Inox 316L - Corrente Prata com Pingente Cruz Ouro",
+"link": "https://s.shopee.com.br/1LiRFrS3SR",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8byxnk9p3bl36",
+"desconto": 60,
+"em": "2026-12-28T08:41:14"
+},
+{
 "titulo": "Soprador Térmico Vonder STV150N 1500W 500C 4 Bocais",
 "link": "https://meli.la/1QVMo97",
 "categoria": "Ferramentas",
@@ -2741,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu8-mmkotx3fd3wj3a",
 "desconto": "",
 "em": "2026-12-16T12:50:14"
-},
-{
-"titulo": "Aço Inoxidável Fonte para Gatos com Filtro 3.2L Dispensador de água para Cães Bebedouro Gato Automático Super Silencioso",
-"link": "https://s.shopee.com.br/A007pxg0If",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-m59rwtb0098g4e",
-"desconto": "",
-"em": "2026-12-16T12:45:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
