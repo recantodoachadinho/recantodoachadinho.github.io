@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Impressora Multifuncional HP Smart Tank 584 - Preta",
+"link": "https://meli.la/2Awji8N",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_797897-MLA116198687211_082026-O.webp",
+"desconto": 41,
+"em": "2026-12-28T16:02:24"
+},
+{
 "titulo": "Fone Ouvido Bluetooth 5.4 Sem Fio Portatil Estojo De Carregamento Anti Ruido Resistente a agua Compatível Com Ios Samsung Galaxy Android Tws Wireless Air Premium Microfone Touch Marca Pro Phone See",
 "link": "https://meli.la/1q9iHnc",
 "categoria": "Celular",
@@ -747,15 +755,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_725150-MLA112600319145_062026-O.webp",
 "desconto": 53,
 "em": "2026-12-27T11:36:35"
-},
-{
-"titulo": "Impressora Multifuncional HP Smart Tank 584 - Preta",
-"link": "https://meli.la/2Awji8N",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_797897-MLA116198687211_082026-O.webp",
-"desconto": 41,
-"em": "2026-12-27T11:05",
-"nova": true
 },
 {
 "titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
@@ -3038,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mslbe8985xc5f9",
 "desconto": "",
 "em": "2026-12-16T14:20:13"
-},
-{
-"titulo": "Tenis Calçado Infantil de Menina Branco Listra Rosa Escolar Confortável tênis infantil menina tênis infantil tênis bebê",
-"link": "https://s.shopee.com.br/3qPTBwvLJN",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-821ga-mgicgpnogb2jbc",
-"desconto": "",
-"em": "2026-12-16T14:15:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
