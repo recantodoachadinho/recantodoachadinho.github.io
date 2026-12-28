@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 8 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/h6u6ukdq",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/potes-hermeticos-electrolux-de-plastico-cinza-retangular-com-8-unidades/electrolux/310119309/6f71f235771f61c96e4bcf6d5931c602.jpg",
+"desconto": 33,
+"em": "2026-12-28T20:37:42"
+},
+{
 "titulo": "Arranhador E Protetor De Sofá Carpete Adesivo Gatos 200x50cm Cor Cinza Amour Pet",
 "link": "https://meli.la/1q4KemF",
 "categoria": "Petshop",
@@ -333,15 +341,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/kit-furadeira-parafusadeira-bosch-gsb-450-re-broca-bits-110v/casaferramentas/gsb450-127-xline33pc/16fc0c4d688fa4b2055015a1c6cf5391.jpeg",
 "desconto": 15,
 "em": "2026-12-28T12:25",
-"nova": true
-},
-{
-"titulo": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 8 Unidades",
-"link": "https://magazineluiza.onelink.me/589508454/h6u6ukdq",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/potes-hermeticos-electrolux-de-plastico-cinza-retangular-com-8-unidades/electrolux/310119309/6f71f235771f61c96e4bcf6d5931c602.jpg",
-"desconto": 33,
-"em": "2026-12-28T12:24",
 "nova": true
 },
 {
@@ -3038,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moo6pdxqwydc9d",
 "desconto": "",
 "em": "2026-12-17T08:35:32"
-},
-{
-"titulo": "Kit Cozinha Infantil Comidinhas Frutas Legumes de Cortar Cestinha Bolo Brinquedo Educativo Cozinha",
-"link": "https://s.shopee.com.br/3LTEEKYhgs",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9m7kfkxgxv8c",
-"desconto": "",
-"em": "2026-12-16T16:07:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
