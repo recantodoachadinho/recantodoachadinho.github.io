@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Detergente Ypê Neutro 5 Litros",
+"link": "https://meli.la/1Cz8us7",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_941769-MLA99925691215_112025-O.webp",
+"desconto": 16,
+"em": "2026-12-28T17:52:15"
+},
+{
 "titulo": "Cama Caminha Pet Para Cachorro E Gato Com Fundo Impermeável - VL Enxovais",
 "link": "https://magazineluiza.onelink.me/589508454/p86gjb92",
 "categoria": "Petshop",
@@ -563,15 +571,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_951658-MLB112570132813_062026-O-kit-10-massinhas-modelar-moldes-brinde-coloridas-infantil.webp",
 "desconto": 30,
 "em": "2026-12-27T17:09",
-"nova": true
-},
-{
-"titulo": "Detergente Ypê Neutro 5 Litros",
-"link": "https://meli.la/1Cz8us7",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_941769-MLA99925691215_112025-O.webp",
-"desconto": 16,
-"em": "2026-12-27T17:08",
 "nova": true
 },
 {
@@ -3029,14 +3028,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtu8ahdbfpxe40",
 "desconto": "",
 "em": "2026-12-16T14:45:15"
-},
-{
-"titulo": "Kit com 6 Energético Zero Açúcar Monster 473ml",
-"link": "https://s.shopee.com.br/70MWNR5dPO",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261l-ml4wiiro9t6ybc",
-"desconto": "",
-"em": "2026-12-16T14:40:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
