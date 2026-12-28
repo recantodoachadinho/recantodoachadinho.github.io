@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02",
+"link": "https://s.shopee.com.br/30qfL7y737",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf1f34sgcnwkd3",
+"desconto": 65,
+"em": "2026-12-28T18:42:21"
+},
+{
 "titulo": "Porta Leite em Pó 3 Compartimentos Dosador Portátil",
 "link": "https://s.shopee.com.br/2LayiAYG7f",
 "categoria": "Mercado",
@@ -3047,14 +3055,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_624385-MLA112570760021_062026-V.webp",
 "desconto": "",
 "em": "2026-12-16T15:15:24"
-},
-{
-"titulo": "Ração para Cachorro Cães Adultos Salt Pet 15kg Sabor Carne e Frango Saborosa Premium cães",
-"link": "https://s.shopee.com.br/7VIn5WMMjs",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msy9abrehvk73b",
-"desconto": "",
-"em": "2026-12-16T15:05:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
