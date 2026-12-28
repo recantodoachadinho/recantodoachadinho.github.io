@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+"link": "https://s.shopee.com.br/2Laya1Qvd1",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+"desconto": 66,
+"em": "2026-12-28T13:15:19"
+},
+{
 "titulo": "Areia Biodegradável Para Gatos 4Kg 8Kg 12Kg 100% Natural Milho e Mandioca Grão Fino",
 "link": "https://s.shopee.com.br/4fyuQRgYN5",
 "categoria": "Petshop",
@@ -463,15 +471,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_612538-MLA95682157074_102025-O.webp",
 "desconto": 28,
 "em": "2026-12-27T15:06",
-"nova": true
-},
-{
-"titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
-"link": "https://meli.la/1LxTx5r",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_831652-MLA119453464213_102026-O.webp",
-"desconto": 33,
-"em": "2026-12-27T15:05",
 "nova": true
 },
 {
@@ -2912,14 +2911,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu2ww01vkvlvde",
 "desconto": "",
 "em": "2026-12-16T13:50:12"
-},
-{
-"titulo": "Saia Envelope Feminina Saia Transpassada Saia Envelope Longa Saia feminina Longa Saia Feminino",
-"link": "https://s.shopee.com.br/6L6pTOKJD6",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mo7dhh4ony1050",
-"desconto": "",
-"em": "2026-12-16T13:45:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
