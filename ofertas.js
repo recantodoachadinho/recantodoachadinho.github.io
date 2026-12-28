@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Kettlebell Macio 4kg Musculação Feminino Rosa Joyfox Adequados Para Treino De Força Quebra-Cabeça Borracha Anti-Impacto Protege O Piso",
+"link": "https://meli.la/1q6Er2j",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_864829-MLA116795050231_082026-O.webp",
+"desconto": 52,
+"em": "2026-12-28T07:09",
+"nova": true
+},
+{
 "titulo": "Caixa de transporte Transportadora Pet do 1 ao 5 Cachorro e Gato",
 "link": "https://s.shopee.com.br/qm96A2aV6",
 "categoria": "Petshop",
