@@ -1,5 +1,85 @@
 window.OFERTAS = [
 {
+"titulo": "Areia Biodegradável Para Gatos 4Kg 8Kg 12Kg 100% Natural Milho e Mandioca Grão Fino",
+"link": "https://s.shopee.com.br/4fyuQRgYN5",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mpjjc3xhqole90",
+"desconto": 62,
+"em": "2026-12-28T12:38:42"
+},
+{
+"titulo": "Serra Tico-Tico Philco Force PTT01 450W 3000GPM",
+"link": "https://magazineluiza.onelink.me/589508454/cossb29o",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/serra-tico-tico-philco-force-ptt01-450w-3000gpm/philcooficial/2179/e830cbce23aef1d548d07ac30bf8bea7.jpeg",
+"desconto": 18,
+"em": "2026-12-28T12:25",
+"nova": true
+},
+{
+"titulo": "Kit Furadeira Parafusadeira Bosch Gsb 450 Re Broca Bits 110v",
+"link": "https://magazineluiza.onelink.me/589508454/olf4qrb4",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-furadeira-parafusadeira-bosch-gsb-450-re-broca-bits-110v/casaferramentas/gsb450-127-xline33pc/16fc0c4d688fa4b2055015a1c6cf5391.jpeg",
+"desconto": 15,
+"em": "2026-12-28T12:25",
+"nova": true
+},
+{
+"titulo": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 8 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/h6u6ukdq",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/potes-hermeticos-electrolux-de-plastico-cinza-retangular-com-8-unidades/electrolux/310119309/6f71f235771f61c96e4bcf6d5931c602.jpg",
+"desconto": 33,
+"em": "2026-12-28T12:24",
+"nova": true
+},
+{
+"titulo": "Ventilador Mondial Super Power VSP-30-B 30cm 6 Pas 3 Velocidades 60W",
+"link": "https://magazineluiza.onelink.me/589508454/yomq906f",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/ventilador-mondial-super-power-vsp-30-b-30cm-6-pas-3-velocidades-60w/magazineluiza/231203700/30f2131122c301ac27f1c6d5b9e0ac75.jpg",
+"desconto": 31,
+"em": "2026-12-28T12:24",
+"nova": true
+},
+{
+"titulo": "Mala de Bordo Viagem Pequena ABS - (55 x 35 x 22cm) C/ 4 Rodinhas 360º - (Regulamentação ANAC) Prata - EAGLE",
+"link": "https://magazineluiza.onelink.me/589508454/vk6cs1df",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/mala-de-bordo-viagem-pequena-abs-55-x-35-x-22cm-c-4-rodinhas-360o-regulamentacao-anac-prata-eagle/eaglebags/as52pt20b/5af1da44f4f3af1cf375dd5122babfa6.jpeg",
+"desconto": 70,
+"em": "2026-12-28T12:23",
+"nova": true
+},
+{
+"titulo": "Cozinha Infantil Completa Com Luz E Som Acessórios Sai Água Rosa",
+"link": "https://meli.la/2CXFSyo",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLA108936306687_032026-O.webp",
+"desconto": 49,
+"em": "2026-12-28T12:22",
+"nova": true
+},
+{
+"titulo": "100% Whey Protein Concentrado Max Titanium 900g - Baunilha",
+"link": "https://magazineluiza.onelink.me/589508454/ieael1ht",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/100-whey-protein-concentrado-max-titanium-900g-baunilha/magazineluiza/230921000/dda4d7d4efc5b67efb2e0aaac6d837ad.jpg",
+"desconto": 37,
+"em": "2026-12-28T12:22",
+"nova": true
+},
+{
+"titulo": "Chinelo Slide Infantil Masculino Molekinho 2417.100 - Chumbo - 27/28",
+"link": "https://magazineluiza.onelink.me/589508454/as1lo298",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/chinelo-slide-infantil-masculino-molekinho-2417-100-chumbo-27-28/sarahcalcados/207675/9dc57357a01bfaf9ca27c321632eba83.jpeg",
+"desconto": 43,
+"em": "2026-12-28T12:21",
+"nova": true
+},
+{
 "titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
 "link": "https://magazineluiza.onelink.me/589508454/47t81aiv",
 "categoria": "Petshop",
@@ -2840,14 +2920,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mo7dhh4ony1050",
 "desconto": "",
 "em": "2026-12-16T13:45:13"
-},
-{
-"titulo": "Kit 3 Coolers Rgb Hayom, 120mm, Controladora, Preto, Fc1308",
-"link": "https://meli.la/1c1nFg5",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_714081-MLA100079441801_122025-V.webp",
-"desconto": "",
-"em": "2026-12-16T13:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
