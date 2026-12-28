@@ -932,7 +932,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2RNm216",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_771394-MLA112758206028_062026-O.webp",
-"desconto": 17,
+"desconto": "",
 "em": "2026-12-26T17:05",
 "nova": true
 },
