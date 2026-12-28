@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Cama Caminha Pet Para Cachorro E Gato Com Fundo Impermeável - VL Enxovais",
+"link": "https://magazineluiza.onelink.me/589508454/p86gjb92",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/cama-caminha-pet-para-cachorro-e-gato-com-fundo-impermeavel-vl-enxovais/enxovaisgui/redonda-marpt/7f285966a832fb8ca0a28d5e306ebcee.jpeg",
+"desconto": 31,
+"em": "2026-12-28T17:37:52"
+},
+{
+"titulo": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
+"link": "https://meli.la/1UTYgS7",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_646464-MLA112810161826_072026-O.webp",
+"desconto": 27,
+"em": "2026-12-28T17:18",
+"nova": true
+},
+{
 "titulo": "Jogo 13 pçs Broca Metal 1.5mm a 6.5mm",
 "link": "https://s.shopee.com.br/6AngsVMPoJ",
 "categoria": "Ferramentas",
@@ -375,15 +392,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
 "desconto": 25,
 "em": "2026-12-28T11:19",
-"nova": true
-},
-{
-"titulo": "Cama Caminha Pet Para Cachorro E Gato Com Fundo Impermeável - VL Enxovais",
-"link": "https://magazineluiza.onelink.me/589508454/p86gjb92",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/cama-caminha-pet-para-cachorro-e-gato-com-fundo-impermeavel-vl-enxovais/enxovaisgui/redonda-marpt/7f285966a832fb8ca0a28d5e306ebcee.jpeg",
-"desconto": 31,
-"em": "2026-12-28T11:18",
 "nova": true
 },
 {
@@ -3029,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261l-ml4wiiro9t6ybc",
 "desconto": "",
 "em": "2026-12-16T14:40:13"
-},
-{
-"titulo": "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
-"link": "https://meli.la/1x1vk8z",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-V.webp",
-"desconto": "",
-"em": "2026-12-16T14:30:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
