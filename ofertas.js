@@ -1,5 +1,139 @@
 window.OFERTAS = [
 {
+"titulo": "Batom Líquido Vinyl Ink 16h Vegano 35 Cheeky SuperStay Maybelline 4,2ml",
+"link": "https://meli.la/2qmyFAB",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
+"desconto": 23,
+"em": "2026-12-28T13:38:16"
+},
+{
+"titulo": "Lava-Roupas Sabão em Pó Lavagem Perfeita 2,2kg Omo",
+"link": "https://magazineluiza.onelink.me/589508454/cggxkl9j",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/lava-roupas-sabao-em-po-lavagem-perfeita-22kg-omo/oficialamericanas/2680468/fa74df7fdcac91577f3f1b16b696bfc4.jpeg",
+"desconto": 13,
+"em": "2026-12-28T13:23",
+"nova": true
+},
+{
+"titulo": "Amaciante Downy Concentrado Brisa Suave 1,5L",
+"link": "https://magazineluiza.onelink.me/589508454/wkx4t035",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/amaciante-downy-concentrado-brisa-suave-15l/magazineluiza/238090500/3d5efd527de36446c7f00389fdb44e76.jpg",
+"desconto": 29,
+"em": "2026-12-28T13:23",
+"nova": true
+},
+{
+"titulo": "Sabão em Pó Lavagem Perfeita Sanitiza Higieniza 1,6kg Mata 99,9 Vírus e Bactérias Omo",
+"link": "https://magazineluiza.onelink.me/589508454/gxr6nuzz",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/sabao-em-po-lavagem-perfeita-sanitiza-higieniza-16kg-mata-999-virus-e-bacterias-omo/oficialamericanas/5447701/603cf346e19ec15b6682d6cf9dd4930a.jpg",
+"desconto": 35,
+"em": "2026-12-28T13:23",
+"nova": true
+},
+{
+"titulo": "LOréal Professionnel Pro Longer Kit Shampoo + Máscara - L'Oréal Professionnel",
+"link": "https://magazineluiza.onelink.me/589508454/tb4ed91l",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/loreal-professionnel-pro-longer-kit-shampoo-mascara-l-oreal-professionnel/epocacosmeticos-integra/67764/b417cdb0232e2778b1a1c2aa70b191e7.jpeg",
+"desconto": 14,
+"em": "2026-12-28T13:22",
+"nova": true
+},
+{
+"titulo": "Base Líquida Maybelline Super Stay Full Coverage - Alta Cobertura",
+"link": "https://magazineluiza.onelink.me/589508454/qjipty7w",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-maybelline-super-stay-full-coverage-alta-cobertura/nocnocestadosunidos/buybox-cpb074vflxwp/36f676cf91773f13988c853df5267ed6.jpeg",
+"desconto": 12,
+"em": "2026-12-28T13:22",
+"nova": true
+},
+{
+"titulo": "Kit Wella Professionals Fusion - Shampoo + Condicionador - Tamanho Profissional",
+"link": "https://magazineluiza.onelink.me/589508454/8x2j65hc",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-wella-professionals-fusion-shampoo-condicionador-tamanho-profissional/epocacosmeticos-integra/36624/463fd927824f86571b5e558ad4ab5ca8.jpeg",
+"desconto": 29,
+"em": "2026-12-28T13:22",
+"nova": true
+},
+{
+"titulo": "Eudora Niina Secrets Hidra Glow Base Líquida Natural 00 30ml",
+"link": "https://magazineluiza.onelink.me/589508454/izr9m1mq",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/eudora-niina-secrets-hidra-glow-base-liquida-natural-00-30ml/amobeleza/4641/a57e04adefb46a64bda090800dea6c08.jpg",
+"desconto": 27,
+"em": "2026-12-28T13:22",
+"nova": true
+},
+{
+"titulo": "Conjunto Elegante Feminino sem alça Mais Calça Pantalona Alfaiataria Social - CRIS BOUTIQUE",
+"link": "https://magazineluiza.onelink.me/589508454/8zqzgzgp",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/conjunto-elegante-feminino-sem-alca-mais-calca-pantalona-alfaiataria-social-cris-boutique/crisboutique/0028-rs-gg/8d0dda28c3d5d338a6fb323149e91724.jpeg",
+"desconto": 46,
+"em": "2026-12-28T13:21",
+"nova": true
+},
+{
+"titulo": "Conjunto Feminino Alfaiataria em Linho Camisa Manga Longa Simples Short Reto Casual elegante Bolso B - CRIS BOUTIQUE",
+"link": "https://magazineluiza.onelink.me/589508454/iverkla8",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/conjunto-feminino-alfaiataria-em-linho-camisa-manga-longa-simples-short-reto-casual-elegante-bolso-b-cris-boutique/crisboutique/cj-linho-bege-m/11e15910dab624549dd74e0e41fdb75e.jpeg",
+"desconto": 38,
+"em": "2026-12-28T13:21",
+"nova": true
+},
+{
+"titulo": "Kit Regata Diadora Com 3 Peças Masculina",
+"link": "https://magazineluiza.onelink.me/589508454/39x3p66c",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-regata-diadora-com-3-pecas-masculina/netshoes/let-237w-118-05/337a0c82f79edb333897dd9a06cac26e.jpeg",
+"desconto": 20,
+"em": "2026-12-28T13:20",
+"nova": true
+},
+{
+"titulo": "Camiseta Básica Hering Slim Masculina",
+"link": "https://magazineluiza.onelink.me/589508454/onife33u",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/camiseta-basica-hering-slim-masculina/netshoes/ari-0338-014-03/eb21661c1b7d534aabff61fe7bec8e4d.jpeg",
+"desconto": 56,
+"em": "2026-12-28T13:20",
+"nova": true
+},
+{
+"titulo": "Lanterna Tática Militar 2 km Mais Forte Do Mundo Led Potente Caça Camping Com Power Bank - LANTERNA 2 KM POWERBANK",
+"link": "https://magazineluiza.onelink.me/589508454/yiocz2pe",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/lanterna-tatica-militar-2-km-mais-forte-do-mundo-led-potente-caca-camping-com-power-bank-lanterna-2-km-powerbank/fegcommerce/lanternademao001/0b1413ecb833d53ac1e02232be148457.jpeg",
+"desconto": 54,
+"em": "2026-12-28T13:19",
+"nova": true
+},
+{
+"titulo": "Edredom Queen Percal 400 Fios Grosso Super Casal Hotel Size",
+"link": "https://meli.la/27pY1w5",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_778288-MLB95932913610_102025-O-edredom-queen-percal-400-fios-grosso-super-casal-hotel-size.webp",
+"desconto": 18,
+"em": "2026-12-28T13:18",
+"nova": true
+},
+{
+"titulo": "Arranhador E Protetor De Sofá Carpete Adesivo Gatos 200x50cm Cor Cinza Amour Pet",
+"link": "https://meli.la/1q4KemF",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_729622-MLA119240599774_112026-O.webp",
+"desconto": 32,
+"em": "2026-12-28T13:18",
+"nova": true
+},
+{
 "titulo": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
 "link": "https://s.shopee.com.br/2Laya1Qvd1",
 "categoria": "Casa",
@@ -988,15 +1122,6 @@ window.OFERTAS = [
 "em": "2026-12-25T16:04:34"
 },
 {
-"titulo": "Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume e Definição, Não Empelota, Cor Preto, The Colossal Volum' Express Maybelline NY, 8ml",
-"link": "https://meli.la/2MWj7pR",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_986725-MLA112454845899_052026-O.webp",
-"desconto": "",
-"em": "2026-12-25T15:08",
-"nova": true
-},
-{
 "titulo": "Mousepad Gamer Profissional 90x40 Cm Desk Pad Alta Qualidade",
 "link": "https://meli.la/2DSx21c",
 "categoria": "Informática",
@@ -1310,15 +1435,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mq6n6kfmt8u821",
 "desconto": 22,
 "em": "2026-12-24T13:07:18"
-},
-{
-"titulo": "Batom Líquido Vinyl Ink 16h Vegano 35 Cheeky SuperStay Maybelline 4,2ml",
-"link": "https://meli.la/2qmyFAB",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
-"desconto": "",
-"em": "2026-12-24T13:05",
-"nova": true
 },
 {
 "titulo": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
@@ -2903,14 +3019,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
 "desconto": "",
 "em": "2026-12-16T14:00:12"
-},
-{
-"titulo": "Porta Detergente com Dispenser Xplast 550ml Organizador de Pia para Detergente e Esponja Multiuso",
-"link": "https://s.shopee.com.br/1qeQDoxKif",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu2ww01vkvlvde",
-"desconto": "",
-"em": "2026-12-16T13:50:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
