@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "INOVA Fones Bluetooth Grave Profundo 36h Bateria ENC 13mm Driver Conforto Perfeito",
+"link": "https://s.shopee.com.br/3qPks3OzzF",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhrh4vshoiddaf",
+"desconto": 51,
+"em": "2026-12-28T10:35:30"
+},
+{
 "titulo": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
 "link": "https://meli.la/1J3vUEL",
 "categoria": "Petshop",
@@ -2750,14 +2758,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zr-mmg1hdm7py4l32",
 "desconto": "",
 "em": "2026-12-16T13:25:12"
-},
-{
-"titulo": "Truss Uso Obrigatório Tratamento Reconstrutor 260ml",
-"link": "https://meli.la/1GW6FQw",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_810494-MLA123044351917_122026-V.webp",
-"desconto": "",
-"em": "2026-12-16T13:15:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
