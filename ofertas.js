@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Arranhador E Protetor De Sofá Carpete Adesivo Gatos 200x50cm Cor Cinza Amour Pet",
+"link": "https://meli.la/1q4KemF",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_729622-MLA119240599774_112026-O.webp",
+"desconto": 32,
+"em": "2026-12-28T20:22:15"
+},
+{
+"titulo": "Colchonete Dobrável Azul Forte Espumas Impermeável para Academia e Yoga",
+"link": "https://meli.la/1SGSg79",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_873659-MLA112358742966_062026-O.webp",
+"desconto": 14,
+"em": "2026-12-28T20:18",
+"nova": true
+},
+{
 "titulo": "Quebra-cabeça Magnético Infantil, Vestir Princesa 3-6 Anos Meninos e Meninas Brinquedo Educativo",
 "link": "https://s.shopee.com.br/7Ag9DXORud",
 "categoria": "Kids",
@@ -281,15 +298,6 @@ window.OFERTAS = [
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_778288-MLB95932913610_102025-O-edredom-queen-percal-400-fios-grosso-super-casal-hotel-size.webp",
 "desconto": 18,
-"em": "2026-12-28T13:18",
-"nova": true
-},
-{
-"titulo": "Arranhador E Protetor De Sofá Carpete Adesivo Gatos 200x50cm Cor Cinza Amour Pet",
-"link": "https://meli.la/1q4KemF",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_729622-MLA119240599774_112026-O.webp",
-"desconto": 32,
 "em": "2026-12-28T13:18",
 "nova": true
 },
@@ -3038,14 +3046,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9m7kfkxgxv8c",
 "desconto": "",
 "em": "2026-12-16T16:07:11"
-},
-{
-"titulo": "BLUSA FEMININA OVERSIZED DE RENDA BLUSA ASSIMÉTRICA BLUSA FEMININA ESTILOSA T SHIRT FEMININA ALGODÃO",
-"link": "https://s.shopee.com.br/9KkRErhwRO",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqzh3lw8btvo53",
-"desconto": "",
-"em": "2026-12-16T15:30:23"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
