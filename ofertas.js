@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Esmerilhadeira Bosch 4,5\" 220V 710W GWS 700 06013A30E0",
+"link": "https://meli.la/2h9ULBW",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_670719-MLA99986706915_112025-O.webp",
+"desconto": 25,
+"em": "2026-12-28T10:12:22"
+},
+{
 "titulo": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
 "link": "https://meli.la/313x5tq",
 "categoria": "Acessórios de moda",
@@ -191,15 +199,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
 "desconto": 29,
 "em": "2026-12-27T15:12:15"
-},
-{
-"titulo": "Esmerilhadeira Bosch 4,5\" 220V 710W GWS 700 06013A30E0",
-"link": "https://meli.la/2h9ULBW",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_670719-MLA99986706915_112025-O.webp",
-"desconto": 25,
-"em": "2026-12-27T15:07",
-"nova": true
 },
 {
 "titulo": "Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Com Base e Garra Cor Preto",
@@ -2732,14 +2731,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mjo1y3276i2pe7",
 "desconto": "",
 "em": "2026-12-16T13:10:14"
-},
-{
-"titulo": "Fogão a Gás 5 Bocas Itatiaia Star Preto com Forno e Tampa de Vidro",
-"link": "https://meli.la/2H1dTya",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_917070-MLA100054773093_122025-V.webp",
-"desconto": "",
-"em": "2026-12-16T13:00:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
