@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
+"link": "https://meli.la/2CAwWob",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_878492-MLB108664426620_032026-O-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
+"desconto": 30,
+"em": "2026-12-28T08:50:15"
+},
+{
 "titulo": "Kit Masculino Colar e Pulseira Aço Inox 316L - Corrente Prata com Pingente Cruz Ouro",
 "link": "https://s.shopee.com.br/1LiRFrS3SR",
 "categoria": "Acessórios de moda",
@@ -562,15 +570,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-msbwmmolzx8m23",
 "desconto": 20,
 "em": "2026-12-26T11:06:27"
-},
-{
-"titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
-"link": "https://meli.la/2CAwWob",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_878492-MLB108664426620_032026-O-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
-"desconto": 30,
-"em": "2026-12-26T10:05",
-"nova": true
 },
 {
 "titulo": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Branco E Preto Base Antiderrapante Suporte Ergonômico Altura Regulável",
@@ -2741,14 +2740,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621555-MLA114663974288_082026-V.webp",
 "desconto": "",
 "em": "2026-12-16T12:55:13"
-},
-{
-"titulo": "Pijama Adulto Masculino Regata / Super Heróis / Roupa de Dormir / Pijama Masculino",
-"link": "https://s.shopee.com.br/60Tz4iEOUY",
-"categoria": "Roupas masculinas",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu8-mmkotx3fd3wj3a",
-"desconto": "",
-"em": "2026-12-16T12:50:14"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
