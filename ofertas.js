@@ -1,5 +1,31 @@
 window.OFERTAS = [
 {
+"titulo": "Cronograma Capilar - Máscaras Lola Morte Súbita 450g Danos Vorazes 450g Rapunzel 450g",
+"link": "https://s.shopee.com.br/1gLHki2NgE",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-msoi1uwn6wat97",
+"desconto": 56,
+"em": "2026-12-28T14:40:40"
+},
+{
+"titulo": "Kit 3 Creolina Desinfetante Creo Linhal 900ml",
+"link": "https://magazineluiza.onelink.me/589508454/zyc8ka1v",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-3-creolina-desinfetante-creo-linhal-900ml/skilodistribuidora/kit-com-tres-creolina/7055b80e9ce5e528594f0b2fd608e999.jpeg",
+"desconto": 22,
+"em": "2026-12-28T14:20",
+"nova": true
+},
+{
+"titulo": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
+"link": "https://meli.la/1VpPyBu",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_900387-MLA109507200694_042026-O.webp",
+"desconto": 46,
+"em": "2026-12-28T14:19",
+"nova": true
+},
+{
 "titulo": "Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Com Base e Garra Cor Preto",
 "link": "https://meli.la/1GHmGqF",
 "categoria": "Casa",
@@ -3002,14 +3028,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ga-mgicgpnogb2jbc",
 "desconto": "",
 "em": "2026-12-16T14:15:12"
-},
-{
-"titulo": "Garrafa Bebedouro Pet Garrafinha 500ml p/ Cachorro Pet Squeeze Passeio Hidratação",
-"link": "https://s.shopee.com.br/5AusBnO1BD",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmn-lpie12tw6xht4b",
-"desconto": "",
-"em": "2026-12-16T14:05:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
