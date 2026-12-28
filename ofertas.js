@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Fone Ouvido Bluetooth 5.4 Sem Fio Portatil Estojo De Carregamento Anti Ruido Resistente a agua Compatível Com Ios Samsung Galaxy Android Tws Wireless Air Premium Microfone Touch Marca Pro Phone See",
+"link": "https://meli.la/1q9iHnc",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_892027-MLA123780552109_122026-O.webp",
+"desconto": 40,
+"em": "2026-12-28T15:19",
+"nova": true
+},
+{
+"titulo": "Secador De Cabelos Taiff Black Íon 2000w Cor Preto",
+"link": "https://meli.la/1yZP2DN",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_807282-MLA100067067591_122025-O.webp",
+"desconto": 43,
+"em": "2026-12-28T15:18",
+"nova": true
+},
+{
 "titulo": "Cronograma Capilar - Máscaras Lola Morte Súbita 450g Danos Vorazes 450g Rapunzel 450g",
 "link": "https://s.shopee.com.br/1gLHki2NgE",
 "categoria": "Cosméticos",
