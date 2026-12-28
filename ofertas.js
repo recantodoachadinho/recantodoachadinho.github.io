@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Halter Peso 1kg Bola Emborrachado Par Exercício Em Casa Academia Ginástica Fisioterapia Crossfit Cor Preto",
+"link": "https://meli.la/1TvC2u8",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_674221-MLB96638767269_102025-O-halter-peso-1kg-bola-emborrachado-par-exercicio-em-casa-academia-ginastica-fisioterapia-crossfit-cor-preto.webp",
+"desconto": 12,
+"em": "2026-12-28T19:19:17"
+},
+{
 "titulo": "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02",
 "link": "https://s.shopee.com.br/30qfL7y737",
 "categoria": "Informática",
@@ -908,7 +916,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1dp2Mbe",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_692054-MLA99720253775_112025-O.webp",
-"desconto": 52,
+"desconto": "",
 "em": "2026-12-26T19:06",
 "nova": true
 },
@@ -1202,15 +1210,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608753-MLB92506286221_092025-O-pulseira-masculina-grossa-elo-grumet-aco-inox-316l-prata.webp",
 "desconto": 62,
 "em": "2026-12-25T16:24:22"
-},
-{
-"titulo": "Halter Peso 1kg Bola Emborrachado Par Exercício Em Casa Academia Ginástica Fisioterapia Crossfit Cor Preto",
-"link": "https://meli.la/1TvC2u8",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_674221-MLB96638767269_102025-O-halter-peso-1kg-bola-emborrachado-par-exercicio-em-casa-academia-ginastica-fisioterapia-crossfit-cor-preto.webp",
-"desconto": "",
-"em": "2026-12-25T16:06",
-"nova": true
 },
 {
 "titulo": "Garrafa Portátil Pet 3 Em 1 Bebedouro Comedouro Saquinhos",
@@ -3047,14 +3046,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_600929-MLA107442530491_022026-V.webp",
 "desconto": "",
 "em": "2026-12-16T15:26:10"
-},
-{
-"titulo": "Kit Chaves Ferramentas Jogo Fenda Philips Catraca Soquete Allen 46 Peças Com Maleta Completa Manual Ideal Mecânico Manutenção Casa Carro Profissional Resistente Portátil Compacto Marca Vermelho Vlx",
-"link": "https://meli.la/1ejSjzV",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_624385-MLA112570760021_062026-V.webp",
-"desconto": "",
-"em": "2026-12-16T15:15:24"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
