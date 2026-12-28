@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Com Base e Garra Cor Preto",
+"link": "https://meli.la/1GHmGqF",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_612538-MLA95682157074_102025-O.webp",
+"desconto": 28,
+"em": "2026-12-28T14:08:16"
+},
+{
 "titulo": "Batom Líquido Vinyl Ink 16h Vegano 35 Cheeky SuperStay Maybelline 4,2ml",
 "link": "https://meli.la/2qmyFAB",
 "categoria": "Cosméticos",
@@ -597,15 +605,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_822540-MLA123894061185_122026-O.webp",
 "desconto": 29,
 "em": "2026-12-27T15:12:15"
-},
-{
-"titulo": "Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Com Base e Garra Cor Preto",
-"link": "https://meli.la/1GHmGqF",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_612538-MLA95682157074_102025-O.webp",
-"desconto": 28,
-"em": "2026-12-27T15:06",
-"nova": true
 },
 {
 "titulo": "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
@@ -3011,14 +3010,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmn-lpie12tw6xht4b",
 "desconto": "",
 "em": "2026-12-16T14:05:13"
-},
-{
-"titulo": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
-"link": "https://s.shopee.com.br/70MQ54wzzi",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
-"desconto": "",
-"em": "2026-12-16T14:00:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
