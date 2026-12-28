@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Quebra-cabeça Magnético Infantil, Vestir Princesa 3-6 Anos Meninos e Meninas Brinquedo Educativo",
+"link": "https://s.shopee.com.br/7Ag9DXORud",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mpuirfqilkao2d",
+"desconto": 69,
+"em": "2026-12-28T19:58:19"
+},
+{
 "titulo": "Halter Peso 1kg Bola Emborrachado Par Exercício Em Casa Academia Ginástica Fisioterapia Crossfit Cor Preto",
 "link": "https://meli.la/1TvC2u8",
 "categoria": "Fitness",
@@ -3038,14 +3046,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqzh3lw8btvo53",
 "desconto": "",
 "em": "2026-12-16T15:30:23"
-},
-{
-"titulo": "Kit Cobre Leito Colcha King 3 Peças Boutis Dupla Face Porta Travesseiro Aba Americana - Sofia Rose",
-"link": "https://meli.la/2eCbNe6",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_600929-MLA107442530491_022026-V.webp",
-"desconto": "",
-"em": "2026-12-16T15:26:10"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
