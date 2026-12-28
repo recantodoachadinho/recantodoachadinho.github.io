@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
+"link": "https://meli.la/313x5tq",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_874936-MLB81279079714_122024-O-opk-relogio-masculino-original-prata-prova-dagua-6010.webp",
+"desconto": 68,
+"em": "2026-12-28T09:57:35"
+},
+{
 "titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
 "link": "https://meli.la/2CAwWob",
 "categoria": "Roupas masculinas",
@@ -2734,14 +2742,6 @@ window.OFERTAS = [
 "em": "2026-12-16T13:00:17"
 },
 {
-"titulo": "Parafusadeira e Furadeira de Impacto 3/8\" WAP K21 ID02 2000 mAh",
-"link": "https://meli.la/2zpCN3p",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621555-MLA114663974288_082026-V.webp",
-"desconto": "",
-"em": "2026-12-16T12:55:13"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2836,15 +2836,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1pn3zuh",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_786869-MLB74750438979_022024-O-suti-lupo-original-sem-costura-alca-fina-macia-confortavel.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Boné Liso Aba Curva Básico Ajustável Adulto Casual Unissex",
-"link": "https://meli.la/1Jgw7Cg",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_815139-MLB117712936351_092026-O-bone-liso-aba-curva-basico-ajustavel-adulto-casual-unissex.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -2953,15 +2944,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1iMdK9w",
 "categoria": "Informática",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_601440-MLA100034623519_122025-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
-"link": "https://meli.la/313x5tq",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_874936-MLB81279079714_122024-O-opk-relogio-masculino-original-prata-prova-dagua-6010.webp",
 "desconto": "",
 "em": "",
 "nova": true
