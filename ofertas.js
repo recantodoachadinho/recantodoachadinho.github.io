@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Soprador Térmico Vonder STV150N 1500W 500C 4 Bocais",
+"link": "https://meli.la/1QVMo97",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_781269-MLA120806615076_112026-O.webp",
+"desconto": 32,
+"em": "2026-12-28T08:30:22"
+},
+{
 "titulo": "Kettlebell Macio 4kg Musculação Feminino Rosa Joyfox Adequados Para Treino De Força Quebra-Cabeça Borracha Anti-Impacto Protege O Piso",
 "link": "https://meli.la/1q6Er2j",
 "categoria": "Fitness",
@@ -175,15 +183,6 @@ window.OFERTAS = [
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_612538-MLA95682157074_102025-O.webp",
 "desconto": 28,
-"em": "2026-12-27T15:06",
-"nova": true
-},
-{
-"titulo": "Soprador Térmico Vonder STV150N 1500W 500C 4 Bocais",
-"link": "https://meli.la/1QVMo97",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_781269-MLA120806615076_112026-O.webp",
-"desconto": 32,
 "em": "2026-12-27T15:06",
 "nova": true
 },
@@ -2750,14 +2749,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-m59rwtb0098g4e",
 "desconto": "",
 "em": "2026-12-16T12:45:12"
-},
-{
-"titulo": "Barra Fixa de Porta Ajustável 64-100cm para Exercícios, Calistenia, Crossfit, Musculação e Fitness",
-"link": "https://s.shopee.com.br/80F3S907a0",
-"categoria": "Fitness",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mpko6kc2obuq45",
-"desconto": "",
-"em": "2026-12-16T12:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
