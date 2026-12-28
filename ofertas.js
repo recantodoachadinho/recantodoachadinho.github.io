@@ -1,5 +1,32 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
+"link": "https://magazineluiza.onelink.me/589508454/47t81aiv",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
+"desconto": 11,
+"em": "2026-12-28T12:20",
+"nova": true
+},
+{
+"titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
+"link": "https://magazineluiza.onelink.me/589508454/svic80ox",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g06-128gb-4gb-ram-8gb-ram-boost-azul-marinho-69-cam-50mp-selfie-8mp/magazineluiza/240552000/cced9c4197b9a9d974ad74a4de5589fc.jpg",
+"desconto": 10,
+"em": "2026-12-28T12:18",
+"nova": true
+},
+{
+"titulo": "Smartphone Motorola Moto g47 256GB 5G 12GB (4GB RAM + 8GB RAM Boost) Grafite 6,7\" Câm. Dupla Selfie 32MP",
+"link": "https://magazineluiza.onelink.me/589508454/oz7daa5t",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g47-256gb-5g-12gb-4gb-ram-8gb-ram-boost-grafite-67-cam-dupla-selfie-32mp/magazineluiza/241918500/19a7dfbd158656340f0bfccb4164b885.jpg",
+"desconto": 20,
+"em": "2026-12-28T12:18",
+"nova": true
+},
+{
 "titulo": "Fantasia Vestido Princesa Infantil Com Capa E Acessórios",
 "link": "https://meli.la/2w16WbF",
 "categoria": "Kids",
@@ -21,15 +48,6 @@ window.OFERTAS = [
 "categoria": "Acessórios de moda",
 "imagem": "https://a-static.mlcdn.com.br/470x352/kit-2-pulseira-feminina-banhadas-prata-925-6-fios-e-laminada-papillon-semi-joias/papillonsemijoias/7898601702446/d95f47674cc6501ecb66a67f8118e70f.jpeg",
 "desconto": 20,
-"em": "2026-12-28T11:22",
-"nova": true
-},
-{
-"titulo": "Bag Motoboy Mochila 45L Pizza Térmica Delivery Reforçada - Piracapas",
-"link": "https://magazineluiza.onelink.me/589508454/qcfdvtiq",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bag-motoboy-mochila-45l-pizza-termica-delivery-reforcada-piracapas/drecomcomdeprodutos/mnp0218/100d07ff96016374a4615b5e0c07149e.jpeg",
-"desconto": 28,
 "em": "2026-12-28T11:22",
 "nova": true
 },
