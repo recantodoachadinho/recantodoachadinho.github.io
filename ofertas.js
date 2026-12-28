@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
+"link": "https://meli.la/1J3vUEL",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
+"desconto": 34,
+"em": "2026-12-28T10:22:40"
+},
+{
+"titulo": "Lixadeira Profissional Orbital Bosch Professional Gss 140 06012a80e1 220v Azul",
+"link": "https://meli.la/1Uk6aYG",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_608335-MLA99937157039_112025-O.webp",
+"desconto": 12,
+"em": "2026-12-28T10:19",
+"nova": true
+},
+{
+"titulo": "Soprador Termico 1500w Gamma G1935/br1 Cor Azul",
+"link": "https://meli.la/1KQMxna",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_862222-MLA99483309136_112025-O.webp",
+"desconto": 23,
+"em": "2026-12-28T10:19",
+"nova": true
+},
+{
+"titulo": "Short Masculino Bermuda Praia 2 Bolsos Zíper Secagem Rápida",
+"link": "https://meli.la/1J8X5s6",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-O-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
+"desconto": 35,
+"em": "2026-12-28T10:19",
+"nova": true
+},
+{
+"titulo": "Kit 2 Boné Básico Liso Aba Curva Ajustável Unissex Baseball",
+"link": "https://meli.la/2w96QNE",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_763039-MLB115688299732_092026-O-kit-2-bone-basico-liso-aba-curva-ajustavel-unissex-baseball.webp",
+"desconto": 32,
+"em": "2026-12-28T10:18",
+"nova": true
+},
+{
+"titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
+"link": "https://meli.la/12xc1ox",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_812719-MLB92851761813_092025-O-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.webp",
+"desconto": 40,
+"em": "2026-12-28T10:18",
+"nova": true
+},
+{
 "titulo": "Esmerilhadeira Bosch 4,5\" 220V 710W GWS 700 06013A30E0",
 "link": "https://meli.la/2h9ULBW",
 "categoria": "Ferramentas",
@@ -299,15 +352,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_923263-MLA99474168604_112025-O.webp",
 "desconto": 45,
 "em": "2026-12-27T13:02:42"
-},
-{
-"titulo": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
-"link": "https://meli.la/1J3vUEL",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
-"desconto": 34,
-"em": "2026-12-27T12:06",
-"nova": true
 },
 {
 "titulo": "CURREN Relógios Masculinos Originais Marca De Luxo Cronógrafo Genuíno Código Apontadores Luminosos Negócios Casuais De Moda Em Aço Inoxidável Quartzo À Prova D'água 8402 XC",
@@ -1114,15 +1158,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-O.webp",
 "desconto": 56,
 "em": "2026-12-24T09:17:17"
-},
-{
-"titulo": "Cama Pet Cachorro E Gato Impermeável Antifriagem Média",
-"link": "https://meli.la/1EwAJAS",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_757750-MLB120013899658_112026-O-cama-pet-cachorro-e-gato-impermeavel-antifriagem-media.webp",
-"desconto": "",
-"em": "2026-12-24T09:05",
-"nova": true
 },
 {
 "titulo": "Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina",
@@ -2723,14 +2758,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_810494-MLA123044351917_122026-V.webp",
 "desconto": "",
 "em": "2026-12-16T13:15:12"
-},
-{
-"titulo": "Carteira Ultra-Fina Masculina, Estilo Vertical, Carteira Pequena, Carteira de Motorista, Adequada para Jovens e Estudant",
-"link": "https://s.shopee.com.br/4LLl5Vy3Ma",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mjo1y3276i2pe7",
-"desconto": "",
-"em": "2026-12-16T13:10:14"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
