@@ -1,5 +1,49 @@
 window.OFERTAS = [
 {
+"titulo": "Porta Leite em Pó 3 Compartimentos Dosador Portátil",
+"link": "https://s.shopee.com.br/2LayiAYG7f",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261a-mmbwyvoby39fa1",
+"desconto": 57,
+"em": "2026-12-28T18:29:15"
+},
+{
+"titulo": "Comedouro Elevado Duplo Para Cachorro Gato Cães Pet Tigela inox Bebedouro Alimentadores Ração Outros - Agillaser",
+"link": "https://magazineluiza.onelink.me/589508454/mvjkj57h",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-elevado-duplo-para-cachorro-gato-caes-pet-tigela-inox-bebedouro-alimentadores-racao-outros-agillaser/agiillaser/1017-unitario/971a329ba00dff3dd04bbe57914c2e80.jpeg",
+"desconto": 50,
+"em": "2026-12-28T18:20",
+"nova": true
+},
+{
+"titulo": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem fio TWS, Preto",
+"link": "https://meli.la/2kwNQ65",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_760745-MLA95700724020_102025-O.webp",
+"desconto": 46,
+"em": "2026-12-28T18:18",
+"nova": true
+},
+{
+"titulo": "Cordão Para Celular Ajustável Alça Cordinha C/ Suporte Gurumania",
+"link": "https://meli.la/2wG7GgE",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_772762-MLA116020908288_092026-O.webp",
+"desconto": 40,
+"em": "2026-12-28T18:18",
+"nova": true
+},
+{
+"titulo": "Hub Usb 4 Portas Usb 3.0 5 Gbps Extensor Adaptador Usb 3.0 Computador Pc Notebook Chrome Technology",
+"link": "https://meli.la/2fwZTzm",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_679252-MLA115896968127_082026-O.webp",
+"desconto": 23,
+"em": "2026-12-28T18:18",
+"nova": true
+},
+{
 "titulo": "Power Bank 20000mah Carga Rápida 22.5w Para iPhone E Samsung, Com Cabos Embutidos E Display Preto/branco",
 "link": "https://meli.la/2YAKqVW",
 "categoria": "Celular",
@@ -889,7 +933,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1ohoUPj",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_862122-MLA109741238527_032026-O.webp",
-"desconto": 53,
+"desconto": "",
 "em": "2026-12-26T18:05",
 "nova": true
 },
@@ -3011,14 +3055,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msy9abrehvk73b",
 "desconto": "",
 "em": "2026-12-16T15:05:21"
-},
-{
-"titulo": "Boné Básico Unissex Aba Curva com Regulagem Ajustável fivela em Metal  Boné Clássico para Qualquer Momento",
-"link": "https://s.shopee.com.br/5fr8s7IIq5",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/b0f997c71276628769bc31ead6a09b9f",
-"desconto": "",
-"em": "2026-12-16T14:55:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
