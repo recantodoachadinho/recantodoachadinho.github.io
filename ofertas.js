@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fantasia Vestido Princesa Infantil Com Capa E Acessórios",
+"link": "https://meli.la/2w16WbF",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_969364-MLB118825476649_102026-O-fantasia-vestido-princesa-infantil-com-capa-e-acessorios.webp",
+"desconto": 55,
+"em": "2026-12-28T11:48:18"
+},
+{
 "titulo": "Relógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante Rosa Digital Feminino Masculino Esportivo Notificações Instantâneas Agua Ip68 350mah 1.85 Amoled Codificador Monitor Cardíaco Spo2",
 "link": "https://meli.la/1H8JQ1d",
 "categoria": "Celular",
@@ -1162,15 +1170,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_893059-MLB104524505909_012026-O-urso-gigante-travesseiro-nasa-almofada-dog-xuxo-pelucia.webp",
 "desconto": "",
 "em": "2026-12-24T14:07",
-"nova": true
-},
-{
-"titulo": "Fantasia Vestido Princesa Infantil Com Capa E Acessórios",
-"link": "https://meli.la/2w16WbF",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_969364-MLB118825476649_102026-O-fantasia-vestido-princesa-infantil-com-capa-e-acessorios.webp",
-"desconto": "",
-"em": "2026-12-24T14:06",
 "nova": true
 },
 {
@@ -2831,14 +2830,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_714081-MLA100079441801_122025-V.webp",
 "desconto": "",
 "em": "2026-12-16T13:40:12"
-},
-{
-"titulo": "Celular Smartphone Xiaomi Poco C71 128GB / 64GB Dual Sim Global",
-"link": "https://s.shopee.com.br/4B2L3Eksae",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mmqs1m8ud79de8",
-"desconto": "",
-"em": "2026-12-16T13:30:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
