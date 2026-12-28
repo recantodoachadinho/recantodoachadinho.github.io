@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Elástico de Treino Mini Band / Elástico Tensão Extensor Exercício Treino Funcional Fisioterapia em Casa",
+"link": "https://s.shopee.com.br/1qehz1QS8v",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx0-mc3e4voqn0187b",
+"desconto": 60,
+"em": "2026-12-28T20:48:17"
+},
+{
 "titulo": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 8 Unidades",
 "link": "https://magazineluiza.onelink.me/589508454/h6u6ukdq",
 "categoria": "Casa",
@@ -3029,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mumglhu2ttdv64",
 "desconto": "",
 "em": "2026-12-17T08:40:12"
-},
-{
-"titulo": "Chinelo Infantil Com Elástico - Chinelo Bebê - Chinelo Baby Menino E Menina Do 17 Ao 24 Envio Full",
-"link": "https://s.shopee.com.br/5VXfaD05CB",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moo6pdxqwydc9d",
-"desconto": "",
-"em": "2026-12-17T08:35:32"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
