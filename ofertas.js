@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Jogo 13 pçs Broca Metal 1.5mm a 6.5mm",
+"link": "https://s.shopee.com.br/6AngsVMPoJ",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-821fh-mgzbptpiexoo49",
+"desconto": 51,
+"em": "2026-12-28T16:25:20"
+},
+{
 "titulo": "Impressora Multifuncional HP Smart Tank 584 - Preta",
 "link": "https://meli.la/2Awji8N",
 "categoria": "Informática",
@@ -3029,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-V.webp",
 "desconto": "",
 "em": "2026-12-16T14:30:13"
-},
-{
-"titulo": "Kit 3 Samba Canção Pijama Masculino Short Bermudas Masculinas Cueca Confortável",
-"link": "https://s.shopee.com.br/2qWxIu03pO",
-"categoria": "Roupas masculinas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mslbe8985xc5f9",
-"desconto": "",
-"em": "2026-12-16T14:20:13"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
