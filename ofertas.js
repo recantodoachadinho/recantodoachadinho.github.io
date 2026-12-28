@@ -600,7 +600,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2fAJv8w",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_680455-MLA100108468961_122025-O.webp",
-"desconto": 47,
+"desconto": "",
 "em": "2026-12-26T09:05",
 "nova": true
 },
