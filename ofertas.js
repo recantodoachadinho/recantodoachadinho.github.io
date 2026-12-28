@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Relógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante Rosa Digital Feminino Masculino Esportivo Notificações Instantâneas Agua Ip68 350mah 1.85 Amoled Codificador Monitor Cardíaco Spo2",
+"link": "https://meli.la/1H8JQ1d",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
+"desconto": 64,
+"em": "2026-12-28T11:42:26"
+},
+{
+"titulo": "Kit 2 Pulseira Feminina Banhadas Prata 925 6 fios e Laminada - Papillon Semi Jóias",
+"link": "https://magazineluiza.onelink.me/589508454/f5q4iunq",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-2-pulseira-feminina-banhadas-prata-925-6-fios-e-laminada-papillon-semi-joias/papillonsemijoias/7898601702446/d95f47674cc6501ecb66a67f8118e70f.jpeg",
+"desconto": 20,
+"em": "2026-12-28T11:22",
+"nova": true
+},
+{
+"titulo": "Bag Motoboy Mochila 45L Pizza Térmica Delivery Reforçada - Piracapas",
+"link": "https://magazineluiza.onelink.me/589508454/qcfdvtiq",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bag-motoboy-mochila-45l-pizza-termica-delivery-reforcada-piracapas/drecomcomdeprodutos/mnp0218/100d07ff96016374a4615b5e0c07149e.jpeg",
+"desconto": 28,
+"em": "2026-12-28T11:22",
+"nova": true
+},
+{
+"titulo": "Integralmedica Creatina Hardcore 350 g Limão Creatina Monohidratada, Zero Açúcar, Sem Glúten",
+"link": "https://magazineluiza.onelink.me/589508454/w1xyisuf",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/integralmedica-creatina-hardcore-350-g-limao-creatina-monohidratada-zero-acucar-sem-gluten/lojaoficialintegralmedica/77757/173948e1c3f642187e54c25138b35e4d.jpeg",
+"desconto": 32,
+"em": "2026-12-28T11:21",
+"nova": true
+},
+{
+"titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+"link": "https://magazineluiza.onelink.me/589508454/nkj9yyhm",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt/kabum/922165/2f4a1be0212118ecba9c1eab4ce3b1c5.jpeg",
+"desconto": 63,
+"em": "2026-12-28T11:20",
+"nova": true
+},
+{
+"titulo": "HD Externo WD Elements, 2TB, USB 3.0, Preto - WDBU6Y0020BBK",
+"link": "https://magazineluiza.onelink.me/589508454/28t2wmzs",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/hd-externo-wd-elements-2tb-usb-3-0-preto-wdbu6y0020bbk/kabum/93575/7624434ffdc95937e6b10e7087f90a6c.jpeg",
+"desconto": 25,
+"em": "2026-12-28T11:20",
+"nova": true
+},
+{
 "titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
 "link": "https://meli.la/2BRLkUi",
 "categoria": "Petshop",
@@ -2788,27 +2841,10 @@ window.OFERTAS = [
 "em": "2026-12-16T13:30:12"
 },
 {
-"titulo": "Kit 3 Faixas Elásticas De Exercício Hip Resistance Bands Para Malhar em Casa Faixa Elástica De Exercícios",
-"link": "https://s.shopee.com.br/30qNV04fyu",
-"categoria": "Fitness",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825zr-mmg1hdm7py4l32",
-"desconto": "",
-"em": "2026-12-16T13:25:12"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-O-chinelo-havaianas-masculino-power-20-anatmica-massageadora.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Fone de Ouvido Over-Ear - JBL Tune 730BT - JBL Pure Bass, Drivers de 40 mm, Bluetooth 6.0, Multiponto, 2 Microfones Beamforming, Carga Rápida, até 76h de Bateria e App JBL Headphones - Preto",
-"link": "https://meli.la/2GuS14V",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_943163-MLA107461023513_022026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -2845,15 +2881,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1QaY6Ne",
 "categoria": "Informática",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_997323-MLA113944613520_072026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Relógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante Rosa Digital Feminino Masculino Esportivo Notificações Instantâneas Agua Ip68 350mah 1.85 Amoled Codificador Monitor Cardíaco Spo2",
-"link": "https://meli.la/1H8JQ1d",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
