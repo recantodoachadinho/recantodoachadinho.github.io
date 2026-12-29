@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Edredom Queen Percal 400 Fios Grosso Super Casal Hotel Size",
+"link": "https://meli.la/27pY1w5",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_778288-MLB95932913610_102025-O-edredom-queen-percal-400-fios-grosso-super-casal-hotel-size.webp",
+"desconto": 18,
+"em": "2026-12-29T20:08:16"
+},
+{
 "titulo": "Short Masculino Neon Bermuda Praia Mauricinho Jr Rf. 001",
 "link": "https://meli.la/2KSJMMJ",
 "categoria": "Roupas masculinas",
@@ -735,15 +743,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
 "desconto": 23,
 "em": "2026-12-28T13:38:16"
-},
-{
-"titulo": "Edredom Queen Percal 400 Fios Grosso Super Casal Hotel Size",
-"link": "https://meli.la/27pY1w5",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_778288-MLB95932913610_102025-O-edredom-queen-percal-400-fios-grosso-super-casal-hotel-size.webp",
-"desconto": 18,
-"em": "2026-12-28T13:18",
-"nova": true
 },
 {
 "titulo": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
@@ -3074,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-mc9a4mau4pllf5",
 "desconto": 68,
 "em": "2026-12-18T09:22:41"
-},
-{
-"titulo": "Kit Gamer Teclado e Mouse - Teclado Semi Mecânico, Mouse 3200DPI e Iluminação RGB H8",
-"link": "https://s.shopee.com.br/7VIlzTWNvl",
-"categoria": "Informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-modmt97b5c7945",
-"desconto": 29,
-"em": "2026-12-18T08:51:37"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
