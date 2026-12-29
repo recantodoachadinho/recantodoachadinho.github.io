@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Filtro Bebedouro Gato New Pet Reposição 4 Unidades Filtragem 3 Camadas",
+"link": "https://meli.la/2fAJv8w",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_680455-MLA100108468961_122025-O.webp",
+"desconto": 47,
+"em": "2026-12-29T10:43:15"
+},
+{
 "titulo": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
 "link": "https://meli.la/1UTYgS7",
 "categoria": "Cosméticos",
@@ -1117,15 +1125,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_962304-MLB72535391487_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
 "desconto": 48,
 "em": "2026-12-26T09:36:34"
-},
-{
-"titulo": "Filtro Bebedouro Gato New Pet Reposição 4 Unidades Filtragem 3 Camadas",
-"link": "https://meli.la/2fAJv8w",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_680455-MLA100108468961_122025-O.webp",
-"desconto": "",
-"em": "2026-12-26T09:05",
-"nova": true
 },
 {
 "titulo": "Ração Golden Premium Especial Castrado Carne Frango Gato Adulto 10,1kg",
@@ -3002,14 +3001,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms90xjajo6x098",
 "desconto": "",
 "em": "2026-12-17T10:33:12"
-},
-{
-"titulo": "Caneleira Tornozeleira de Peso UNIDADE de 500G 1KG 2KG 3KG 4KG 5KG Preta Rosa Exercício Musculação Fisioterapia Academia",
-"link": "https://s.shopee.com.br/3B9nvY8CaL",
-"categoria": "Fitness",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2kklpwdfk75c",
-"desconto": "",
-"em": "2026-12-17T10:26:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
