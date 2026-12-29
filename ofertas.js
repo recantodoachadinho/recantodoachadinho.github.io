@@ -1,11 +1,163 @@
 window.OFERTAS = [
 {
+"titulo": "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade Red Girl Titorion",
+"link": "https://s.shopee.com.br/7VJ6crKPNW",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
+"desconto": 36,
+"em": "2026-12-29T12:51:18"
+},
+{
+"titulo": "Esmerilhadeira Lixadeira Angular Profissional 820W 11000 Rpm Fasterr Tools",
+"link": "https://magazineluiza.onelink.me/589508454/vkafclw0",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/esmerilhadeira-lixadeira-angular-profissional-820w-11000-rpm-fasterr-tools/ddmaquinas/03020/8475f65dabaa27db843018167c3526f9.jpeg",
+"desconto": 55,
+"em": "2026-12-29T12:48",
+"nova": true
+},
+{
+"titulo": "Travesseiro D33 Cervical Magnético Infravermelho Longo Perfilado Massageador Ergonômico - Shalom Life",
+"link": "https://magazineluiza.onelink.me/589508454/fjq2agms",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/travesseiro-d33-cervical-magnetico-infravermelho-longo-perfilado-massageador-ergonomico-shalom-life/pillowmanta/66/7233d3409ae5d91f12bf719ae40da022.jpeg",
+"desconto": 54,
+"em": "2026-12-29T12:47",
+"nova": true
+},
+{
+"titulo": "Tripé Profissional Para Câmera E Celular Tomate Mtg-3011 Universal 1,10m",
+"link": "https://magazineluiza.onelink.me/589508454/b44jh4vm",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/tripe-profissional-para-camera-e-celular-tomate-mtg-3011-universal-110m/lojascharadas/13293895452/2b478fad9131cc649a92a538258eacb0.jpeg",
+"desconto": 31,
+"em": "2026-12-29T12:46",
+"nova": true
+},
+{
+"titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
+"link": "https://magazineluiza.onelink.me/589508454/jijdel65",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g06-128gb-4gb-ram-8gb-ram-boost-azul-marinho-69-cam-50mp-selfie-8mp/magazineluiza/240552000/cced9c4197b9a9d974ad74a4de5589fc.jpg",
+"desconto": 10,
+"em": "2026-12-29T12:46",
+"nova": true
+},
+{
+"titulo": "Carteira Masculina Slim Couro Legítimo Marca Bellvolpe",
+"link": "https://magazineluiza.onelink.me/589508454/iv2hsl3q",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/carteira-masculina-slim-couro-legitimo-marca-bellvolpe/bellvolpebrasile/slimprma/e617fec3d035ea241fea7fb296c5ef5f.jpeg",
+"desconto": 10,
+"em": "2026-12-29T12:45",
+"nova": true
+},
+{
+"titulo": "RELOGIO ORIENT MASCULINO ANALOGICO PRATEADO MBSS1155A D2SX",
+"link": "https://meli.la/27xEPh8",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_711062-MLA120699274504_112026-O.webp",
+"desconto": 15,
+"em": "2026-12-29T12:45",
+"nova": true
+},
+{
+"titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
+"link": "https://meli.la/1csZFfY",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
+"desconto": 47,
+"em": "2026-12-29T12:44",
+"nova": true
+},
+{
+"titulo": "Pulseira Masculina Grumet 3mm Pingente São Bento Prata 925 - Hakuna Joias",
+"link": "https://magazineluiza.onelink.me/589508454/mp2ok7du",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/pulseira-masculina-grumet-3mm-pingente-sao-bento-prata-925-hakuna-joias/hakunajoias/kitpl205/466bef8a12732b0cb69b3b554f55475d.jpeg",
+"desconto": 26,
+"em": "2026-12-29T12:44",
+"nova": true
+},
+{
+"titulo": "Barra de Proteína Whey Grego 40g 12 Unidades Nutrata",
+"link": "https://magazineluiza.onelink.me/589508454/pcml4vnp",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-whey-grego-40g-12-unidades-nutrata/powerupsuplementos/314630/e974e0d38ea7102d8e094bf0b98babdc.jpg",
+"desconto": 41,
+"em": "2026-12-29T12:43",
+"nova": true
+},
+{
+"titulo": "Barra de Proteína Integralmedica Protein Crisp 540g 12 unidades",
+"link": "https://magazineluiza.onelink.me/589508454/uunsu0s9",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-integralmedica-protein-crisp-540g-12-unidades/lojaoficialintegralmedica/77569/64e0cd096ccf4a92c2bb961c2569fec0.jpg",
+"desconto": 38,
+"em": "2026-12-29T12:43",
+"nova": true
+},
+{
+"titulo": "Notebook Positivo Vision C14 Lumina Bar Intel Celeron 4GB 128GB eMMC 14” HD Windows 11 Microsoft 36",
+"link": "https://magazineluiza.onelink.me/589508454/iffy0zhe",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/notebook-positivo-vision-c14-lumina-bar-intel-celeron-4gb-128gb-emmc-14-hd-windows-11-microsoft-36/magazineluiza/237689600/1c77d3aead3e471639d62566524f3bcd.jpg",
+"desconto": 24,
+"em": "2026-12-29T12:42",
+"nova": true
+},
+{
+"titulo": "Café em Cápsula Nescafé Dolce Gusto Expresso 10 Unidades",
+"link": "https://meli.la/2kp6wfD",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_625151-MLA109868330445_032026-O.webp",
+"desconto": 28,
+"em": "2026-12-29T12:41",
+"nova": true
+},
+{
+"titulo": "Achocolatado Nescau Extra Cacau em Lata de 180g",
+"link": "https://meli.la/1nQae5p",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_939207-MLA99924831063_112025-O.webp",
+"desconto": 15,
+"em": "2026-12-29T12:41",
+"nova": true
+},
+{
+"titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+"link": "https://magazineluiza.onelink.me/589508454/r4xdualx",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt/kabum/922165/2f4a1be0212118ecba9c1eab4ce3b1c5.jpeg",
+"desconto": 63,
+"em": "2026-12-29T12:41",
+"nova": true
+},
+{
+"titulo": "Perfume Rabanne 1 Million Eau de Toilette 30 ml masculino",
+"link": "https://meli.la/16z3wpT",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_829393-MLA94951882077_102025-O.webp",
+"desconto": 29,
+"em": "2026-12-29T12:40",
+"nova": true
+},
+{
 "titulo": "Lixadeira Profissional Orbital Bosch Professional Gss 140 06012a80e1 220v Azul",
 "link": "https://meli.la/1Uk6aYG",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_608335-MLA99937157039_112025-O.webp",
 "desconto": 12,
 "em": "2026-12-29T12:39:17"
+},
+{
+"titulo": "Combo 2 Ração Quatree Supreme Gatos Castrados Salmão 10,1kg",
+"link": "https://meli.la/2AUj4QK",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_808081-MLA99823828421_112025-O.webp",
+"desconto": 44,
+"em": "2026-12-29T12:39",
+"nova": true
 },
 {
 "titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
@@ -2831,14 +2983,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_944970-MLA99949674111_112025-O.webp",
 "desconto": "",
 "em": "2026-12-17T13:06:28"
-},
-{
-"titulo": "Caminha De Cachorro Cama Pet Cama Para Cachorro Colchonete Pet Cama Para Gatos e Cães",
-"link": "https://s.shopee.com.br/50bSD3RyPq",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-9qcs89wfohjvee",
-"desconto": "",
-"em": "2026-12-17T12:55:33"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
