@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
+"link": "https://meli.la/2WkCM8b",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-O.webp",
+"desconto": 27,
+"em": "2026-12-29T11:43:15"
+},
+{
 "titulo": "500ML FAZ 25 LITROS DE DESINFETANTE CONCENTRADO | VARIAS FRAGRÂNCIAS",
 "link": "https://s.shopee.com.br/9AREUshmgO",
 "categoria": "Mercado",
@@ -621,15 +629,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_658939-MLB116060138676_092026-O-oculos-sol-polarizado-masculino-pesca-esportivo-uv400-case.webp",
 "desconto": 48,
 "em": "2026-12-27T17:06",
-"nova": true
-},
-{
-"titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
-"link": "https://meli.la/2WkCM8b",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-O.webp",
-"desconto": 27,
-"em": "2026-12-27T17:05",
 "nova": true
 },
 {
@@ -2939,14 +2938,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zud-mmjv3a0isirmb0",
 "desconto": "",
 "em": "2026-12-17T11:09:12"
-},
-{
-"titulo": "Caixa de Som LG XBOOM GO XG2T-BK Bluetooth, 10W, Som Compacto e Potente, à prova d'água (IP67), Bateria de Longa Duração, Ideal para Uso ao Ar Livre",
-"link": "https://meli.la/2UozxwS",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_Q_NP_2X_815477-MLA99984689331_112025-V.webp",
-"desconto": "",
-"em": "2026-12-17T11:01:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
