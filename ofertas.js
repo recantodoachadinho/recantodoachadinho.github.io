@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Capinha Samsung A06 4G Anti Impacto Transparente + película Vrido 3D / 9D",
+"link": "https://s.shopee.com.br/6VQYw9nQ2E",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-821df-mhbcnswxh79ld1",
+"desconto": 45,
+"em": "2026-12-29T19:15:41"
+},
+{
 "titulo": "Pijama Masculino Hering Curto Verão Promoção Dia Dos Pais",
 "link": "https://meli.la/2HLjRjF",
 "categoria": "Roupas masculinas",
@@ -3065,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb75cewxkxan7c",
 "desconto": 37,
 "em": "2026-12-18T08:14:34"
-},
-{
-"titulo": "Corda De Pular Velocidade Speed Rope 3 Metros Ajustável Pro",
-"link": "https://meli.la/34f3i1x",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_650195-MLB95958402279_102025-O-corda-de-pular-velocidade-speed-rope-3-metros-ajustavel-pro.webp",
-"desconto": 78,
-"em": "2026-12-17T20:21:37"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
