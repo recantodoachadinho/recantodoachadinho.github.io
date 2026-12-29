@@ -463,48 +463,12 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-"link": "https://magazineluiza.onelink.me/589508454/nkj9yyhm",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt/kabum/922165/2f4a1be0212118ecba9c1eab4ce3b1c5.jpeg",
-"desconto": 63,
-"em": "2026-12-28T11:20",
-"nova": true
-},
-{
-"titulo": "HD Externo WD Elements, 2TB, USB 3.0, Preto - WDBU6Y0020BBK",
-"link": "https://magazineluiza.onelink.me/589508454/28t2wmzs",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/hd-externo-wd-elements-2tb-usb-3-0-preto-wdbu6y0020bbk/kabum/93575/7624434ffdc95937e6b10e7087f90a6c.jpeg",
-"desconto": 25,
-"em": "2026-12-28T11:20",
-"nova": true
-},
-{
 "titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
 "link": "https://meli.la/2BRLkUi",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
 "desconto": 25,
 "em": "2026-12-28T11:19",
-"nova": true
-},
-{
-"titulo": "Cama Pet Caminha para Cachorro e Gato M/G Colchonete Acolchoado Lavável com Zíper e Bolsa Transporte - Bamboo",
-"link": "https://magazineluiza.onelink.me/589508454/ymxt9xkb",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/cama-pet-caminha-para-cachorro-e-gato-m-g-colchonete-acolchoado-lavavel-com-ziper-e-bolsa-transporte-bamboo/bamboobaby/ccpetprt-b/722a2ac934e5c746217ba6c085ea3d31.jpeg",
-"desconto": 37,
-"em": "2026-12-28T11:18",
-"nova": true
-},
-{
-"titulo": "Caminha Pet Dog Para Cachorro Ou Gato Grande 70x55cm Flora Rose - Lh Enxovais",
-"link": "https://magazineluiza.onelink.me/589508454/encgdt7w",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/caminha-pet-dog-para-cachorro-ou-gato-grande-70x55cm-flora-rose-lh-enxovais/lhenxovaispet/25810611-2023/2a4afb00b8548a642b43de0a84d8d811.jpeg",
-"desconto": 21,
-"em": "2026-12-28T11:18",
 "nova": true
 },
 {
