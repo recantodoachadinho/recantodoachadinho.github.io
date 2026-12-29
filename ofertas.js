@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
+"link": "https://magazineluiza.onelink.me/589508454/jijdel65",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g06-128gb-4gb-ram-8gb-ram-boost-azul-marinho-69-cam-50mp-selfie-8mp/magazineluiza/240552000/cced9c4197b9a9d974ad74a4de5589fc.jpg",
+"desconto": 10,
+"em": "2026-12-29T18:21:18"
+},
+{
 "titulo": "Maiô Transpassado Barriga Chapada Compressão Leve Modeladora",
 "link": "https://meli.la/2bdxcdz",
 "categoria": "Moda praia",
@@ -324,15 +332,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
-"link": "https://magazineluiza.onelink.me/589508454/jijdel65",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g06-128gb-4gb-ram-8gb-ram-boost-azul-marinho-69-cam-50mp-selfie-8mp/magazineluiza/240552000/cced9c4197b9a9d974ad74a4de5589fc.jpg",
-"desconto": 10,
-"em": "2026-12-29T12:46",
-"nova": true
-},
-{
 "titulo": "Carteira Masculina Slim Couro Legítimo Marca Bellvolpe",
 "link": "https://magazineluiza.onelink.me/589508454/iv2hsl3q",
 "categoria": "Acessórios de moda",
@@ -576,15 +575,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261a-mmbwyvoby39fa1",
 "desconto": 57,
 "em": "2026-12-28T18:29:15"
-},
-{
-"titulo": "Comedouro Elevado Duplo Para Cachorro Gato Cães Pet Tigela inox Bebedouro Alimentadores Ração Outros - Agillaser",
-"link": "https://magazineluiza.onelink.me/589508454/mvjkj57h",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-elevado-duplo-para-cachorro-gato-caes-pet-tigela-inox-bebedouro-alimentadores-racao-outros-agillaser/agiillaser/1017-unitario/971a329ba00dff3dd04bbe57914c2e80.jpeg",
-"desconto": 50,
-"em": "2026-12-28T18:20",
-"nova": true
 },
 {
 "titulo": "Cordão Para Celular Ajustável Alça Cordinha C/ Suporte Gurumania",
@@ -3056,14 +3046,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_882068-MLA115908784974_092026-O.webp",
 "desconto": 41,
 "em": "2026-12-17T20:00:14"
-},
-{
-"titulo": "Bolsa De Ombro Baguete Tiracolo Média Feminina Casual Cor Creme",
-"link": "https://meli.la/2Q3auWW",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_889997-MLA114598553008_082026-O.webp",
-"desconto": 61,
-"em": "2026-12-17T19:41:23"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
