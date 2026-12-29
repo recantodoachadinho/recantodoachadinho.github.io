@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Maiô Transpassado Barriga Chapada Compressão Leve Modeladora",
+"link": "https://meli.la/2bdxcdz",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_838002-MLB121601115708_122026-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
+"desconto": 54,
+"em": "2026-12-29T18:15:16"
+},
+{
 "titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
 "link": "https://meli.la/1tevwp5",
 "categoria": "Cosméticos",
@@ -190,15 +198,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_819855-MLB117088031865_092026-O-saida-de-praia-feminina-tule-curta-canga-pareo-verao.webp",
 "desconto": 40,
 "em": "2026-12-29T14:23",
-"nova": true
-},
-{
-"titulo": "Maiô Transpassado Barriga Chapada Compressão Leve Modeladora",
-"link": "https://meli.la/2bdxcdz",
-"categoria": "Moda praia",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_838002-MLB121601115708_122026-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
-"desconto": 54,
-"em": "2026-12-29T14:22",
 "nova": true
 },
 {
@@ -842,7 +841,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1qnBz9q",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_707640-MLB122026541463_112026-O-batom-avon-ultra-color-matte-fps30-36g.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-27T18:07",
 "nova": true
 },
@@ -851,7 +850,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2HLjRjF",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
-"desconto": 28,
+"desconto": "",
 "em": "2026-12-27T18:06",
 "nova": true
 },
@@ -3065,14 +3064,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_889997-MLA114598553008_082026-O.webp",
 "desconto": 61,
 "em": "2026-12-17T19:41:23"
-},
-{
-"titulo": "Kit  2  Regatas  Masculinas Dry Fitess Camisas DryFit  Masculino  Regata  Academia",
-"link": "https://s.shopee.com.br/60TzJ4g3Vl",
-"categoria": "Roupas masculinas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2qife9i6th91",
-"desconto": 42,
-"em": "2026-12-17T19:23:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
