@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Escorredor De Pratos Suspenso Organizador Pia Cozinha 3KAM",
+"link": "https://magazineluiza.onelink.me/589508454/kjkpfg1m",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/escorredor-de-pratos-suspenso-organizador-pia-cozinha-3kam/3kamstore/k016/4d1bb0f9386ca70f984a5aa53c929829.jpeg",
+"desconto": 42,
+"em": "2026-12-28T21:18",
+"nova": true
+},
+{
 "titulo": "Elástico de Treino Mini Band / Elástico Tensão Extensor Exercício Treino Funcional Fisioterapia em Casa",
 "link": "https://s.shopee.com.br/1qehz1QS8v",
 "categoria": "Fitness",
@@ -898,7 +907,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1Kb3URm",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
-"desconto": 33,
+"desconto": "",
 "em": "2026-12-26T21:06",
 "nova": true
 },
