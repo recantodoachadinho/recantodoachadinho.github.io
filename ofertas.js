@@ -1,5 +1,140 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Atacado 3 Calça Jeans Masculina Tradicional (sortidas) - Almix",
+"link": "https://magazineluiza.onelink.me/589508454/h6wpnwcw",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-atacado-3-calca-jeans-masculina-tradicional-sortidas-almix/almixconfeccoes/008caljeansmask5/b1b427e71a71ca96ad11c73bf8cba9ec.jpeg",
+"desconto": 12,
+"em": "2026-12-29T14:34",
+"nova": true
+},
+{
+"titulo": "Kit 10 Cuecas Lupo Original Boxer Em Algodão Box Masculina Cotton Adulto Atacado Confortável 523",
+"link": "https://magazineluiza.onelink.me/589508454/1rcgfztz",
+"categoria": "Roupas masculinas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-10-cuecas-lupo-original-boxer-em-algodao-box-masculina-cotton-adulto-atacado-confortavel-523/lojatotalmobile/10cuecalupo-523-gg-pretas/b2b1619d198269bf422eb66a3737fc5d.jpeg",
+"desconto": 47,
+"em": "2026-12-29T14:34",
+"nova": true
+},
+{
+"titulo": "Bicicleta Infantil Aro 12 Nathor Marvel Homem Aranha",
+"link": "https://meli.la/2Tqnx8J",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_612246-MLA123144266969_122026-O.webp",
+"desconto": 35,
+"em": "2026-12-29T14:32",
+"nova": true
+},
+{
+"titulo": "Máscara de Cílios Guava Skincare Alonga e Esculpe Preto 8ml",
+"link": "https://meli.la/1Ci5gBi",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831636-MLA89390150240_082025-O.webp",
+"desconto": 20,
+"em": "2026-12-29T14:31",
+"nova": true
+},
+{
+"titulo": "BATOM LÍQUIDO PINK PEÔNIA NIINA SECRETS SKINNY MATTE 5ML Eudora",
+"link": "https://magazineluiza.onelink.me/589508454/y76ncbj0",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/batom-liquido-pink-peonia-niina-secrets-skinny-matte-5ml-eudora/noaperfumariaebeleza/noa32659874/51a9a495e1f5866a2659e6188457f5a8.jpeg",
+"desconto": 30,
+"em": "2026-12-29T14:30",
+"nova": true
+},
+{
+"titulo": "Batom Matte Lipstick M.A.C - MACximal",
+"link": "https://magazineluiza.onelink.me/589508454/cztufn3z",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/batom-matte-lipstick-m-a-c-macximal/epocacosmeticos-integra/82780/e9b6d37df4c4671dda2ab791ca984d5d.jpeg",
+"desconto": 23,
+"em": "2026-12-29T14:29",
+"nova": true
+},
+{
+"titulo": "Shampoo Bio Extratus Pós Química Abacate 1L",
+"link": "https://magazineluiza.onelink.me/589508454/qv2wgryb",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/shampoo-bio-extratus-pos-quimica-abacate-1l/luminecosmeticos/sp734/6caac2786d52d64a721010a9c100b314.jpeg",
+"desconto": 58,
+"em": "2026-12-29T14:29",
+"nova": true
+},
+{
+"titulo": "Aneethun Linha A Shampoo Hidratante 1000ml",
+"link": "https://magazineluiza.onelink.me/589508454/ok3fya01",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/aneethun-linha-a-shampoo-hidratante-1000ml/docebelezaloja/5395/f2a0b54e7dcc17954ddf49aebf146ae0.jpeg",
+"desconto": 36,
+"em": "2026-12-29T14:27",
+"nova": true
+},
+{
+"titulo": "Maiô Macaquinho Hidroginástica E Natação Xtra Life Feminino",
+"link": "https://meli.la/2GqtRWq",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_844812-MLB115400114678_082026-O-mai-macaquinho-hidroginastica-e-nataco-xtra-life-feminino.webp",
+"desconto": 11,
+"em": "2026-12-29T14:23",
+"nova": true
+},
+{
+"titulo": "Maiô Hidroginástica Natação + Touca Brinde",
+"link": "https://meli.la/12ccCRb",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_952976-MLB92393247249_092025-O-mai-hidroginastica-nataco-touca-brinde.webp",
+"desconto": 21,
+"em": "2026-12-29T14:23",
+"nova": true
+},
+{
+"titulo": "Saída De Praia Feminina Tule Curta Canga Pareô Verão",
+"link": "https://meli.la/2XGj9kR",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_819855-MLB117088031865_092026-O-saida-de-praia-feminina-tule-curta-canga-pareo-verao.webp",
+"desconto": 40,
+"em": "2026-12-29T14:23",
+"nova": true
+},
+{
+"titulo": "Maiô Transpassado Barriga Chapada Compressão Leve Modeladora",
+"link": "https://meli.la/2bdxcdz",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_838002-MLB121601115708_122026-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
+"desconto": 54,
+"em": "2026-12-29T14:22",
+"nova": true
+},
+{
+"titulo": "Canga de Praia Marujá Beach de Viscolinho Branca com Franjas",
+"link": "https://meli.la/2FFPMp4",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_643128-MLA112546078088_062026-O.webp",
+"desconto": 19,
+"em": "2026-12-29T14:22",
+"nova": true
+},
+{
+"titulo": "Sunga Puma Swim Brief II Preta",
+"link": "https://magazineluiza.onelink.me/589508454/8sx7guqf",
+"categoria": "Moda praia",
+"imagem": "https://a-static.mlcdn.com.br/470x352/sunga-puma-swim-brief-ii-preta/futfanaticsoficial/90876-1557849/bb12173a4411365f4daaf30da96ffadb.jpeg",
+"desconto": 31,
+"em": "2026-12-29T14:18",
+"nova": true
+},
+{
+"titulo": "Biquíni Feminino Plus Size de Aro Sem Bojo Com Calcinha BomBom e Fio Duplo Estampado Canelado - Penelópe Joy",
+"link": "https://magazineluiza.onelink.me/589508454/ri93jajx",
+"categoria": "Moda praia",
+"imagem": "https://a-static.mlcdn.com.br/470x352/biquini-feminino-plus-size-de-aro-sem-bojo-com-calcinha-bombom-e-fio-duplo-estampado-canelado-penelope-joy/lojamultmix/15835188457/1855477b2508fcdb639f0eb1c07489f9.jpeg",
+"desconto": 39,
+"em": "2026-12-29T14:18",
+"nova": true
+},
+{
 "titulo": "Kit Blocos Magnéticos Peças De Montar Construção Brinquedo",
 "link": "https://meli.la/2dYEcts",
 "categoria": "Kids",
@@ -423,15 +558,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-msoi1uwn6wat97",
 "desconto": 56,
 "em": "2026-12-28T14:40:40"
-},
-{
-"titulo": "Kit 3 Creolina Desinfetante Creo Linhal 900ml",
-"link": "https://magazineluiza.onelink.me/589508454/zyc8ka1v",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-3-creolina-desinfetante-creo-linhal-900ml/skilodistribuidora/kit-com-tres-creolina/7055b80e9ce5e528594f0b2fd608e999.jpeg",
-"desconto": 22,
-"em": "2026-12-28T14:20",
-"nova": true
 },
 {
 "titulo": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
