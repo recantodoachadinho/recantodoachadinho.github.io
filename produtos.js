@@ -1,5 +1,6 @@
 // Catálogo da bio. O mais novo fica em cima. Campos: nome, categoria, descricao (1 linha), palavra (a do vídeo), link (afiliado), imagem (em img/), data (aaaa-mm-dd).
 window.PRODUTOS = [
+  {nome: "Porta-detergente com dispenser", categoria: "Cozinha", descricao: "Reservatório de 550 ml com lugar para a esponja na frente; 21 x 12 x 9,5 cm, já vem montado.", palavra: "DETERGENTE", link: "https://s.shopee.com.br/1qeQDoxKif", imagem: "img/porta-detergente.jpg", data: "2026-12-29"},
   {nome: "Escova secadora Britânia", categoria: "Beleza", descricao: "Seca e modela ao mesmo tempo; 1300 W, placa de cerâmica, cabo giratório e chave de 127 ou 220 V.", palavra: "SECADORA", link: "https://meli.la/2NRVZ8a", imagem: "img/escova-secadora.jpg", data: "2026-12-29"},
   {nome: "Copo térmico de 1,2 litro", categoria: "Cozinha", descricao: "Aço inox com parede dupla; gelado por até 24 h e quente por até 12 h, com alça, canudo e escovinha.", palavra: "COPO", link: "https://vt.tiktok.com/ZS9mLJCxv24nb-nAMJ1/", imagem: "img/copo-termico.jpg", data: "2026-12-29"},
   {nome: "Luminária de mesa articulada", categoria: "Casa", descricao: "Braço que sobe e desce, de metal, com base e garra para prender na mesa; até 68 cm de altura.", palavra: "LUMINÁRIA", link: "https://meli.la/1GHmGqF", imagem: "img/luminaria-articulada.jpg", data: "2026-12-28"},
