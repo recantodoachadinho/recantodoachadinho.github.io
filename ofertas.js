@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "500ML FAZ 25 LITROS DE DESINFETANTE CONCENTRADO | VARIAS FRAGRÂNCIAS",
+"link": "https://s.shopee.com.br/9AREUshmgO",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-muc54z2c8emba4",
+"desconto": 40,
+"em": "2026-12-29T11:31:17"
+},
+{
 "titulo": "Filtro Bebedouro Gato New Pet Reposição 4 Unidades Filtragem 3 Camadas",
 "link": "https://meli.la/2fAJv8w",
 "categoria": "Petshop",
@@ -443,24 +451,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
 "desconto": 64,
 "em": "2026-12-28T11:42:26"
-},
-{
-"titulo": "Kit 2 Pulseira Feminina Banhadas Prata 925 6 fios e Laminada - Papillon Semi Jóias",
-"link": "https://magazineluiza.onelink.me/589508454/f5q4iunq",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-2-pulseira-feminina-banhadas-prata-925-6-fios-e-laminada-papillon-semi-joias/papillonsemijoias/7898601702446/d95f47674cc6501ecb66a67f8118e70f.jpeg",
-"desconto": 20,
-"em": "2026-12-28T11:22",
-"nova": true
-},
-{
-"titulo": "Integralmedica Creatina Hardcore 350 g Limão Creatina Monohidratada, Zero Açúcar, Sem Glúten",
-"link": "https://magazineluiza.onelink.me/589508454/w1xyisuf",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/integralmedica-creatina-hardcore-350-g-limao-creatina-monohidratada-zero-acucar-sem-gluten/lojaoficialintegralmedica/77757/173948e1c3f642187e54c25138b35e4d.jpeg",
-"desconto": 32,
-"em": "2026-12-28T11:21",
-"nova": true
 },
 {
 "titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
@@ -2957,14 +2947,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_815477-MLA99984689331_112025-V.webp",
 "desconto": "",
 "em": "2026-12-17T11:01:11"
-},
-{
-"titulo": "4 Peças Sutiã Com Bojo Básico Sutiã Feminino Sutian Com Bojo Sutiã",
-"link": "https://s.shopee.com.br/4VfBa9vhWP",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms90xjajo6x098",
-"desconto": "",
-"em": "2026-12-17T10:33:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
