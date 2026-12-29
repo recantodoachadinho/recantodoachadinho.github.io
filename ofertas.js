@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Ração Special Dog Premium Carne para Cães Adultos - Manfrim",
+"link": "https://magazineluiza.onelink.me/589508454/g7xceosr",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-special-dog-premium-carne-para-caes-adultos-manfrim/petshopsaudeanimal/69b36da6066911efb6c04201ac185034/f2c6d350b50fd0fa21302c2c0cd45978.jpeg",
+"desconto": 23,
+"em": "2026-12-29T20:13:42"
+},
+{
 "titulo": "Edredom Queen Percal 400 Fios Grosso Super Casal Hotel Size",
 "link": "https://meli.la/27pY1w5",
 "categoria": "Casa",
@@ -345,15 +353,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/racao-dog-chow-para-caes-adultos-de-porte-medio-e-grande-sabor-carne-frango-e-arroz-15kg/petz/10002310000180/c9855810d976644f9df6b21c2b64ebe7.jpeg",
 "desconto": 15,
 "em": "2026-12-29T13:20",
-"nova": true
-},
-{
-"titulo": "Ração Special Dog Premium Carne para Cães Adultos - Manfrim",
-"link": "https://magazineluiza.onelink.me/589508454/g7xceosr",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-special-dog-premium-carne-para-caes-adultos-manfrim/petshopsaudeanimal/69b36da6066911efb6c04201ac185034/f2c6d350b50fd0fa21302c2c0cd45978.jpeg",
-"desconto": 23,
-"em": "2026-12-29T13:19",
 "nova": true
 },
 {
@@ -3065,14 +3064,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_914162-MLB101583521844_122025-O-short-cargo-sarja-premium-bermuda-short-masculino-streetwear.webp",
 "desconto": 50,
 "em": "2026-12-18T09:37:22"
-},
-{
-"titulo": "Kit 3 pulseiras de luxo femininas: pulseira com nó de coração + pulseira com brilho + pulseira com zircônias",
-"link": "https://s.shopee.com.br/5VXis6AiqD",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-mc9a4mau4pllf5",
-"desconto": 68,
-"em": "2026-12-18T09:22:41"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
