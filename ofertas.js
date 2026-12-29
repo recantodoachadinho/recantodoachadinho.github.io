@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Short Masculino Neon Bermuda Praia Mauricinho Jr Rf. 001",
+"link": "https://meli.la/2KSJMMJ",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_834426-MLB115002725630_082026-O-short-masculino-neon-bermuda-praia-mauricinho-jr-rf-001.webp",
+"desconto": 43,
+"em": "2026-12-29T19:44",
+"nova": true
+},
+{
 "titulo": "Sachê Golden Gourmet p/ Gatos - Caixa c/ 20 un 70g– Alimento Úmido de Sabores Diversos - Validade Longa",
 "link": "https://s.shopee.com.br/gSm5a1OVp",
 "categoria": "Petshop",
