@@ -1,5 +1,58 @@
 window.OFERTAS = [
 {
+"titulo": "Mala de Viagem 10KG Rodas 360° Removíveis Padrão ANAC",
+"link": "https://s.shopee.com.br/6fjyy844fb",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mvdmz0pz1qm8fb",
+"desconto": 32,
+"em": "2026-12-29T17:00:22"
+},
+{
+"titulo": "Desinfetante Lysoform Uso Geral Original 5l",
+"link": "https://magazineluiza.onelink.me/589508454/24gk7af5",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/desinfetante-lysoform-uso-geral-original-5l/lojasages/14247/ff4b6d603a5081df1048eecff82614fc.jpeg",
+"desconto": 20,
+"em": "2026-12-29T14:44",
+"nova": true
+},
+{
+"titulo": "Kit 3 Creolina Desinfetante Creo Linhal 900ml",
+"link": "https://magazineluiza.onelink.me/589508454/2i122cce",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-3-creolina-desinfetante-creo-linhal-900ml/skilodistribuidora/kit-com-tres-creolina/7055b80e9ce5e528594f0b2fd608e999.jpeg",
+"desconto": 22,
+"em": "2026-12-29T14:43",
+"nova": true
+},
+{
+"titulo": "Bebida Láctea UHT YoPRO 15g de Proteínas - Chocolate 250ml 12 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/pgpicmal",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bebida-lactea-uht-yopro-15g-de-proteinas-chocolate-250ml-12-unidades/magazineluiza/237083500/b54fcc0eaad2a997ab90638c09189059.jpg",
+"desconto": 41,
+"em": "2026-12-29T14:37",
+"nova": true
+},
+{
+"titulo": "Sutiã Lupo Original Loba Sem Costura Soutien Reforçado Top Confort Plus Com Bojo Removível 41901",
+"link": "https://magazineluiza.onelink.me/589508454/pmeoc5kw",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/sutia-lupo-original-loba-sem-costura-soutien-reforcado-top-confort-plus-com-bojo-removivel-41901/lojatotalmobile/sutia-loba-41901-preto-gg/39a4d9e2e551dd1bdb1f9bd42d97ef7b.jpeg",
+"desconto": 26,
+"em": "2026-12-29T14:36",
+"nova": true
+},
+{
+"titulo": "Sutiã Lupo Original Loba Top Sem Costura Microfibra Sem Bojo Soutien Confort Plus Confortável 41300",
+"link": "https://magazineluiza.onelink.me/589508454/zcuorqfu",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/sutia-lupo-original-loba-top-sem-costura-microfibra-sem-bojo-soutien-confort-plus-confortavel-41300/lojatotalmobile/sutia-loba-41300-nude-g/2c9c0e0e4eea013e52e386741f7d5caa.jpeg",
+"desconto": 27,
+"em": "2026-12-29T14:35",
+"nova": true
+},
+{
 "titulo": "Kit Atacado 3 Calça Jeans Masculina Tradicional (sortidas) - Almix",
 "link": "https://magazineluiza.onelink.me/589508454/h6wpnwcw",
 "categoria": "Roupas masculinas",
@@ -832,7 +885,7 @@ window.OFERTAS = [
 "link": "https://meli.la/21VKrGH",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
-"desconto": 57,
+"desconto": "",
 "em": "2026-12-27T16:06",
 "nova": true
 },
@@ -841,7 +894,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1NDuTuR",
 "categoria": "Roupas femininas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_939131-MLB121389215977_112026-O-suti-plus-size-base-cruzada-reforcado-up-cbojo-do-p-ao-56.webp",
-"desconto": 25,
+"desconto": "",
 "em": "2026-12-27T16:05",
 "nova": true
 },
@@ -3029,14 +3082,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msxrsvoq639ha8",
 "desconto": "",
 "em": "2026-12-17T14:51:11"
-},
-{
-"titulo": "KIT 2 Body Feminino Um Ombro Body Drapeado Elegante Body Feminino Manga Mula Body Feminino Estiloso",
-"link": "https://s.shopee.com.br/3VmeWUF62O",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrgfvw74ef4704",
-"desconto": "",
-"em": "2026-12-17T14:43:57"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
