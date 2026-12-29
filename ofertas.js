@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
+"link": "https://meli.la/1xXNWaS",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_746183-MLA112569438669_062026-O.webp",
+"desconto": 55,
+"em": "2026-12-29T12:28:16"
+},
+{
 "titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
 "link": "https://meli.la/12xc1ox",
 "categoria": "Acessórios de moda",
@@ -363,93 +371,12 @@ window.OFERTAS = [
 "em": "2026-12-28T12:38:42"
 },
 {
-"titulo": "Serra Tico-Tico Philco Force PTT01 450W 3000GPM",
-"link": "https://magazineluiza.onelink.me/589508454/cossb29o",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/serra-tico-tico-philco-force-ptt01-450w-3000gpm/philcooficial/2179/e830cbce23aef1d548d07ac30bf8bea7.jpeg",
-"desconto": 18,
-"em": "2026-12-28T12:25",
-"nova": true
-},
-{
-"titulo": "Kit Furadeira Parafusadeira Bosch Gsb 450 Re Broca Bits 110v",
-"link": "https://magazineluiza.onelink.me/589508454/olf4qrb4",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-furadeira-parafusadeira-bosch-gsb-450-re-broca-bits-110v/casaferramentas/gsb450-127-xline33pc/16fc0c4d688fa4b2055015a1c6cf5391.jpeg",
-"desconto": 15,
-"em": "2026-12-28T12:25",
-"nova": true
-},
-{
-"titulo": "Ventilador Mondial Super Power VSP-30-B 30cm 6 Pas 3 Velocidades 60W",
-"link": "https://magazineluiza.onelink.me/589508454/yomq906f",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/ventilador-mondial-super-power-vsp-30-b-30cm-6-pas-3-velocidades-60w/magazineluiza/231203700/30f2131122c301ac27f1c6d5b9e0ac75.jpg",
-"desconto": 31,
-"em": "2026-12-28T12:24",
-"nova": true
-},
-{
-"titulo": "Mala de Bordo Viagem Pequena ABS - (55 x 35 x 22cm) C/ 4 Rodinhas 360º - (Regulamentação ANAC) Prata - EAGLE",
-"link": "https://magazineluiza.onelink.me/589508454/vk6cs1df",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/mala-de-bordo-viagem-pequena-abs-55-x-35-x-22cm-c-4-rodinhas-360o-regulamentacao-anac-prata-eagle/eaglebags/as52pt20b/5af1da44f4f3af1cf375dd5122babfa6.jpeg",
-"desconto": 70,
-"em": "2026-12-28T12:23",
-"nova": true
-},
-{
 "titulo": "Cozinha Infantil Completa Com Luz E Som Acessórios Sai Água Rosa",
 "link": "https://meli.la/2CXFSyo",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLA108936306687_032026-O.webp",
 "desconto": 49,
 "em": "2026-12-28T12:22",
-"nova": true
-},
-{
-"titulo": "100% Whey Protein Concentrado Max Titanium 900g - Baunilha",
-"link": "https://magazineluiza.onelink.me/589508454/ieael1ht",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/100-whey-protein-concentrado-max-titanium-900g-baunilha/magazineluiza/230921000/dda4d7d4efc5b67efb2e0aaac6d837ad.jpg",
-"desconto": 37,
-"em": "2026-12-28T12:22",
-"nova": true
-},
-{
-"titulo": "Chinelo Slide Infantil Masculino Molekinho 2417.100 - Chumbo - 27/28",
-"link": "https://magazineluiza.onelink.me/589508454/as1lo298",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/chinelo-slide-infantil-masculino-molekinho-2417-100-chumbo-27-28/sarahcalcados/207675/9dc57357a01bfaf9ca27c321632eba83.jpeg",
-"desconto": 43,
-"em": "2026-12-28T12:21",
-"nova": true
-},
-{
-"titulo": "Ração Quatree Supreme Para Gatos Castrados Salmão e Batata Doce Kit Unitário 1KG",
-"link": "https://magazineluiza.onelink.me/589508454/47t81aiv",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-gatos-castrados-salmao-e-batata-doce-kit-unitario-1kg/gabaodistribuidoradeprodutospara/2-12/cd5c0b4387dd7c692640b6f2eec26af5.jpeg",
-"desconto": 11,
-"em": "2026-12-28T12:20",
-"nova": true
-},
-{
-"titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
-"link": "https://magazineluiza.onelink.me/589508454/svic80ox",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g06-128gb-4gb-ram-8gb-ram-boost-azul-marinho-69-cam-50mp-selfie-8mp/magazineluiza/240552000/cced9c4197b9a9d974ad74a4de5589fc.jpg",
-"desconto": 10,
-"em": "2026-12-28T12:18",
-"nova": true
-},
-{
-"titulo": "Smartphone Motorola Moto g47 256GB 5G 12GB (4GB RAM + 8GB RAM Boost) Grafite 6,7\" Câm. Dupla Selfie 32MP",
-"link": "https://magazineluiza.onelink.me/589508454/oz7daa5t",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/smartphone-motorola-moto-g47-256gb-5g-12gb-4gb-ram-8gb-ram-boost-grafite-67-cam-dupla-selfie-32mp/magazineluiza/241918500/19a7dfbd158656340f0bfccb4164b885.jpg",
-"desconto": 20,
-"em": "2026-12-28T12:18",
 "nova": true
 },
 {
@@ -2923,14 +2850,6 @@ window.OFERTAS = [
 "em": "2026-12-17T12:24:11"
 },
 {
-"titulo": "HUB 7 em 1 Tipo C USB HDTV 4K 30Hz Vídeo USB 3.0 USB 2.0 SD TF Cartão Slot Leitor de Dados USB-C",
-"link": "https://s.shopee.com.br/6AnPOr6yMc",
-"categoria": "Informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7reou-m887g2jwc2dx3f",
-"desconto": "",
-"em": "2026-12-17T11:58:11"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -2980,15 +2899,6 @@ window.OFERTAS = [
 "link": "https://meli.la/1WdLpPm",
 "categoria": "Casa",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_880380-MLA112602247810_062026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Leite De Coco Em Pó 1kg -  100% Puro Premium",
-"link": "https://meli.la/2XKPWkv",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_832652-MLB42377273476_062020-O-leite-de-coco-em-po-1kg---100-puro-premium.webp",
 "desconto": "",
 "em": "",
 "nova": true
@@ -3061,15 +2971,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2D6HGHm",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_734766-MLA121995990351_112026-O.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
-"link": "https://meli.la/1xXNWaS",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_746183-MLA112569438669_062026-O.webp",
 "desconto": "",
 "em": "",
 "nova": true
