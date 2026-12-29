@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Café em Cápsula Nescafé Dolce Gusto Expresso 10 Unidades",
+"link": "https://meli.la/2kp6wfD",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_625151-MLA109868330445_032026-O.webp",
+"desconto": 28,
+"em": "2026-12-29T20:22:14"
+},
+{
 "titulo": "Ração Special Dog Premium Carne para Cães Adultos - Manfrim",
 "link": "https://magazineluiza.onelink.me/589508454/g7xceosr",
 "categoria": "Petshop",
@@ -468,15 +476,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/notebook-positivo-vision-c14-lumina-bar-intel-celeron-4gb-128gb-emmc-14-hd-windows-11-microsoft-36/magazineluiza/237689600/1c77d3aead3e471639d62566524f3bcd.jpg",
 "desconto": 24,
 "em": "2026-12-29T12:42",
-"nova": true
-},
-{
-"titulo": "Café em Cápsula Nescafé Dolce Gusto Expresso 10 Unidades",
-"link": "https://meli.la/2kp6wfD",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_625151-MLA109868330445_032026-O.webp",
-"desconto": 28,
-"em": "2026-12-29T12:41",
 "nova": true
 },
 {
@@ -3056,14 +3055,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mudyx27g75kxc0",
 "desconto": 45,
 "em": "2026-12-18T09:59:39"
-},
-{
-"titulo": "Short Cargo Sarja Premium Bermuda Short Masculino Streetwear",
-"link": "https://meli.la/1g6FFkM",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_914162-MLB101583521844_122025-O-short-cargo-sarja-premium-bermuda-short-masculino-streetwear.webp",
-"desconto": 50,
-"em": "2026-12-18T09:37:22"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
