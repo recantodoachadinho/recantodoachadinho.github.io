@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Multivitamínico Mulher Az Com Coenzima Q10 60 Cápsulas Ecomedi",
+"link": "https://s.shopee.com.br/BWW1cZyg0",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mwkgjynxx81t01",
+"desconto": 41,
+"em": "2026-12-29T13:14:17"
+},
+{
 "titulo": "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade Red Girl Titorion",
 "link": "https://s.shopee.com.br/7VJ6crKPNW",
 "categoria": "Informática",
@@ -851,7 +859,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1aG9FD5",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_767783-MLA81331853932_122024-O.webp",
-"desconto": 10,
+"desconto": "",
 "em": "2026-12-27T13:07",
 "nova": true
 },
@@ -860,7 +868,7 @@ window.OFERTAS = [
 "link": "https://meli.la/26HfC8E",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_931835-MLA116582255427_082026-O.webp",
-"desconto": 17,
+"desconto": "",
 "em": "2026-12-27T13:06",
 "nova": true
 },
@@ -2975,14 +2983,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mv1m4wq3vjlv7c",
 "desconto": "",
 "em": "2026-12-17T13:35:12"
-},
-{
-"titulo": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
-"link": "https://meli.la/23YKjZJ",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_944970-MLA99949674111_112025-O.webp",
-"desconto": "",
-"em": "2026-12-17T13:06:28"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
