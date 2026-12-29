@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+"link": "https://meli.la/1tevwp5",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
+"desconto": 35,
+"em": "2026-12-29T17:58:28"
+},
+{
 "titulo": "Amaciante Downy Concentrado Brisa Suave 1,5L",
 "link": "https://magazineluiza.onelink.me/589508454/nldg25m0",
 "categoria": "Mercado",
@@ -2267,15 +2275,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
-"link": "https://meli.la/1tevwp5",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
-"desconto": "",
-"em": "2026-12-22T10:51",
-"nova": true
-},
-{
 "titulo": "Massa Penne Rigate Italiana Antico Molino Macarrão Pene 500g",
 "link": "https://meli.la/2cggJ1z",
 "categoria": "Mercado",
@@ -3074,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2qife9i6th91",
 "desconto": 42,
 "em": "2026-12-17T19:23:17"
-},
-{
-"titulo": "Kit Abajur Luminária De Mdf Para Quarto/Sala Madeira Luminária Mesa",
-"link": "https://s.shopee.com.br/40iq62fQhN",
-"categoria": "Casa",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv664x89ea69e5",
-"desconto": 48,
-"em": "2026-12-17T19:03:34"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
