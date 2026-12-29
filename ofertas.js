@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
+"link": "https://meli.la/12xc1ox",
+"categoria": "Acessórios de moda",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_812719-MLB92851761813_092025-O-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.webp",
+"desconto": 40,
+"em": "2026-12-29T11:50:14"
+},
+{
 "titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
 "link": "https://meli.la/2WkCM8b",
 "categoria": "Informática",
@@ -518,15 +526,6 @@ window.OFERTAS = [
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_763039-MLB115688299732_092026-O-kit-2-bone-basico-liso-aba-curva-ajustavel-unissex-baseball.webp",
 "desconto": 32,
-"em": "2026-12-28T10:18",
-"nova": true
-},
-{
-"titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
-"link": "https://meli.la/12xc1ox",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_812719-MLB92851761813_092025-O-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.webp",
-"desconto": 40,
 "em": "2026-12-28T10:18",
 "nova": true
 },
@@ -2930,14 +2929,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reou-m887g2jwc2dx3f",
 "desconto": "",
 "em": "2026-12-17T11:58:11"
-},
-{
-"titulo": "Foxbox Relógio digital masculino Marca Masculino Ouro Inoxidável Relógio À Prova D 'Água Relógio Masculino Dual Display",
-"link": "https://s.shopee.com.br/AKcyUjik0Z",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zud-mmjv3a0isirmb0",
-"desconto": "",
-"em": "2026-12-17T11:09:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
