@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Colchonete Dobrável Azul Forte Espumas Impermeável para Academia e Yoga",
+"link": "https://meli.la/1SGSg79",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_873659-MLA112358742966_062026-O.webp",
+"desconto": 14,
+"em": "2026-12-29T10:26:21"
+},
+{
 "titulo": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem fio TWS, Preto",
 "link": "https://meli.la/2kwNQ65",
 "categoria": "Celular",
@@ -39,15 +47,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_729622-MLA119240599774_112026-O.webp",
 "desconto": 32,
 "em": "2026-12-28T20:22:15"
-},
-{
-"titulo": "Colchonete Dobrável Azul Forte Espumas Impermeável para Academia e Yoga",
-"link": "https://meli.la/1SGSg79",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_873659-MLA112358742966_062026-O.webp",
-"desconto": 14,
-"em": "2026-12-28T20:18",
-"nova": true
 },
 {
 "titulo": "Quebra-cabeça Magnético Infantil, Vestir Princesa 3-6 Anos Meninos e Meninas Brinquedo Educativo",
@@ -3029,14 +3028,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mrqmdjps44jq16",
 "desconto": "",
 "em": "2026-12-17T10:05:19"
-},
-{
-"titulo": "Bastão Tripé 1.75m  para Celular Live Video + Controle Bluetooth Para Gravar Video Clips Ml",
-"link": "https://s.shopee.com.br/AUwOnDuvbW",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
-"desconto": "",
-"em": "2026-12-17T09:12:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
