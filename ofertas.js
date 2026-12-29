@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
+"link": "https://s.shopee.com.br/5AvBTuGYX3",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
+"desconto": 37,
+"em": "2026-12-29T20:37:16"
+},
+{
 "titulo": "Café em Cápsula Nescafé Dolce Gusto Expresso 10 Unidades",
 "link": "https://meli.la/2kp6wfD",
 "categoria": "Mercado",
@@ -3047,14 +3055,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mqlcw6tdf9ql3e",
 "desconto": 62,
 "em": "2026-12-18T10:05:30"
-},
-{
-"titulo": "MecPet Caixa De Transporte N1 Cachorro Gato Pet Pequeno Porte Porta Com Trava MEC LINHA BLACK Produto Novo",
-"link": "https://s.shopee.com.br/1CmK3LFH7",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mudyx27g75kxc0",
-"desconto": 45,
-"em": "2026-12-18T09:59:39"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
