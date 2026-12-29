@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem fio TWS, Preto",
+"link": "https://meli.la/2kwNQ65",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_760745-MLA95700724020_102025-O.webp",
+"desconto": 46,
+"em": "2026-12-29T08:02:34"
+},
+{
 "titulo": "Escorredor De Pratos Suspenso Organizador Pia Cozinha 3KAM",
 "link": "https://magazineluiza.onelink.me/589508454/kjkpfg1m",
 "categoria": "Casa",
@@ -80,15 +88,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-elevado-duplo-para-cachorro-gato-caes-pet-tigela-inox-bebedouro-alimentadores-racao-outros-agillaser/agiillaser/1017-unitario/971a329ba00dff3dd04bbe57914c2e80.jpeg",
 "desconto": 50,
 "em": "2026-12-28T18:20",
-"nova": true
-},
-{
-"titulo": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem fio TWS, Preto",
-"link": "https://meli.la/2kwNQ65",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_760745-MLA95700724020_102025-O.webp",
-"desconto": 46,
-"em": "2026-12-28T18:18",
 "nova": true
 },
 {
@@ -3038,14 +3037,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
 "desconto": "",
 "em": "2026-12-17T09:12:11"
-},
-{
-"titulo": "Pacotão 300g  Biscoito Mineiro Amenteigado Vários Sabores - P&P Biscoitos de Minas Gerais",
-"link": "https://s.shopee.com.br/60TzN3HYcJ",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mumglhu2ttdv64",
-"desconto": "",
-"em": "2026-12-17T08:40:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
