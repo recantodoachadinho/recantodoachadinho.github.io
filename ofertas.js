@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
+"link": "https://meli.la/1UTYgS7",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_646464-MLA112810161826_072026-O.webp",
+"desconto": 27,
+"em": "2026-12-29T10:33:15"
+},
+{
 "titulo": "Colchonete Dobrável Azul Forte Espumas Impermeável para Academia e Yoga",
 "link": "https://meli.la/1SGSg79",
 "categoria": "Fitness",
@@ -132,15 +140,6 @@ window.OFERTAS = [
 "em": "2026-12-28T17:37:52"
 },
 {
-"titulo": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
-"link": "https://meli.la/1UTYgS7",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_646464-MLA112810161826_072026-O.webp",
-"desconto": 27,
-"em": "2026-12-28T17:18",
-"nova": true
-},
-{
 "titulo": "Jogo 13 pçs Broca Metal 1.5mm a 6.5mm",
 "link": "https://s.shopee.com.br/6AngsVMPoJ",
 "categoria": "Ferramentas",
@@ -155,15 +154,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_797897-MLA116198687211_082026-O.webp",
 "desconto": 41,
 "em": "2026-12-28T16:02:24"
-},
-{
-"titulo": "Secador De Cabelos Taiff Black Íon 2000w Cor Preto",
-"link": "https://meli.la/1yZP2DN",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_807282-MLA100067067591_122025-O.webp",
-"desconto": 43,
-"em": "2026-12-28T15:18",
-"nova": true
 },
 {
 "titulo": "Cronograma Capilar - Máscaras Lola Morte Súbita 450g Danos Vorazes 450g Rapunzel 450g",
@@ -3020,14 +3010,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2kklpwdfk75c",
 "desconto": "",
 "em": "2026-12-17T10:26:11"
-},
-{
-"titulo": "Boneca Bebê Reborn Menina 100% Silicone Realista Princesa Reborn",
-"link": "https://s.shopee.com.br/5AutdZSIol",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mrqmdjps44jq16",
-"desconto": "",
-"em": "2026-12-17T10:05:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
