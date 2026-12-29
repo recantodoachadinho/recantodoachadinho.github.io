@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Lixadeira Profissional Orbital Bosch Professional Gss 140 06012a80e1 220v Azul",
+"link": "https://meli.la/1Uk6aYG",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_608335-MLA99937157039_112025-O.webp",
+"desconto": 12,
+"em": "2026-12-29T12:39:17"
+},
+{
 "titulo": "Kit 3 Amaciante de Roupas Concentrado Chá Branco Coala Laundry 1l",
 "link": "https://meli.la/1xXNWaS",
 "categoria": "Mercado",
@@ -419,15 +427,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
 "desconto": 34,
 "em": "2026-12-28T10:22:40"
-},
-{
-"titulo": "Lixadeira Profissional Orbital Bosch Professional Gss 140 06012a80e1 220v Azul",
-"link": "https://meli.la/1Uk6aYG",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_608335-MLA99937157039_112025-O.webp",
-"desconto": 12,
-"em": "2026-12-28T10:19",
-"nova": true
 },
 {
 "titulo": "Soprador Termico 1500w Gamma G1935/br1 Cor Azul",
@@ -2840,14 +2839,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-9qcs89wfohjvee",
 "desconto": "",
 "em": "2026-12-17T12:55:33"
-},
-{
-"titulo": "Kit De Ferramentas 46 Peças Jogo De Soquetes Chave Catraca Reversível Com Maleta Jogo De Ferramentas Completo",
-"link": "https://s.shopee.com.br/9AQzi3GqUB",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4d-ltzo0tubjqx355",
-"desconto": "",
-"em": "2026-12-17T12:24:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
