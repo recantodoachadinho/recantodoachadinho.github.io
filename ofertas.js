@@ -1,5 +1,50 @@
 window.OFERTAS = [
 {
+"titulo": "Boneca Bebê Reborn Gatinha Realista 48cm Silicone Conjunto de Roupa Chupeta Mamadeira e Pelúcia - Original P",
+"link": "https://magazineluiza.onelink.me/589508454/gnv23o4s",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/boneca-bebe-reborn-gatinha-realista-48cm-silicone-conjunto-de-roupa-chupeta-mamadeira-e-pelucia-original-p/villageecommerce/ig-520/c946c79632c082309a326076cb314ea9.jpeg",
+"desconto": 56,
+"em": "2026-12-29T13:22",
+"nova": true
+},
+{
+"titulo": "Ração Quatree Supreme para Cães Adultos de Porte Médio e Grande Sabor Frango e Batata Doce - 15kg",
+"link": "https://magazineluiza.onelink.me/589508454/1zicgf2y",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-caes-adultos-de-porte-medio-e-grande-sabor-frango-e-batata-doce-15kg/petz/10002320000135/8da7520eecceddf8d265b049d571ed8b.jpeg",
+"desconto": 20,
+"em": "2026-12-29T13:20",
+"nova": true
+},
+{
+"titulo": "Ração Dog Chow para Cães Adultos de Porte Médio e Grande Sabor Carne, Frango e Arroz - 15kg",
+"link": "https://magazineluiza.onelink.me/589508454/hhb6s589",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-dog-chow-para-caes-adultos-de-porte-medio-e-grande-sabor-carne-frango-e-arroz-15kg/petz/10002310000180/c9855810d976644f9df6b21c2b64ebe7.jpeg",
+"desconto": 15,
+"em": "2026-12-29T13:20",
+"nova": true
+},
+{
+"titulo": "Ração Special Dog Premium Carne para Cães Adultos - Manfrim",
+"link": "https://magazineluiza.onelink.me/589508454/g7xceosr",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-special-dog-premium-carne-para-caes-adultos-manfrim/petshopsaudeanimal/69b36da6066911efb6c04201ac185034/f2c6d350b50fd0fa21302c2c0cd45978.jpeg",
+"desconto": 23,
+"em": "2026-12-29T13:19",
+"nova": true
+},
+{
+"titulo": "HUAWEI WiFi AX2S Roteador Sem Fio, HarmonyOS Mesh+, Wi-Fi 6 5 GHz, Controle Parental, Adaptação Automática WAN/LAN",
+"link": "https://meli.la/25bKL8p",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_740344-MLA113061165432_072026-O.webp",
+"desconto": 66,
+"em": "2026-12-29T13:18",
+"nova": true
+},
+{
 "titulo": "Multivitamínico Mulher Az Com Coenzima Q10 60 Cápsulas Ecomedi",
 "link": "https://s.shopee.com.br/BWW1cZyg0",
 "categoria": "Fitness",
@@ -404,114 +449,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_752720-MLA88033588370_072025-O.webp",
 "desconto": 23,
 "em": "2026-12-28T13:38:16"
-},
-{
-"titulo": "Lava-Roupas Sabão em Pó Lavagem Perfeita 2,2kg Omo",
-"link": "https://magazineluiza.onelink.me/589508454/cggxkl9j",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/lava-roupas-sabao-em-po-lavagem-perfeita-22kg-omo/oficialamericanas/2680468/fa74df7fdcac91577f3f1b16b696bfc4.jpeg",
-"desconto": 13,
-"em": "2026-12-28T13:23",
-"nova": true
-},
-{
-"titulo": "Amaciante Downy Concentrado Brisa Suave 1,5L",
-"link": "https://magazineluiza.onelink.me/589508454/wkx4t035",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/amaciante-downy-concentrado-brisa-suave-15l/magazineluiza/238090500/3d5efd527de36446c7f00389fdb44e76.jpg",
-"desconto": 29,
-"em": "2026-12-28T13:23",
-"nova": true
-},
-{
-"titulo": "Sabão em Pó Lavagem Perfeita Sanitiza Higieniza 1,6kg Mata 99,9 Vírus e Bactérias Omo",
-"link": "https://magazineluiza.onelink.me/589508454/gxr6nuzz",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/sabao-em-po-lavagem-perfeita-sanitiza-higieniza-16kg-mata-999-virus-e-bacterias-omo/oficialamericanas/5447701/603cf346e19ec15b6682d6cf9dd4930a.jpg",
-"desconto": 35,
-"em": "2026-12-28T13:23",
-"nova": true
-},
-{
-"titulo": "LOréal Professionnel Pro Longer Kit Shampoo + Máscara - L'Oréal Professionnel",
-"link": "https://magazineluiza.onelink.me/589508454/tb4ed91l",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/loreal-professionnel-pro-longer-kit-shampoo-mascara-l-oreal-professionnel/epocacosmeticos-integra/67764/b417cdb0232e2778b1a1c2aa70b191e7.jpeg",
-"desconto": 14,
-"em": "2026-12-28T13:22",
-"nova": true
-},
-{
-"titulo": "Base Líquida Maybelline Super Stay Full Coverage - Alta Cobertura",
-"link": "https://magazineluiza.onelink.me/589508454/qjipty7w",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-maybelline-super-stay-full-coverage-alta-cobertura/nocnocestadosunidos/buybox-cpb074vflxwp/36f676cf91773f13988c853df5267ed6.jpeg",
-"desconto": 12,
-"em": "2026-12-28T13:22",
-"nova": true
-},
-{
-"titulo": "Kit Wella Professionals Fusion - Shampoo + Condicionador - Tamanho Profissional",
-"link": "https://magazineluiza.onelink.me/589508454/8x2j65hc",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-wella-professionals-fusion-shampoo-condicionador-tamanho-profissional/epocacosmeticos-integra/36624/463fd927824f86571b5e558ad4ab5ca8.jpeg",
-"desconto": 29,
-"em": "2026-12-28T13:22",
-"nova": true
-},
-{
-"titulo": "Eudora Niina Secrets Hidra Glow Base Líquida Natural 00 30ml",
-"link": "https://magazineluiza.onelink.me/589508454/izr9m1mq",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/eudora-niina-secrets-hidra-glow-base-liquida-natural-00-30ml/amobeleza/4641/a57e04adefb46a64bda090800dea6c08.jpg",
-"desconto": 27,
-"em": "2026-12-28T13:22",
-"nova": true
-},
-{
-"titulo": "Conjunto Elegante Feminino sem alça Mais Calça Pantalona Alfaiataria Social - CRIS BOUTIQUE",
-"link": "https://magazineluiza.onelink.me/589508454/8zqzgzgp",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/conjunto-elegante-feminino-sem-alca-mais-calca-pantalona-alfaiataria-social-cris-boutique/crisboutique/0028-rs-gg/8d0dda28c3d5d338a6fb323149e91724.jpeg",
-"desconto": 46,
-"em": "2026-12-28T13:21",
-"nova": true
-},
-{
-"titulo": "Conjunto Feminino Alfaiataria em Linho Camisa Manga Longa Simples Short Reto Casual elegante Bolso B - CRIS BOUTIQUE",
-"link": "https://magazineluiza.onelink.me/589508454/iverkla8",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/conjunto-feminino-alfaiataria-em-linho-camisa-manga-longa-simples-short-reto-casual-elegante-bolso-b-cris-boutique/crisboutique/cj-linho-bege-m/11e15910dab624549dd74e0e41fdb75e.jpeg",
-"desconto": 38,
-"em": "2026-12-28T13:21",
-"nova": true
-},
-{
-"titulo": "Kit Regata Diadora Com 3 Peças Masculina",
-"link": "https://magazineluiza.onelink.me/589508454/39x3p66c",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-regata-diadora-com-3-pecas-masculina/netshoes/let-237w-118-05/337a0c82f79edb333897dd9a06cac26e.jpeg",
-"desconto": 20,
-"em": "2026-12-28T13:20",
-"nova": true
-},
-{
-"titulo": "Camiseta Básica Hering Slim Masculina",
-"link": "https://magazineluiza.onelink.me/589508454/onife33u",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/camiseta-basica-hering-slim-masculina/netshoes/ari-0338-014-03/eb21661c1b7d534aabff61fe7bec8e4d.jpeg",
-"desconto": 56,
-"em": "2026-12-28T13:20",
-"nova": true
-},
-{
-"titulo": "Lanterna Tática Militar 2 km Mais Forte Do Mundo Led Potente Caça Camping Com Power Bank - LANTERNA 2 KM POWERBANK",
-"link": "https://magazineluiza.onelink.me/589508454/yiocz2pe",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/lanterna-tatica-militar-2-km-mais-forte-do-mundo-led-potente-caca-camping-com-power-bank-lanterna-2-km-powerbank/fegcommerce/lanternademao001/0b1413ecb833d53ac1e02232be148457.jpeg",
-"desconto": 54,
-"em": "2026-12-28T13:19",
-"nova": true
 },
 {
 "titulo": "Edredom Queen Percal 400 Fios Grosso Super Casal Hotel Size",
