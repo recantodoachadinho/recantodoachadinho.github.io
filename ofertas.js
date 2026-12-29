@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Blocos Magnéticos Peças De Montar Construção Brinquedo",
+"link": "https://meli.la/2dYEcts",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_916503-MLB106850902022_022026-O-kit-blocos-magneticos-pecas-de-montar-construcao-brinquedo.webp",
+"desconto": 35,
+"em": "2026-12-29T14:04:23"
+},
+{
 "titulo": "Boneca Bebê Reborn Gatinha Realista 48cm Silicone Conjunto de Roupa Chupeta Mamadeira e Pelúcia - Original P",
 "link": "https://magazineluiza.onelink.me/589508454/gnv23o4s",
 "categoria": "Kids",
@@ -1496,15 +1504,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Kit Blocos Magnéticos Peças De Montar Construção Brinquedo",
-"link": "https://meli.la/2dYEcts",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_916503-MLB106850902022_022026-O-kit-blocos-magneticos-pecas-de-montar-construcao-brinquedo.webp",
-"desconto": "",
-"em": "2026-12-24T14:06",
-"nova": true
-},
-{
 "titulo": "Boneco Pelúcia Chase Patrulha Canina 1328 Sunny Brinquedos",
 "link": "https://meli.la/2LWhtNJ",
 "categoria": "Kids",
@@ -2912,14 +2911,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrgfvw74ef4704",
 "desconto": "",
 "em": "2026-12-17T14:43:57"
-},
-{
-"titulo": "Kit 30 Peças Disco Serra Circular Madeira Aço - Para Retífica Furadeira Parafusadeira Acessórios Mini Serra",
-"link": "https://s.shopee.com.br/2Vu8lFD0e7",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mv1m4wq3vjlv7c",
-"desconto": "",
-"em": "2026-12-17T13:35:12"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
