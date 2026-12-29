@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
+"link": "https://meli.la/1NDuTuR",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_939131-MLB121389215977_112026-O-suti-plus-size-base-cruzada-reforcado-up-cbojo-do-p-ao-56.webp",
+"desconto": 25,
+"em": "2026-12-29T17:18:34"
+},
+{
 "titulo": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
 "link": "https://s.shopee.com.br/7AgFxnSvjq",
 "categoria": "Cosméticos",
@@ -894,15 +902,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_793349-MLA91806774304_092025-O.webp",
 "desconto": "",
 "em": "2026-12-27T16:06",
-"nova": true
-},
-{
-"titulo": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
-"link": "https://meli.la/1NDuTuR",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_939131-MLB121389215977_112026-O-suti-plus-size-base-cruzada-reforcado-up-cbojo-do-p-ao-56.webp",
-"desconto": "",
-"em": "2026-12-27T16:05",
 "nova": true
 },
 {
@@ -3065,14 +3064,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv664x89ea69e5",
 "desconto": 48,
 "em": "2026-12-17T19:03:34"
-},
-{
-"titulo": "Mochila Infantil Escolar Menina e Menino De Animado Mochila Escolar Infantil Menino Menina Mochila Unissex Capivara Juve",
-"link": "https://s.shopee.com.br/8AYVJGG1UD",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-822xg-mo6jah3eqa6g41",
-"desconto": 59,
-"em": "2026-12-17T17:12:43"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
