@@ -1,5 +1,49 @@
 window.OFERTAS = [
 {
+"titulo": "Pijama Masculino Hering Curto Verão Promoção Dia Dos Pais",
+"link": "https://meli.la/2HLjRjF",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
+"desconto": 28,
+"em": "2026-12-29T18:57:38"
+},
+{
+"titulo": "Carregador Portátil Magnético Baseus 5000mAh 20W PICGO Turbo",
+"link": "https://magazineluiza.onelink.me/589508454/beyb9nwy",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-portatil-magnetico-baseus-5000mah-20w-picgo-turbo/baseusbrasiloficial/p1007680c813-00/fd2381b5a469f24191385a06056ecd6d.jpeg",
+"desconto": 25,
+"em": "2026-12-29T18:46",
+"nova": true
+},
+{
+"titulo": "NIVEA Hidratante Labial Original Care 4,8g - Mais de 24 horas de hidratação profunda e lábios sempre macios a qualquer hora do dia",
+"link": "https://meli.la/1Cy1QfA",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_732978-MLA122053440106_122026-O.webp",
+"desconto": 44,
+"em": "2026-12-29T18:45",
+"nova": true
+},
+{
+"titulo": "Caixa De Transporte N3 Cão Cachorro Gato Média Grande Azul - MecPet",
+"link": "https://magazineluiza.onelink.me/589508454/4z52k12b",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/caixa-de-transporte-n3-cao-cachorro-gato-media-grande-azul-mecpet/fullon/16046017286/9c1aba3c5d21aa8d84e3d7076502323d.jpeg",
+"desconto": 10,
+"em": "2026-12-29T18:45",
+"nova": true
+},
+{
+"titulo": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
+"link": "https://meli.la/15MRHaz",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_981662-MLB120564782035_102026-O-calca-legging-trifil-lupo-feminina-fitness-academia-original.webp",
+"desconto": 33,
+"em": "2026-12-29T18:44",
+"nova": true
+},
+{
 "titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
 "link": "https://magazineluiza.onelink.me/589508454/jijdel65",
 "categoria": "Celular",
@@ -833,15 +877,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_707640-MLB122026541463_112026-O-batom-avon-ultra-color-matte-fps30-36g.webp",
 "desconto": "",
 "em": "2026-12-27T18:07",
-"nova": true
-},
-{
-"titulo": "Pijama Masculino Hering Curto Verão Promoção Dia Dos Pais",
-"link": "https://meli.la/2HLjRjF",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
-"desconto": "",
-"em": "2026-12-27T18:06",
 "nova": true
 },
 {
@@ -3038,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_650195-MLB95958402279_102025-O-corda-de-pular-velocidade-speed-rope-3-metros-ajustavel-pro.webp",
 "desconto": 78,
 "em": "2026-12-17T20:21:37"
-},
-{
-"titulo": "Perfume Arabe Lattafa Al Noble Safeer Original Eau De Parfum 100ml",
-"link": "https://meli.la/1QZBwnF",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_882068-MLA115908784974_092026-O.webp",
-"desconto": 41,
-"em": "2026-12-17T20:00:14"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
