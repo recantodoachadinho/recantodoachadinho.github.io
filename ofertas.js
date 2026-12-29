@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Amaciante Downy Concentrado Brisa Suave 1,5L",
+"link": "https://magazineluiza.onelink.me/589508454/nldg25m0",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/amaciante-downy-concentrado-brisa-suave-15l/magazineluiza/238090500/3d5efd527de36446c7f00389fdb44e76.jpg",
+"desconto": 29,
+"em": "2026-12-29T17:46",
+"nova": true
+},
+{
+"titulo": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
+"link": "https://meli.la/1QmrUXk",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
+"desconto": 16,
+"em": "2026-12-29T17:45",
+"nova": true
+},
+{
 "titulo": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
 "link": "https://meli.la/1NDuTuR",
 "categoria": "Roupas femininas",
