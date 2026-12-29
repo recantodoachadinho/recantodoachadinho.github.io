@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sachê Golden Gourmet p/ Gatos - Caixa c/ 20 un 70g– Alimento Úmido de Sabores Diversos - Validade Longa",
+"link": "https://s.shopee.com.br/gSm5a1OVp",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mq57b8p26addcb",
+"desconto": 36,
+"em": "2026-12-29T19:27:30"
+},
+{
 "titulo": "Capinha Samsung A06 4G Anti Impacto Transparente + película Vrido 3D / 9D",
 "link": "https://s.shopee.com.br/6VQYw9nQ2E",
 "categoria": "Celular",
@@ -3065,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-modmt97b5c7945",
 "desconto": 29,
 "em": "2026-12-18T08:51:37"
-},
-{
-"titulo": "Kits 10 kit 5 kit 3 Calcinha Cos Alto Fio Duplo e Cós Duplo Segura Barriga",
-"link": "https://s.shopee.com.br/3B9pjDwI6i",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb75cewxkxan7c",
-"desconto": 37,
-"em": "2026-12-18T08:14:34"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
