@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
+"link": "https://s.shopee.com.br/7AgFxnSvjq",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
+"desconto": 45,
+"em": "2026-12-29T17:11:47"
+},
+{
 "titulo": "Bebida Láctea UHT YoPRO 15g de Proteínas - Chocolate 250ml 12 Unidades",
 "link": "https://magazineluiza.onelink.me/589508454/pgpicmal",
 "categoria": "Mercado",
@@ -826,7 +834,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1Goy8U2",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_951658-MLB112570132813_062026-O-kit-10-massinhas-modelar-moldes-brinde-coloridas-infantil.webp",
-"desconto": 30,
+"desconto": "",
 "em": "2026-12-27T17:09",
 "nova": true
 },
@@ -835,7 +843,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2rGvytR",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_658939-MLB116060138676_092026-O-oculos-sol-polarizado-masculino-pesca-esportivo-uv400-case.webp",
-"desconto": 48,
+"desconto": "",
 "em": "2026-12-27T17:06",
 "nova": true
 },
@@ -3065,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-822xg-mo6jah3eqa6g41",
 "desconto": 59,
 "em": "2026-12-17T17:12:43"
-},
-{
-"titulo": "Jaqueta Couro Premium Feminina Zíper Elegante Couro Ecológico Jaquetinha Feminina Courino Jaqueta Moda Outono Inverno",
-"link": "https://s.shopee.com.br/2Vu8rjHk9p",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mng9r7dtwoaof7",
-"desconto": 50,
-"em": "2026-12-17T15:50:33"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
