@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Bebida Láctea UHT YoPRO 15g de Proteínas - Chocolate 250ml 12 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/pgpicmal",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/bebida-lactea-uht-yopro-15g-de-proteinas-chocolate-250ml-12-unidades/magazineluiza/237083500/b54fcc0eaad2a997ab90638c09189059.jpg",
+"desconto": 41,
+"em": "2026-12-29T17:05:45"
+},
+{
 "titulo": "Mala de Viagem 10KG Rodas 360° Removíveis Padrão ANAC",
 "link": "https://s.shopee.com.br/6fjyy844fb",
 "categoria": "Acessórios de moda",
@@ -23,15 +31,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/kit-3-creolina-desinfetante-creo-linhal-900ml/skilodistribuidora/kit-com-tres-creolina/7055b80e9ce5e528594f0b2fd608e999.jpeg",
 "desconto": 22,
 "em": "2026-12-29T14:43",
-"nova": true
-},
-{
-"titulo": "Bebida Láctea UHT YoPRO 15g de Proteínas - Chocolate 250ml 12 Unidades",
-"link": "https://magazineluiza.onelink.me/589508454/pgpicmal",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/bebida-lactea-uht-yopro-15g-de-proteinas-chocolate-250ml-12-unidades/magazineluiza/237083500/b54fcc0eaad2a997ab90638c09189059.jpg",
-"desconto": 41,
-"em": "2026-12-29T14:37",
 "nova": true
 },
 {
@@ -3074,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mng9r7dtwoaof7",
 "desconto": 50,
 "em": "2026-12-17T15:50:33"
-},
-{
-"titulo": "8/12/16 Linhas Nível a Laser Ajustável com Medição de Nível 360° e Medição de Linha com Auto-Nivelamento",
-"link": "https://s.shopee.com.br/1gL1nmQ4bo",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msxrsvoq639ha8",
-"desconto": "",
-"em": "2026-12-17T14:51:11"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
