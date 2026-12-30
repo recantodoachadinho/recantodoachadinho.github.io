@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Promoção Camiseta Dry Fit Masculina Lisa - Casual Treino Academia Esportes Exercícios Corrida",
+"link": "https://s.shopee.com.br/AKd8Mbj9MC",
+"categoria": "Roupas masculinas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-man6vuo35tan8b",
+"desconto": 59,
+"em": "2026-12-30T15:41:20"
+},
+{
 "titulo": "Sandalia Rasteirinha Feminina Glitter X Cruzada Chinelo Slide Confortável Casual Leve Moda Verão",
 "link": "https://s.shopee.com.br/7pvyIZ0w79",
 "categoria": "Moda praia",
@@ -2921,14 +2929,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_813868-MLA118099813917_092026-O.webp",
 "desconto": 73,
 "em": "2026-12-18T19:17:18"
-},
-{
-"titulo": "Sérum Facial Skinhealth - Cuidado Facial Skincare Alta Perfornance 30ml - Top 5 MELHORES SÉRUNS",
-"link": "https://s.shopee.com.br/70MWUxfmUo",
-"categoria": "Cosméticos",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjzktsfruv6e2",
-"desconto": 35,
-"em": "2026-12-18T18:35:23"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
