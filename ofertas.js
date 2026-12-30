@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Toalha de Banho Fralda Soft com Capuz para Bebê  OU  Kit com 2, 3 ou 4 Toalhas",
+"link": "https://s.shopee.com.br/6VQbA9Xp87",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd0-ltolekuk92vba4",
+"desconto": 47,
+"em": "2026-12-30T20:12:16"
+},
+{
 "titulo": "Comedouro Duplo Ajustável De Altura Para Cães Grande 2.5l - O Plano Pet",
 "link": "https://magazineluiza.onelink.me/589508454/hb18iifk",
 "categoria": "Petshop",
@@ -2939,14 +2947,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo8f50prm5fl69",
 "desconto": 41,
 "em": "2026-12-19T11:58:20"
-},
-{
-"titulo": "Bermuda Linho Masculino Praia Verão Short Curto Hugo Jobs",
-"link": "https://meli.la/2pmYt6d",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_616249-MLB83253099315_032025-O-bermuda-linho-masculino-praia-verao-short-curto-hugo-jobs.webp",
-"desconto": 51,
-"em": "2026-12-19T11:36:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
