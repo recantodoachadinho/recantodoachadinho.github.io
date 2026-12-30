@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Barra de Porta Ajustável Fixa Pegada Macia Foam Odin Fit",
+"link": "https://magazineluiza.onelink.me/589508454/v285lssq",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-porta-ajustavel-fixa-pegada-macia-foam-odin-fit/odinfit2/bp003/b038df2f8b7272fe3603b5f403accaf2.jpeg",
+"desconto": 43,
+"em": "2026-12-30T19:43:42"
+},
+{
 "titulo": "Achocolatado Nescau Extra Cacau em Lata de 180g",
 "link": "https://meli.la/1nQae5p",
 "categoria": "Mercado",
@@ -168,15 +176,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/mochila-masculina-impermeavel-faculdade-alca-reforcada-grande-dazzore/ifast/a800/8bb12dff24470a4af2d627e1cd85a69b.jpeg",
 "desconto": 34,
 "em": "2026-12-30T15:46",
-"nova": true
-},
-{
-"titulo": "Barra de Porta Ajustável Fixa Pegada Macia Foam Odin Fit",
-"link": "https://magazineluiza.onelink.me/589508454/v285lssq",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-porta-ajustavel-fixa-pegada-macia-foam-odin-fit/odinfit2/bp003/b038df2f8b7272fe3603b5f403accaf2.jpeg",
-"desconto": 43,
-"em": "2026-12-30T15:45",
 "nova": true
 },
 {
@@ -2948,14 +2947,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554",
 "desconto": 34,
 "em": "2026-12-19T10:30:18"
-},
-{
-"titulo": "Escova Alisadora Sem Fio Portátil Mini Alisador de Cabelo Compacto para Viagem 3 Temperaturas",
-"link": "https://s.shopee.com.br/gSO8AcrBj",
-"categoria": "Cosméticos",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8260b-mlqfdadp2ygw6a",
-"desconto": 47,
-"em": "2026-12-19T09:53:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
