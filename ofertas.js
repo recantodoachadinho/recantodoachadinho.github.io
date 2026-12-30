@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Achocolatado Nescau Extra Cacau em Lata de 180g",
+"link": "https://meli.la/1nQae5p",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_939207-MLA99924831063_112025-O.webp",
+"desconto": 15,
+"em": "2026-12-30T19:29:19"
+},
+{
 "titulo": "Kit 5 Brocas Jogo Com Escareador Madeira Limitador Escariado",
 "link": "https://meli.la/1w3dvvp",
 "categoria": "Ferramentas",
@@ -634,15 +642,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
 "desconto": 47,
 "em": "2026-12-29T12:44",
-"nova": true
-},
-{
-"titulo": "Achocolatado Nescau Extra Cacau em Lata de 180g",
-"link": "https://meli.la/1nQae5p",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_939207-MLA99924831063_112025-O.webp",
-"desconto": 15,
-"em": "2026-12-29T12:41",
 "nova": true
 },
 {
@@ -2957,14 +2956,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260b-mlqfdadp2ygw6a",
 "desconto": 47,
 "em": "2026-12-19T09:53:21"
-},
-{
-"titulo": "Bolinha Plástica para Piscina até 100 Unidades Bolinhas Super Coloridas Piscina Criança Infantil",
-"link": "https://s.shopee.com.br/1W1bpwxvbx",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-824hh-meqlquvbb2f6b8",
-"desconto": 30,
-"em": "2026-12-19T09:42:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
