@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Sandalia Rasteirinha Feminina Glitter X Cruzada Chinelo Slide Confortável Casual Leve Moda Verão",
+"link": "https://s.shopee.com.br/7pvyIZ0w79",
+"categoria": "Moda praia",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqgm5w9cn4001e",
+"desconto": 50,
+"em": "2026-12-30T15:23:19"
+},
+{
 "titulo": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
 "link": "https://s.shopee.com.br/40jDxWtLQ2",
 "categoria": "Celular",
@@ -2921,14 +2929,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjzktsfruv6e2",
 "desconto": 35,
 "em": "2026-12-18T18:35:23"
-},
-{
-"titulo": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
-"link": "https://meli.la/1QN1vKu",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_827032-MLA100010410071_122025-O.webp",
-"desconto": 60,
-"em": "2026-12-18T18:17:33"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
