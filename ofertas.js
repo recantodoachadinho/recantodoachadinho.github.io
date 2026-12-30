@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Drenos Silicone Anel Vedação Tubo Esgoto Mau Cheiro Cozinha Máquina Lavar Roupa Anti-odor Plugue Drenagem Piso Acessórios Banheiro",
+"link": "https://vt.tiktok.com/ZS9my93Lp4PDs-hMj7g/",
+"categoria": "Casa",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9my93Lp4PDs-hMj7g.jpg",
+"desconto": "",
+"em": "2026-12-30T16:43:13"
+},
+{
 "titulo": "Nexgard Cão 25 A 50kg Antipulgas E Carrapatos Com 1 Nex Gard",
 "link": "https://s.shopee.com.br/gSo9QtQcv",
 "categoria": "Petshop",
@@ -290,15 +298,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
 "desconto": 25,
 "em": "2026-12-30T10:54:43"
-},
-{
-"titulo": "Drenos Silicone Anel Vedação Tubo Esgoto Mau Cheiro Cozinha Máquina Lavar Roupa Anti-odor Plugue Drenagem Piso Acessórios Banheiro",
-"link": "https://vt.tiktok.com/ZS9my93Lp4PDs-hMj7g/",
-"categoria": "Casa",
-"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9my93Lp4PDs-hMj7g.jpg",
-"desconto": "",
-"em": "2026-12-30T10:30",
-"nova": true
 },
 {
 "titulo": "Luminária de Mesa Estudo Abajur Quarto Articulada Direcionável Escritório Home Office Porta Lápis Caneta Bivolt E27 - GQE",
@@ -3002,14 +3001,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/46ae91c185fc70560dfe2972bc49dac2",
 "desconto": 37,
 "em": "2026-12-18T19:49:21"
-},
-{
-"titulo": "Kit Brinco Argola Coração Crav. Zircônia Feminino Prata 925",
-"link": "https://meli.la/2w7casM",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_733237-MLB122315914043_112026-O-kit-brinco-argola-coracao-crav-zirconia-feminino-prata-925.webp",
-"desconto": 53,
-"em": "2026-12-18T19:41:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
