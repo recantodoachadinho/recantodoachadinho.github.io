@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Comedouro Duplo Ajustável De Altura Para Cães Grande 2.5l - O Plano Pet",
+"link": "https://magazineluiza.onelink.me/589508454/hb18iifk",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-duplo-ajustavel-de-altura-para-caes-grande-2-5l-o-plano-pet/oplanopet/duplopretoog/9ec2a96f2625b88ff4c8b3fffd23f706.jpeg",
+"desconto": 39,
+"em": "2026-12-30T20:00:43"
+},
+{
+"titulo": "Par Caneleira Tornozeleira de Peso 2 kg WON Preto Fitness Academia Musculação Treine em Casa",
+"link": "https://meli.la/2iqjULs",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_614180-MLA119094832838_112026-O.webp",
+"desconto": 11,
+"em": "2026-12-30T19:44",
+"nova": true
+},
+{
 "titulo": "Barra de Porta Ajustável Fixa Pegada Macia Foam Odin Fit",
 "link": "https://magazineluiza.onelink.me/589508454/v285lssq",
 "categoria": "Fitness",
@@ -388,15 +405,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/luminaria-de-mesa-estudo-abajur-quarto-articulada-direcionavel-escritorio-home-office-porta-lapis-caneta-bivolt-e27-gqe/gqecomercio/15955332383/440499518bd4271a173186c2a22105a3.jpeg",
 "desconto": 16,
 "em": "2026-12-29T21:44",
-"nova": true
-},
-{
-"titulo": "Comedouro Duplo Ajustável De Altura Para Cães Grande 2.5l - O Plano Pet",
-"link": "https://magazineluiza.onelink.me/589508454/hb18iifk",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-duplo-ajustavel-de-altura-para-caes-grande-2-5l-o-plano-pet/oplanopet/duplopretoog/9ec2a96f2625b88ff4c8b3fffd23f706.jpeg",
-"desconto": 39,
-"em": "2026-12-29T20:45",
 "nova": true
 },
 {
@@ -2939,14 +2947,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_616249-MLB83253099315_032025-O-bermuda-linho-masculino-praia-verao-short-curto-hugo-jobs.webp",
 "desconto": 51,
 "em": "2026-12-19T11:36:21"
-},
-{
-"titulo": "Pasta De Amendoim Integral Vários Sabores Maniforce",
-"link": "https://s.shopee.com.br/9V3tHEtcR9",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554",
-"desconto": 34,
-"em": "2026-12-19T10:30:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
