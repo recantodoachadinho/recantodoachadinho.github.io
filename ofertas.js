@@ -1,5 +1,94 @@
 window.OFERTAS = [
 {
+"titulo": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
+"link": "https://s.shopee.com.br/40jDxWtLQ2",
+"categoria": "Celular",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkcuz65ruigy31",
+"desconto": 49,
+"em": "2026-12-30T14:50:18"
+},
+{
+"titulo": "Kit Wella Professionals Fusion - Shampoo + Condicionador - Tamanho Profissional",
+"link": "https://magazineluiza.onelink.me/589508454/k4dzy8tp",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-wella-professionals-fusion-shampoo-condicionador-tamanho-profissional/epocacosmeticos-integra/36624/463fd927824f86571b5e558ad4ab5ca8.jpeg",
+"desconto": 28,
+"em": "2026-12-30T14:47",
+"nova": true
+},
+{
+"titulo": "Shiseido BB For Sports FPS 50 Light - Base Líquida 30ml",
+"link": "https://magazineluiza.onelink.me/589508454/ixu2i7md",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/shiseido-bb-for-sports-fps-50-light-base-liquida-30ml/kassioperfumaria/4654614/a1f065b798e05d2534356ae6e697faaf.jpeg",
+"desconto": 21,
+"em": "2026-12-30T14:47",
+"nova": true
+},
+{
+"titulo": "Base Líquida MAC Studio Fix FPS15 30ml - Tons Claros",
+"link": "https://magazineluiza.onelink.me/589508454/ch217krs",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-mac-studio-fix-fps15-30ml-tons-claros/epocacosmeticos-integra/83911/bdbe1191d69b8c04a1d96fccc8e1fa54.jpeg",
+"desconto": 37,
+"em": "2026-12-30T14:47",
+"nova": true
+},
+{
+"titulo": "Brae Divine Condicionador Anti-frizz 1000 Ml - Braé",
+"link": "https://magazineluiza.onelink.me/589508454/okq3ih1n",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/brae-divine-condicionador-anti-frizz-1000-ml-brae/amobeleza/3204/e51b1fb01e14d97256af1e16e70820dd.jpeg",
+"desconto": 40,
+"em": "2026-12-30T14:47",
+"nova": true
+},
+{
+"titulo": "Sunga Masculina Com Forro Boxer Praia Piscina Natação Cordão",
+"link": "https://meli.la/2txzgWU",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_701783-MLB101252511001_122025-O-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo.webp",
+"desconto": 49,
+"em": "2026-12-30T14:46",
+"nova": true
+},
+{
+"titulo": "Lenço Canga Estampado Cangão Gigante Saida de Praia Poliéster Coloridas - prime",
+"link": "https://magazineluiza.onelink.me/589508454/v4wholsf",
+"categoria": "Moda praia",
+"imagem": "https://a-static.mlcdn.com.br/470x352/lenco-canga-estampado-cangao-gigante-saida-de-praia-poliester-coloridas-prime/magaprimer/10001934-67/7c6600b423cdcff0949f02739518e2dd.jpeg",
+"desconto": 28,
+"em": "2026-12-30T14:45",
+"nova": true
+},
+{
+"titulo": "Biquíni Feminino Plus Size de Aro Sem Bojo Com Calcinha BomBom e Fio Duplo Estampado Canelado - Penelópe Joy",
+"link": "https://magazineluiza.onelink.me/589508454/f8vgg1dn",
+"categoria": "Moda praia",
+"imagem": "https://a-static.mlcdn.com.br/470x352/biquini-feminino-plus-size-de-aro-sem-bojo-com-calcinha-bombom-e-fio-duplo-estampado-canelado-penelope-joy/lojamultmix/15835188453/1855477b2508fcdb639f0eb1c07489f9.jpeg",
+"desconto": 39,
+"em": "2026-12-30T14:45",
+"nova": true
+},
+{
+"titulo": "Ração para Gato Whiskas Adulto Sachê Atum 85g - Embalagem com 20 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/veuxq3gp",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-adulto-sache-atum-85g-embalagem-com-20-unidades/efacil/701577/16db5395fd3cf3107bf3b1cc2a878cc1.jpeg",
+"desconto": 43,
+"em": "2026-12-30T14:44",
+"nova": true
+},
+{
+"titulo": "Arranhador Para Gatos Poste Duplo Brinquedo Interativo Cor Vermelho",
+"link": "https://meli.la/2915ebN",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931361-MLA118635310282_102026-O.webp",
+"desconto": 12,
+"em": "2026-12-30T14:44",
+"nova": true
+},
+{
 "titulo": "Canga de Praia Marujá Beach de Viscolinho Branca com Franjas",
 "link": "https://meli.la/2FFPMp4",
 "categoria": "Moda praia",
@@ -316,60 +405,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mvdmz0pz1qm8fb",
 "desconto": 32,
 "em": "2026-12-29T17:00:22"
-},
-{
-"titulo": "Desinfetante Lysoform Uso Geral Original 5l",
-"link": "https://magazineluiza.onelink.me/589508454/24gk7af5",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/desinfetante-lysoform-uso-geral-original-5l/lojasages/14247/ff4b6d603a5081df1048eecff82614fc.jpeg",
-"desconto": 20,
-"em": "2026-12-29T14:44",
-"nova": true
-},
-{
-"titulo": "Kit 3 Creolina Desinfetante Creo Linhal 900ml",
-"link": "https://magazineluiza.onelink.me/589508454/2i122cce",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-3-creolina-desinfetante-creo-linhal-900ml/skilodistribuidora/kit-com-tres-creolina/7055b80e9ce5e528594f0b2fd608e999.jpeg",
-"desconto": 22,
-"em": "2026-12-29T14:43",
-"nova": true
-},
-{
-"titulo": "Sutiã Lupo Original Loba Sem Costura Soutien Reforçado Top Confort Plus Com Bojo Removível 41901",
-"link": "https://magazineluiza.onelink.me/589508454/pmeoc5kw",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/sutia-lupo-original-loba-sem-costura-soutien-reforcado-top-confort-plus-com-bojo-removivel-41901/lojatotalmobile/sutia-loba-41901-preto-gg/39a4d9e2e551dd1bdb1f9bd42d97ef7b.jpeg",
-"desconto": 26,
-"em": "2026-12-29T14:36",
-"nova": true
-},
-{
-"titulo": "Sutiã Lupo Original Loba Top Sem Costura Microfibra Sem Bojo Soutien Confort Plus Confortável 41300",
-"link": "https://magazineluiza.onelink.me/589508454/zcuorqfu",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/sutia-lupo-original-loba-top-sem-costura-microfibra-sem-bojo-soutien-confort-plus-confortavel-41300/lojatotalmobile/sutia-loba-41300-nude-g/2c9c0e0e4eea013e52e386741f7d5caa.jpeg",
-"desconto": 27,
-"em": "2026-12-29T14:35",
-"nova": true
-},
-{
-"titulo": "Kit Atacado 3 Calça Jeans Masculina Tradicional (sortidas) - Almix",
-"link": "https://magazineluiza.onelink.me/589508454/h6wpnwcw",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-atacado-3-calca-jeans-masculina-tradicional-sortidas-almix/almixconfeccoes/008caljeansmask5/b1b427e71a71ca96ad11c73bf8cba9ec.jpeg",
-"desconto": 12,
-"em": "2026-12-29T14:34",
-"nova": true
-},
-{
-"titulo": "Kit 10 Cuecas Lupo Original Boxer Em Algodão Box Masculina Cotton Adulto Atacado Confortável 523",
-"link": "https://magazineluiza.onelink.me/589508454/1rcgfztz",
-"categoria": "Roupas masculinas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-10-cuecas-lupo-original-boxer-em-algodao-box-masculina-cotton-adulto-atacado-confortavel-523/lojatotalmobile/10cuecalupo-523-gg-pretas/b2b1619d198269bf422eb66a3737fc5d.jpeg",
-"desconto": 47,
-"em": "2026-12-29T14:34",
-"nova": true
 },
 {
 "titulo": "Bicicleta Infantil Aro 12 Nathor Marvel Homem Aranha",
@@ -2894,14 +2929,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_827032-MLA100010410071_122025-O.webp",
 "desconto": 60,
 "em": "2026-12-18T18:17:33"
-},
-{
-"titulo": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
-"link": "https://meli.la/1615j9S",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_945436-MLA100025553119_122025-O.webp",
-"desconto": 47,
-"em": "2026-12-18T17:17:24"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
