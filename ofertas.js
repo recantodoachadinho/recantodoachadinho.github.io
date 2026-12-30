@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+"link": "https://s.shopee.com.br/A00T6DFaGl",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mghzxpo3fdaf1b",
+"desconto": 29,
+"em": "2026-12-30T12:46:28"
+},
+{
+"titulo": "Relogio Smartwatch Xiaomi Redmi Watch 5 Active Tela Preto",
+"link": "https://meli.la/1SCVeiY",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_900217-MLA116031574344_092026-O.webp",
+"desconto": 20,
+"em": "2026-12-30T12:44",
+"nova": true
+},
+{
 "titulo": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
 "link": "https://meli.la/1Kb3URm",
 "categoria": "Celular",
@@ -499,24 +516,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Tripé Profissional Para Câmera E Celular Tomate Mtg-3011 Universal 1,10m",
-"link": "https://magazineluiza.onelink.me/589508454/b44jh4vm",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/tripe-profissional-para-camera-e-celular-tomate-mtg-3011-universal-110m/lojascharadas/13293895452/2b478fad9131cc649a92a538258eacb0.jpeg",
-"desconto": 31,
-"em": "2026-12-29T12:46",
-"nova": true
-},
-{
-"titulo": "Carteira Masculina Slim Couro Legítimo Marca Bellvolpe",
-"link": "https://magazineluiza.onelink.me/589508454/iv2hsl3q",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/carteira-masculina-slim-couro-legitimo-marca-bellvolpe/bellvolpebrasile/slimprma/e617fec3d035ea241fea7fb296c5ef5f.jpeg",
-"desconto": 10,
-"em": "2026-12-29T12:45",
-"nova": true
-},
-{
 "titulo": "RELOGIO ORIENT MASCULINO ANALOGICO PRATEADO MBSS1155A D2SX",
 "link": "https://meli.la/27xEPh8",
 "categoria": "Acessórios de moda",
@@ -535,56 +534,11 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Pulseira Masculina Grumet 3mm Pingente São Bento Prata 925 - Hakuna Joias",
-"link": "https://magazineluiza.onelink.me/589508454/mp2ok7du",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/pulseira-masculina-grumet-3mm-pingente-sao-bento-prata-925-hakuna-joias/hakunajoias/kitpl205/466bef8a12732b0cb69b3b554f55475d.jpeg",
-"desconto": 26,
-"em": "2026-12-29T12:44",
-"nova": true
-},
-{
-"titulo": "Barra de Proteína Whey Grego 40g 12 Unidades Nutrata",
-"link": "https://magazineluiza.onelink.me/589508454/pcml4vnp",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-whey-grego-40g-12-unidades-nutrata/powerupsuplementos/314630/e974e0d38ea7102d8e094bf0b98babdc.jpg",
-"desconto": 41,
-"em": "2026-12-29T12:43",
-"nova": true
-},
-{
-"titulo": "Barra de Proteína Integralmedica Protein Crisp 540g 12 unidades",
-"link": "https://magazineluiza.onelink.me/589508454/uunsu0s9",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-proteina-integralmedica-protein-crisp-540g-12-unidades/lojaoficialintegralmedica/77569/64e0cd096ccf4a92c2bb961c2569fec0.jpg",
-"desconto": 38,
-"em": "2026-12-29T12:43",
-"nova": true
-},
-{
-"titulo": "Notebook Positivo Vision C14 Lumina Bar Intel Celeron 4GB 128GB eMMC 14” HD Windows 11 Microsoft 36",
-"link": "https://magazineluiza.onelink.me/589508454/iffy0zhe",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/notebook-positivo-vision-c14-lumina-bar-intel-celeron-4gb-128gb-emmc-14-hd-windows-11-microsoft-36/magazineluiza/237689600/1c77d3aead3e471639d62566524f3bcd.jpg",
-"desconto": 24,
-"em": "2026-12-29T12:42",
-"nova": true
-},
-{
 "titulo": "Achocolatado Nescau Extra Cacau em Lata de 180g",
 "link": "https://meli.la/1nQae5p",
 "categoria": "Mercado",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_939207-MLA99924831063_112025-O.webp",
 "desconto": 15,
-"em": "2026-12-29T12:41",
-"nova": true
-},
-{
-"titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-"link": "https://magazineluiza.onelink.me/589508454/r4xdualx",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt/kabum/922165/2f4a1be0212118ecba9c1eab4ce3b1c5.jpeg",
-"desconto": 63,
 "em": "2026-12-29T12:41",
 "nova": true
 },
@@ -3047,14 +3001,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6wh9y6z5bu8c4",
 "desconto": 64,
 "em": "2026-12-18T15:23:15"
-},
-{
-"titulo": "Chocolate Stikadinho Morango Display 32X12,3G",
-"link": "https://meli.la/11fQ9MU",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_805880-MLA120369579275_102026-O.webp",
-"desconto": 49,
-"em": "2026-12-18T14:53:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
