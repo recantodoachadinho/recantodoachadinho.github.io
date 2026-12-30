@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Electro Nest Lanterna Recarregável USB Portátil LED Luz Forte Com Resistente A Água Super Brilhante HW04",
+"link": "https://s.shopee.com.br/3qPo7sq0bx",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mas4puexv5hr9c",
+"desconto": 64,
+"em": "2026-12-30T13:40:33"
+},
+{
 "titulo": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
 "link": "https://s.shopee.com.br/A00T6DFaGl",
 "categoria": "Cosméticos",
@@ -462,15 +470,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_916503-MLB106850902022_022026-O-kit-blocos-magneticos-pecas-de-montar-construcao-brinquedo.webp",
 "desconto": 35,
 "em": "2026-12-29T14:04:23"
-},
-{
-"titulo": "Boneca Bebê Reborn Gatinha Realista 48cm Silicone Conjunto de Roupa Chupeta Mamadeira e Pelúcia - Original P",
-"link": "https://magazineluiza.onelink.me/589508454/gnv23o4s",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/boneca-bebe-reborn-gatinha-realista-48cm-silicone-conjunto-de-roupa-chupeta-mamadeira-e-pelucia-original-p/villageecommerce/ig-520/c946c79632c082309a326076cb314ea9.jpeg",
-"desconto": 56,
-"em": "2026-12-29T13:22",
-"nova": true
 },
 {
 "titulo": "Multivitamínico Mulher Az Com Coenzima Q10 60 Cápsulas Ecomedi",
@@ -2966,14 +2965,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_694168-MLA116429949040_092026-O.webp",
 "desconto": 62,
 "em": "2026-12-18T16:07:19"
-},
-{
-"titulo": "Maletas Jogo Kit de Ferramentas 53 Peças Maleta Serviços Gerais Multiuso Com Maleta Healer",
-"link": "https://s.shopee.com.br/1qeS4Ju40G",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6wh9y6z5bu8c4",
-"desconto": 64,
-"em": "2026-12-18T15:23:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
