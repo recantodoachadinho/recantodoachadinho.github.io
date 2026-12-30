@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Corante azul desinfetante/ sabão/ detergente  500 ml ( pigmenta 400 litros)",
+"link": "https://s.shopee.com.br/9fNbCrphLH",
+"categoria": "Mercado",
+"imagem": "https://cf.shopee.com.br/file/60da8942bcc32a4ea3c122dac0ca8990",
+"desconto": 24,
+"em": "2026-12-30T18:57:21"
+},
+{
 "titulo": "Boneco Pelúcia Chase Patrulha Canina 1328 Sunny Brinquedos",
 "link": "https://meli.la/2LWhtNJ",
 "categoria": "Kids",
@@ -2957,14 +2965,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_868515-MLB117305938425_092026-O-barra-fixa-para-musculacao-exercicios-costas-de-porta-parede.webp",
 "desconto": 63,
 "em": "2026-12-19T08:31:46"
-},
-{
-"titulo": "Kit Lava-roupas Líquido + Amaciante 5 Litros Chá Branco",
-"link": "https://meli.la/11j4WJy",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_852463-MLB121932425803_112026-O.webp",
-"desconto": 30,
-"em": "2026-12-18T20:55:35"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
