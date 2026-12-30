@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 3 Necessaire Maquiagem Transparente WashBag A Prova De Água Kit 3 Bolsas",
+"link": "https://s.shopee.com.br/4VfWY5o7or",
+"categoria": "Acessórios de moda",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-821da-mh23m6gqzw9553",
+"desconto": 40,
+"em": "2026-12-30T11:57:19"
+},
+{
 "titulo": "Granola Integral Tradicional Jasmine 250g",
 "link": "https://meli.la/27y61mL",
 "categoria": "Mercado",
@@ -3065,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_646053-MLB122322271647_112026-O-2-cinto-masculino-social-casual-preto-marrom-couro-sintetico.webp",
 "desconto": 60,
 "em": "2026-12-18T14:13:17"
-},
-{
-"titulo": "Cadeira Gamer c/ Massagem e Caixa De Som Bluetooth Massageador De Lombar Usb Reclinável Ergonômica Grande Altura Ajustável Apoio Para Pés Até 150kg Pro Pluggei Select Pluggplay Zenith T4M4 Cor Preto",
-"link": "https://meli.la/2D2kvcS",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_882643-MLA119375202383_102026-O.webp",
-"desconto": 52,
-"em": "2026-12-18T13:32:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
