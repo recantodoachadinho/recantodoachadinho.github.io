@@ -8,6 +8,15 @@ window.OFERTAS = [
 "em": "2026-12-30T12:46:28"
 },
 {
+"titulo": "Energetico Monster Energy Fardo Com 6 Latas De 473ml Sabores Monster Energy Drink Juicy Mango Loco",
+"link": "https://meli.la/2C7zEDS",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_919453-MLA117383415394_102026-O.webp",
+"desconto": 16,
+"em": "2026-12-30T12:46",
+"nova": true
+},
+{
 "titulo": "Relogio Smartwatch Xiaomi Redmi Watch 5 Active Tela Preto",
 "link": "https://meli.la/1SCVeiY",
 "categoria": "Celular",
@@ -464,24 +473,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Ração Quatree Supreme para Cães Adultos de Porte Médio e Grande Sabor Frango e Batata Doce - 15kg",
-"link": "https://magazineluiza.onelink.me/589508454/1zicgf2y",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-quatree-supreme-para-caes-adultos-de-porte-medio-e-grande-sabor-frango-e-batata-doce-15kg/petz/10002320000135/8da7520eecceddf8d265b049d571ed8b.jpeg",
-"desconto": 20,
-"em": "2026-12-29T13:20",
-"nova": true
-},
-{
-"titulo": "Ração Dog Chow para Cães Adultos de Porte Médio e Grande Sabor Carne, Frango e Arroz - 15kg",
-"link": "https://magazineluiza.onelink.me/589508454/hhb6s589",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-dog-chow-para-caes-adultos-de-porte-medio-e-grande-sabor-carne-frango-e-arroz-15kg/petz/10002310000180/c9855810d976644f9df6b21c2b64ebe7.jpeg",
-"desconto": 15,
-"em": "2026-12-29T13:20",
-"nova": true
-},
-{
 "titulo": "Multivitamínico Mulher Az Com Coenzima Q10 60 Cápsulas Ecomedi",
 "link": "https://s.shopee.com.br/BWW1cZyg0",
 "categoria": "Fitness",
@@ -496,24 +487,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
 "desconto": 36,
 "em": "2026-12-29T12:51:18"
-},
-{
-"titulo": "Esmerilhadeira Lixadeira Angular Profissional 820W 11000 Rpm Fasterr Tools",
-"link": "https://magazineluiza.onelink.me/589508454/vkafclw0",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/esmerilhadeira-lixadeira-angular-profissional-820w-11000-rpm-fasterr-tools/ddmaquinas/03020/8475f65dabaa27db843018167c3526f9.jpeg",
-"desconto": 55,
-"em": "2026-12-29T12:48",
-"nova": true
-},
-{
-"titulo": "Travesseiro D33 Cervical Magnético Infravermelho Longo Perfilado Massageador Ergonômico - Shalom Life",
-"link": "https://magazineluiza.onelink.me/589508454/fjq2agms",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/travesseiro-d33-cervical-magnetico-infravermelho-longo-perfilado-massageador-ergonomico-shalom-life/pillowmanta/66/7233d3409ae5d91f12bf719ae40da022.jpeg",
-"desconto": 54,
-"em": "2026-12-29T12:47",
-"nova": true
 },
 {
 "titulo": "RELOGIO ORIENT MASCULINO ANALOGICO PRATEADO MBSS1155A D2SX",
