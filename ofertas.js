@@ -1,5 +1,22 @@
 window.OFERTAS = [
 {
+"titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
+"link": "https://meli.la/2BRLkUi",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
+"desconto": 25,
+"em": "2026-12-30T10:54:43"
+},
+{
+"titulo": "Drenos Silicone Anel Vedação Tubo Esgoto Mau Cheiro Cozinha Máquina Lavar Roupa Anti-odor Plugue Drenagem Piso Acessórios Banheiro",
+"link": "https://vt.tiktok.com/ZS9my93Lp4PDs-hMj7g/",
+"categoria": "Casa",
+"imagem": "https://recantodoachadinho.com.br/img/tiktok/ZS9my93Lp4PDs-hMj7g.jpg",
+"desconto": "",
+"em": "2026-12-30T10:30",
+"nova": true
+},
+{
 "titulo": "Luminária de Mesa Estudo Abajur Quarto Articulada Direcionável Escritório Home Office Porta Lápis Caneta Bivolt E27 - GQE",
 "link": "https://magazineluiza.onelink.me/589508454/r8l354nu",
 "categoria": "Casa",
@@ -826,15 +843,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_831284-MLA108176296704_032026-O.webp",
 "desconto": 64,
 "em": "2026-12-28T11:42:26"
-},
-{
-"titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
-"link": "https://meli.la/2BRLkUi",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
-"desconto": 25,
-"em": "2026-12-28T11:19",
-"nova": true
 },
 {
 "titulo": "INOVA Fones Bluetooth Grave Profundo 36h Bateria ENC 13mm Driver Conforto Perfeito",
@@ -3083,14 +3091,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4ftj4s3tt1le6",
 "desconto": 61,
 "em": "2026-12-18T12:48:34"
-},
-{
-"titulo": "Kettlebell Macio Antiderrapante Diversos Pesos para Treino Funcional, Fitness e Musculação",
-"link": "https://s.shopee.com.br/3LTEBukpWa",
-"categoria": "Fitness",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mqlcw6tdf9ql3e",
-"desconto": 62,
-"em": "2026-12-18T10:05:30"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
