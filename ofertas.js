@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Base Líquida MAC Studio Fix FPS15 30ml - Tons Claros",
+"link": "https://magazineluiza.onelink.me/589508454/ch217krs",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-mac-studio-fix-fps15-30ml-tons-claros/epocacosmeticos-integra/83911/bdbe1191d69b8c04a1d96fccc8e1fa54.jpeg",
+"desconto": 37,
+"em": "2026-12-30T17:38:43"
+},
+{
 "titulo": "Liquidificador Oster 1400 Full 1400W 3,2L",
 "link": "https://meli.la/1Y3NxBQ",
 "categoria": "Casa",
@@ -178,15 +186,6 @@ window.OFERTAS = [
 "categoria": "Cosméticos",
 "imagem": "https://a-static.mlcdn.com.br/470x352/shiseido-bb-for-sports-fps-50-light-base-liquida-30ml/kassioperfumaria/4654614/a1f065b798e05d2534356ae6e697faaf.jpeg",
 "desconto": 21,
-"em": "2026-12-30T14:47",
-"nova": true
-},
-{
-"titulo": "Base Líquida MAC Studio Fix FPS15 30ml - Tons Claros",
-"link": "https://magazineluiza.onelink.me/589508454/ch217krs",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/base-liquida-mac-studio-fix-fps15-30ml-tons-claros/epocacosmeticos-integra/83911/bdbe1191d69b8c04a1d96fccc8e1fa54.jpeg",
-"desconto": 37,
 "em": "2026-12-30T14:47",
 "nova": true
 },
@@ -2993,14 +2992,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_635962-MLB115896499289_082026-O-tabua-de-corte-para-cortar-dupla-face-aco-inox-304-livre-bpa.webp",
 "desconto": 71,
 "em": "2026-12-18T20:27:18"
-},
-{
-"titulo": "Tomara Que Caia Cropped Feminino Top Tube Casual Poliamida",
-"link": "https://meli.la/2LhjB64",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_992654-MLB121150828139_112026-O-tomara-que-caia-cropped-feminino-top-tube-casual-poliamida.webp",
-"desconto": 50,
-"em": "2026-12-18T20:21:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
