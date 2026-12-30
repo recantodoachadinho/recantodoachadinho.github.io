@@ -781,7 +781,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2wG7GgE",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_772762-MLA116020908288_092026-O.webp",
-"desconto": 40,
+"desconto": "",
 "em": "2026-12-28T18:18",
 "nova": true
 },
@@ -790,7 +790,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2fwZTzm",
 "categoria": "Informática",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_679252-MLA115896968127_082026-O.webp",
-"desconto": 23,
+"desconto": "",
 "em": "2026-12-28T18:18",
 "nova": true
 },
