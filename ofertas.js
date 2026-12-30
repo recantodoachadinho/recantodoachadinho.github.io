@@ -1,5 +1,41 @@
 window.OFERTAS = [
 {
+"titulo": "Granola Integral Tradicional Jasmine 250g",
+"link": "https://meli.la/27y61mL",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_663019-MLA99852947545_112025-O.webp",
+"desconto": 29,
+"em": "2026-12-29T20:45",
+"nova": true
+},
+{
+"titulo": "Comedouro Duplo Ajustável De Altura Para Cães Grande 2.5l - O Plano Pet",
+"link": "https://magazineluiza.onelink.me/589508454/hb18iifk",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-duplo-ajustavel-de-altura-para-caes-grande-2-5l-o-plano-pet/oplanopet/duplopretoog/9ec2a96f2625b88ff4c8b3fffd23f706.jpeg",
+"desconto": 39,
+"em": "2026-12-29T20:45",
+"nova": true
+},
+{
+"titulo": "Liquidificador Oster 1400 Full 1400W 3,2L",
+"link": "https://meli.la/1Y3NxBQ",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_702461-MLA100061718683_122025-O.webp",
+"desconto": 25,
+"em": "2026-12-29T20:44",
+"nova": true
+},
+{
+"titulo": "Sunga Speedo Natação Masculina Ajustável Praia Performance",
+"link": "https://meli.la/1fnysor",
+"categoria": "Moda praia",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_791598-MLB104550047273_012026-O-sunga-speedo-nataco-masculina-ajustavel-praia-performance.webp",
+"desconto": 36,
+"em": "2026-12-29T20:44",
+"nova": true
+},
+{
 "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
 "link": "https://s.shopee.com.br/5AvBTuGYX3",
 "categoria": "Casa",
