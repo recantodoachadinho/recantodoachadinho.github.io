@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Granola Integral Tradicional Jasmine 250g",
+"link": "https://meli.la/27y61mL",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_663019-MLA99852947545_112025-O.webp",
+"desconto": 29,
+"em": "2026-12-30T11:51:32"
+},
+{
 "titulo": "HUAWEI WiFi AX2S Roteador Sem Fio, HarmonyOS Mesh+, Wi-Fi 6 5 GHz, Controle Parental, Adaptação Automática WAN/LAN",
 "link": "https://meli.la/25bKL8p",
 "categoria": "Informática",
@@ -31,15 +39,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/luminaria-de-mesa-estudo-abajur-quarto-articulada-direcionavel-escritorio-home-office-porta-lapis-caneta-bivolt-e27-gqe/gqecomercio/15955332383/440499518bd4271a173186c2a22105a3.jpeg",
 "desconto": 16,
 "em": "2026-12-29T21:44",
-"nova": true
-},
-{
-"titulo": "Granola Integral Tradicional Jasmine 250g",
-"link": "https://meli.la/27y61mL",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_663019-MLA99852947545_112025-O.webp",
-"desconto": 29,
-"em": "2026-12-29T20:45",
 "nova": true
 },
 {
@@ -3074,14 +3073,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_882643-MLA119375202383_102026-O.webp",
 "desconto": 52,
 "em": "2026-12-18T13:32:21"
-},
-{
-"titulo": "Granola 1kg Tradicional Crocante Granonutre Saudável Para Café da Manhã Açaí Iogurte Fitness",
-"link": "https://s.shopee.com.br/907cgGEo3b",
-"categoria": "Mercado",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mndbvyia4nwkd5",
-"desconto": 36,
-"em": "2026-12-18T12:56:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
