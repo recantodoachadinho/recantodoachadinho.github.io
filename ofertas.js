@@ -1,5 +1,94 @@
 window.OFERTAS = [
 {
+"titulo": "Nexgard Cão 25 A 50kg Antipulgas E Carrapatos Com 1 Nex Gard",
+"link": "https://s.shopee.com.br/gSo9QtQcv",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve4-lfpz2b0emi11fc",
+"desconto": 45,
+"em": "2026-12-30T16:14:18"
+},
+{
+"titulo": "Cabo Micro USB Universal 1m Geonav Essential Espacial",
+"link": "https://magazineluiza.onelink.me/589508454/p6eniick",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/cabo-micro-usb-universal-1m-geonav-essential-espacial/magazineluiza/218465500/24377e40c4830f60efadefc5dbcabac0.jpg",
+"desconto": 35,
+"em": "2026-12-30T15:50",
+"nova": true
+},
+{
+"titulo": "Macacão Feminino Pantacourt Plus Size Soltinho Moda Verão Saruel Feminina Moda Grande Macacão Feminino Lindo - M&N",
+"link": "https://magazineluiza.onelink.me/589508454/hk4hbldy",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/macacao-feminino-pantacourt-plus-size-soltinho-moda-verao-saruel-feminina-moda-grande-macacao-feminino-lindo-m-n/sgmodas1/macpantacmcvrdb/a66b03dcafe8cb44958004fc75ecefbc.jpeg",
+"desconto": 31,
+"em": "2026-12-30T15:49",
+"nova": true
+},
+{
+"titulo": "Tapete Higiênico Blue Premium 82x60 Cm - 30 Unidades - Mimo",
+"link": "https://magazineluiza.onelink.me/589508454/34znaxql",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/tapete-higienico-blue-premium-82x60-cm-30-unidades-mimo/lbpet/lb-02301/6e26f3e6054fff96cb6ea0915864f0be.jpeg",
+"desconto": 39,
+"em": "2026-12-30T15:48",
+"nova": true
+},
+{
+"titulo": "Ventilador Mondial Super Power 40cm 6 Pas 3 Velocidades 140W",
+"link": "https://magazineluiza.onelink.me/589508454/wwnydf4h",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/ventilador-mondial-super-power-40cm-6-pas-3-velocidades-140w/magazineluiza/231203900/ab6e90496a4d9f602916d4ce7283772a.jpg",
+"desconto": 11,
+"em": "2026-12-30T15:47",
+"nova": true
+},
+{
+"titulo": "Serra Tico-Tico Philco Force PTT01 450W 3000GPM",
+"link": "https://magazineluiza.onelink.me/589508454/42acw838",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/serra-tico-tico-philco-force-ptt01-450w-3000gpm/philcooficial/2179/e830cbce23aef1d548d07ac30bf8bea7.jpeg",
+"desconto": 18,
+"em": "2026-12-30T15:47",
+"nova": true
+},
+{
+"titulo": "Kit Escolar Mochila de rodinhas + lancheira + estojo duplo + garrafa Lilica Ripilica Original",
+"link": "https://magazineluiza.onelink.me/589508454/u1f4tdp1",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-escolar-mochila-de-rodinhas-lancheira-estojo-duplo-garrafa-lilica-ripilica-original/lojasrm/7e15ad5ed29b11f0942a42010a480d47/977603bd24bb4eb9fe19c5cc97643f4a.jpeg",
+"desconto": 27,
+"em": "2026-12-30T15:46",
+"nova": true
+},
+{
+"titulo": "Mochila Masculina Impermeável Faculdade Alça Reforçada Grande - Dazzore",
+"link": "https://magazineluiza.onelink.me/589508454/wghji2o4",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/mochila-masculina-impermeavel-faculdade-alca-reforcada-grande-dazzore/ifast/a800/8bb12dff24470a4af2d627e1cd85a69b.jpeg",
+"desconto": 34,
+"em": "2026-12-30T15:46",
+"nova": true
+},
+{
+"titulo": "Barra de Porta Ajustável Fixa Pegada Macia Foam Odin Fit",
+"link": "https://magazineluiza.onelink.me/589508454/v285lssq",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/barra-de-porta-ajustavel-fixa-pegada-macia-foam-odin-fit/odinfit2/bp003/b038df2f8b7272fe3603b5f403accaf2.jpeg",
+"desconto": 43,
+"em": "2026-12-30T15:45",
+"nova": true
+},
+{
+"titulo": "SSD Rise Mode Gamer Line, 120GB, 2.5\", SATA III, Leitura: 530 MB/s, Gravação: 520 MB/s, Preto - RM-SSD-120",
+"link": "https://magazineluiza.onelink.me/589508454/jnbmsypz",
+"categoria": "Informática",
+"imagem": "https://a-static.mlcdn.com.br/470x352/ssd-rise-mode-gamer-line-120gb-2-5-sata-iii-leitura-530-mb-s-gravacao-520-mb-s-preto-rm-ssd-120/kabum/105104/ebb75b1cc01f6ff04607ceebf1bf0ff8.jpeg",
+"desconto": 10,
+"em": "2026-12-30T15:44",
+"nova": true
+},
+{
 "titulo": "Promoção Camiseta Dry Fit Masculina Lisa - Casual Treino Academia Esportes Exercícios Corrida",
 "link": "https://s.shopee.com.br/AKd8Mbj9MC",
 "categoria": "Roupas masculinas",
@@ -2921,14 +3010,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_733237-MLB122315914043_112026-O-kit-brinco-argola-coracao-crav-zirconia-feminino-prata-925.webp",
 "desconto": 53,
 "em": "2026-12-18T19:41:15"
-},
-{
-"titulo": "Basike 1.64m Pop Up Portátil Tripé Suporte Celular 360 Bastão Selfie Flexivel Recolhe ao levantar o bastão Corpo em alumínio com Controle Bluetooth, alta estabilidade, suporte robusto Para Tiktok Vlog",
-"link": "https://meli.la/11ENBtu",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_813868-MLA118099813917_092026-O.webp",
-"desconto": 73,
-"em": "2026-12-18T19:17:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
