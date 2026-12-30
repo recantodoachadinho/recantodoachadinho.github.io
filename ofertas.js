@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 5 Brocas Jogo Com Escareador Madeira Limitador Escariado",
+"link": "https://meli.la/1w3dvvp",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_831767-MLB113054541070_072026-O-kit-5-brocas-jogo-com-escareador-madeira-limitador-escariado.webp",
+"desconto": 58,
+"em": "2026-12-30T19:23:16"
+},
+{
 "titulo": "Corante azul desinfetante/ sabão/ detergente  500 ml ( pigmenta 400 litros)",
 "link": "https://s.shopee.com.br/9fNbCrphLH",
 "categoria": "Mercado",
@@ -2959,14 +2967,6 @@ window.OFERTAS = [
 "em": "2026-12-19T09:42:16"
 },
 {
-"titulo": "Barra Fixa Para Musculação Exercicios Costas De Porta Parede",
-"link": "https://meli.la/2mch8Un",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_868515-MLB117305938425_092026-O-barra-fixa-para-musculacao-exercicios-costas-de-porta-parede.webp",
-"desconto": 63,
-"em": "2026-12-19T08:31:46"
-},
-{
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
 "link": "https://meli.la/1guHUUs",
 "categoria": "",
@@ -3070,15 +3070,6 @@ window.OFERTAS = [
 "link": "https://meli.la/31xn56V",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_743352-MLB121038238296_112026-O-calca-jeans-cargo-baggy-masculina-streetwear-mesclada-p-a-gg.webp",
-"desconto": "",
-"em": "",
-"nova": true
-},
-{
-"titulo": "Kit 5 Brocas Jogo Com Escareador Madeira Limitador Escariado",
-"link": "https://meli.la/1w3dvvp",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_831767-MLB113054541070_072026-O-kit-5-brocas-jogo-com-escareador-madeira-limitador-escariado.webp",
 "desconto": "",
 "em": "",
 "nova": true
