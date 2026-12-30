@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Whey Isoprotein Gold - Whey Protein Isolado e Concentrado 900g - Red Series",
+"link": "https://s.shopee.com.br/8VBf2vLpqy",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/229d0ab8da6cd0a589a67f331aa78849",
+"desconto": 50,
+"em": "2026-12-30T14:08:34"
+},
+{
 "titulo": "Electro Nest Lanterna Recarregável USB Portátil LED Luz Forte Com Resistente A Água Super Brilhante HW04",
 "link": "https://s.shopee.com.br/3qPo7sq0bx",
 "categoria": "Ferramentas",
@@ -2957,14 +2965,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi9vnt1u6y2r8d",
 "desconto": 48,
 "em": "2026-12-18T17:04:16"
-},
-{
-"titulo": "Fonte Bebedouro De Água 2.5l Filtro Cães E Gatos Premium Pet Cor Branco",
-"link": "https://meli.la/1D3MXx9",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_694168-MLA116429949040_092026-O.webp",
-"desconto": 62,
-"em": "2026-12-18T16:07:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
