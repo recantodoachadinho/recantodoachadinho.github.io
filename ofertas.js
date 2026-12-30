@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Liquidificador Oster 1400 Full 1400W 3,2L",
+"link": "https://meli.la/1Y3NxBQ",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_702461-MLA100061718683_122025-O.webp",
+"desconto": 25,
+"em": "2026-12-30T17:10:19"
+},
+{
 "titulo": "Bicicleta Ergométrica Spinning Profissional Fitness Academia Sport 120 Kgs Preto Premium Bike academia para Cardio e Musculação com base + brinde SQUEEZEBAR",
 "link": "https://meli.la/1dp2Mbe",
 "categoria": "Fitness",
@@ -350,15 +358,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/comedouro-duplo-ajustavel-de-altura-para-caes-grande-2-5l-o-plano-pet/oplanopet/duplopretoog/9ec2a96f2625b88ff4c8b3fffd23f706.jpeg",
 "desconto": 39,
 "em": "2026-12-29T20:45",
-"nova": true
-},
-{
-"titulo": "Liquidificador Oster 1400 Full 1400W 3,2L",
-"link": "https://meli.la/1Y3NxBQ",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_702461-MLA100061718683_122025-O.webp",
-"desconto": 25,
-"em": "2026-12-29T20:44",
 "nova": true
 },
 {
@@ -3002,14 +3001,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_992654-MLB121150828139_112026-O-tomara-que-caia-cropped-feminino-top-tube-casual-poliamida.webp",
 "desconto": 50,
 "em": "2026-12-18T20:21:19"
-},
-{
-"titulo": "Kit 2 Potes Tigela 900ml Grandes Gato Cachorro Comedouro Pet",
-"link": "https://meli.la/2ejoaza",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_934728-MLB109677316720_042026-O-kit-2-potes-tigela-900ml-grandes-gato-cachorro-comedouro-pet.webp",
-"desconto": 30,
-"em": "2026-12-18T19:57:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
