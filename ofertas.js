@@ -1,5 +1,40 @@
 window.OFERTAS = [
 {
+"titulo": "Bicicleta Ergométrica Spinning Profissional Fitness Academia Sport 120 Kgs Preto Premium Bike academia para Cardio e Musculação com base + brinde SQUEEZEBAR",
+"link": "https://meli.la/1dp2Mbe",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_692054-MLA99720253775_112025-O.webp",
+"desconto": 52,
+"em": "2026-12-30T16:59:16"
+},
+{
+"titulo": "Pijama Infantil Menino Brilha No Escuro Kappes Azul",
+"link": "https://magazineluiza.onelink.me/589508454/39p5adph",
+"categoria": "Kids",
+"imagem": "https://a-static.mlcdn.com.br/470x352/pijama-infantil-menino-brilha-no-escuro-kappes-azul/rovitex/420373/3fd28cf87bd9803e3f3dc6421e6f4a77.jpeg",
+"desconto": 61,
+"em": "2026-12-30T16:46",
+"nova": true
+},
+{
+"titulo": "L'Oréal Paris Dermo Expertise BB Cream, Creme Milagroso 5 em 1, Cobertura Natural, Hidrata e Uniformiza a Pele, Oil Free, FPS 20 e Acabamento Matte, 30ml",
+"link": "https://meli.la/1JgaZRz",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_986027-MLA116432890539_082026-O.webp",
+"desconto": 21,
+"em": "2026-12-30T16:44",
+"nova": true
+},
+{
+"titulo": "Kit 4 Conjunto Pijama Suede Longo Algodão Inverno Feminino Conforto - Lelu Modas",
+"link": "https://magazineluiza.onelink.me/589508454/g55mj7wp",
+"categoria": "Roupas femininas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-4-conjunto-pijama-suede-longo-algodao-inverno-feminino-conforto-lelu-modas/modaslelu/lelu-kit4-psl-sortido-gg/cc9b11d2cbef65ebcb63cb98846e170b.jpeg",
+"desconto": 36,
+"em": "2026-12-30T16:44",
+"nova": true
+},
+{
 "titulo": "Drenos Silicone Anel Vedação Tubo Esgoto Mau Cheiro Cozinha Máquina Lavar Roupa Anti-odor Plugue Drenagem Piso Acessórios Banheiro",
 "link": "https://vt.tiktok.com/ZS9my93Lp4PDs-hMj7g/",
 "categoria": "Casa",
@@ -1254,15 +1289,6 @@ window.OFERTAS = [
 "em": "2026-12-26T19:20:16"
 },
 {
-"titulo": "Bicicleta Ergométrica Spinning Profissional Fitness Academia Sport 120 Kgs Preto Premium Bike academia para Cardio e Musculação com base + brinde SQUEEZEBAR",
-"link": "https://meli.la/1dp2Mbe",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_692054-MLA99720253775_112025-O.webp",
-"desconto": "",
-"em": "2026-12-26T19:06",
-"nova": true
-},
-{
 "titulo": "Cadeira Gamer Wells Preta Healer",
 "link": "https://meli.la/2GEk3yV",
 "categoria": "Informática",
@@ -1285,15 +1311,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g2-mpibeh1aerd984",
 "desconto": 24,
 "em": "2026-12-26T18:14:22"
-},
-{
-"titulo": "Estação De Musculação Com 80kg Aparelho Ginastic Cor da estrutura Cinza Cor do estofamento Preto",
-"link": "https://meli.la/1ohoUPj",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_862122-MLA109741238527_032026-O.webp",
-"desconto": "",
-"em": "2026-12-26T18:05",
-"nova": true
 },
 {
 "titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
@@ -2993,14 +3010,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_934728-MLB109677316720_042026-O-kit-2-potes-tigela-900ml-grandes-gato-cachorro-comedouro-pet.webp",
 "desconto": 30,
 "em": "2026-12-18T19:57:19"
-},
-{
-"titulo": "Lustre Grande Luminaria Teto Pendente De Madeira Decoração Luminária De Teto Para Sala De Jantar - 1gmp",
-"link": "https://s.shopee.com.br/7fc8SmRTFo",
-"categoria": "Casa",
-"imagem": "https://cf.shopee.com.br/file/46ae91c185fc70560dfe2972bc49dac2",
-"desconto": 37,
-"em": "2026-12-18T19:49:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
