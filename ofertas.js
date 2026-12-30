@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "HUAWEI WiFi AX2S Roteador Sem Fio, HarmonyOS Mesh+, Wi-Fi 6 5 GHz, Controle Parental, Adaptação Automática WAN/LAN",
+"link": "https://meli.la/25bKL8p",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_740344-MLA113061165432_072026-O.webp",
+"desconto": 66,
+"em": "2026-12-30T11:10:32"
+},
+{
 "titulo": "Antipulgas Defenza 45mg Cães De 2 A 4,5kg 1 Comprimido",
 "link": "https://meli.la/2BRLkUi",
 "categoria": "Petshop",
@@ -431,15 +439,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/racao-dog-chow-para-caes-adultos-de-porte-medio-e-grande-sabor-carne-frango-e-arroz-15kg/petz/10002310000180/c9855810d976644f9df6b21c2b64ebe7.jpeg",
 "desconto": 15,
 "em": "2026-12-29T13:20",
-"nova": true
-},
-{
-"titulo": "HUAWEI WiFi AX2S Roteador Sem Fio, HarmonyOS Mesh+, Wi-Fi 6 5 GHz, Controle Parental, Adaptação Automática WAN/LAN",
-"link": "https://meli.la/25bKL8p",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_740344-MLA113061165432_072026-O.webp",
-"desconto": 66,
-"em": "2026-12-29T13:18",
 "nova": true
 },
 {
@@ -3083,14 +3082,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mndbvyia4nwkd5",
 "desconto": 36,
 "em": "2026-12-18T12:56:15"
-},
-{
-"titulo": "Blocos de Montar Infantil Mini Brinquedos Brinquedo Educativo Animais de Brinquedo Anime Blocos de Montar",
-"link": "https://s.shopee.com.br/80F5UWOzMl",
-"categoria": "Kids",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4ftj4s3tt1le6",
-"desconto": 61,
-"em": "2026-12-18T12:48:34"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
