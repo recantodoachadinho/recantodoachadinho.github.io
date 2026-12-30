@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Luminária de Mesa Estudo Abajur Quarto Articulada Direcionável Escritório Home Office Porta Lápis Caneta Bivolt E27 - GQE",
+"link": "https://magazineluiza.onelink.me/589508454/r8l354nu",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/luminaria-de-mesa-estudo-abajur-quarto-articulada-direcionavel-escritorio-home-office-porta-lapis-caneta-bivolt-e27-gqe/gqecomercio/15955332383/440499518bd4271a173186c2a22105a3.jpeg",
+"desconto": 16,
+"em": "2026-12-29T21:44",
+"nova": true
+},
+{
 "titulo": "Granola Integral Tradicional Jasmine 250g",
 "link": "https://meli.la/27y61mL",
 "categoria": "Mercado",
@@ -629,15 +638,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_760745-MLA95700724020_102025-O.webp",
 "desconto": 46,
 "em": "2026-12-29T08:02:34"
-},
-{
-"titulo": "Escorredor De Pratos Suspenso Organizador Pia Cozinha 3KAM",
-"link": "https://magazineluiza.onelink.me/589508454/kjkpfg1m",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/escorredor-de-pratos-suspenso-organizador-pia-cozinha-3kam/3kamstore/k016/4d1bb0f9386ca70f984a5aa53c929829.jpeg",
-"desconto": 42,
-"em": "2026-12-28T21:18",
-"nova": true
 },
 {
 "titulo": "Elástico de Treino Mini Band / Elástico Tensão Extensor Exercício Treino Funcional Fisioterapia em Casa",
