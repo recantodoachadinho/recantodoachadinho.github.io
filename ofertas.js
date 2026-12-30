@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Corda De Pular Speed Rope Rolamento Cabo De Aço Profissional Rubber Fit Preto",
+"link": "https://meli.la/2psQdYw",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_726141-MLA110658004725_042026-O.webp",
+"desconto": 44,
+"em": "2026-12-30T17:45",
+"nova": true
+},
+{
 "titulo": "Base Líquida MAC Studio Fix FPS15 30ml - Tons Claros",
 "link": "https://magazineluiza.onelink.me/589508454/ch217krs",
 "categoria": "Cosméticos",
@@ -492,15 +501,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-O.webp",
 "desconto": 35,
 "em": "2026-12-29T17:58:28"
-},
-{
-"titulo": "Amaciante Downy Concentrado Brisa Suave 1,5L",
-"link": "https://magazineluiza.onelink.me/589508454/nldg25m0",
-"categoria": "Mercado",
-"imagem": "https://a-static.mlcdn.com.br/470x352/amaciante-downy-concentrado-brisa-suave-15l/magazineluiza/238090500/3d5efd527de36446c7f00389fdb44e76.jpg",
-"desconto": 29,
-"em": "2026-12-29T17:46",
-"nova": true
 },
 {
 "titulo": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
