@@ -857,7 +857,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1KQMxna",
 "categoria": "Ferramentas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_862222-MLA99483309136_112025-O.webp",
-"desconto": 23,
+"desconto": "",
 "em": "2026-12-28T10:19",
 "nova": true
 },
@@ -866,7 +866,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1J8X5s6",
 "categoria": "Roupas masculinas",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-O-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-28T10:19",
 "nova": true
 },
@@ -875,7 +875,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2w96QNE",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_763039-MLB115688299732_092026-O-kit-2-bone-basico-liso-aba-curva-ajustavel-unissex-baseball.webp",
-"desconto": 32,
+"desconto": "",
 "em": "2026-12-28T10:18",
 "nova": true
 },
@@ -924,7 +924,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1q6Er2j",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_864829-MLA116795050231_082026-O.webp",
-"desconto": 52,
+"desconto": "",
 "em": "2026-12-28T07:09",
 "nova": true
 },
