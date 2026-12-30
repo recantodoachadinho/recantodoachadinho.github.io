@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Perfume Rabanne 1 Million Eau de Toilette 30 ml masculino",
+"link": "https://meli.la/16z3wpT",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_829393-MLA94951882077_102025-O.webp",
+"desconto": 29,
+"em": "2026-12-30T12:29:15"
+},
+{
 "titulo": "Kit 3 Necessaire Maquiagem Transparente WashBag A Prova De Água Kit 3 Bolsas",
 "link": "https://s.shopee.com.br/4VfWY5o7or",
 "categoria": "Acessórios de moda",
@@ -573,15 +581,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Perfume Rabanne 1 Million Eau de Toilette 30 ml masculino",
-"link": "https://meli.la/16z3wpT",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_829393-MLA94951882077_102025-O.webp",
-"desconto": 29,
-"em": "2026-12-29T12:40",
-"nova": true
-},
-{
 "titulo": "Lixadeira Profissional Orbital Bosch Professional Gss 140 06012a80e1 220v Azul",
 "link": "https://meli.la/1Uk6aYG",
 "categoria": "Ferramentas",
@@ -830,7 +829,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2CXFSyo",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_600096-MLA108936306687_032026-O.webp",
-"desconto": 49,
+"desconto": "",
 "em": "2026-12-28T12:22",
 "nova": true
 },
@@ -3065,14 +3064,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_841928-MLA114246142355_072026-O.webp",
 "desconto": 20,
 "em": "2026-12-18T14:21:17"
-},
-{
-"titulo": "2 Cinto Masculino Social Casual Preto Marrom Couro Sintético",
-"link": "https://meli.la/1LsEnHR",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_646053-MLB122322271647_112026-O-2-cinto-masculino-social-casual-preto-marrom-couro-sintetico.webp",
-"desconto": 60,
-"em": "2026-12-18T14:13:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
