@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Boneco Pelúcia Chase Patrulha Canina 1328 Sunny Brinquedos",
+"link": "https://meli.la/2LWhtNJ",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
+"desconto": 31,
+"em": "2026-12-30T18:50:16"
+},
+{
 "titulo": "Corda De Pular Speed Rope Rolamento Cabo De Aço Profissional Rubber Fit Preto",
 "link": "https://meli.la/2psQdYw",
 "categoria": "Fitness",
@@ -443,29 +451,11 @@ window.OFERTAS = [
 "em": "2026-12-29T18:57:38"
 },
 {
-"titulo": "Carregador Portátil Magnético Baseus 5000mAh 20W PICGO Turbo",
-"link": "https://magazineluiza.onelink.me/589508454/beyb9nwy",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/carregador-portatil-magnetico-baseus-5000mah-20w-picgo-turbo/baseusbrasiloficial/p1007680c813-00/fd2381b5a469f24191385a06056ecd6d.jpeg",
-"desconto": 25,
-"em": "2026-12-29T18:46",
-"nova": true
-},
-{
 "titulo": "NIVEA Hidratante Labial Original Care 4,8g - Mais de 24 horas de hidratação profunda e lábios sempre macios a qualquer hora do dia",
 "link": "https://meli.la/1Cy1QfA",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_732978-MLA122053440106_122026-O.webp",
 "desconto": 44,
-"em": "2026-12-29T18:45",
-"nova": true
-},
-{
-"titulo": "Caixa De Transporte N3 Cão Cachorro Gato Média Grande Azul - MecPet",
-"link": "https://magazineluiza.onelink.me/589508454/4z52k12b",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/caixa-de-transporte-n3-cao-cachorro-gato-media-grande-azul-mecpet/fullon/16046017286/9c1aba3c5d21aa8d84e3d7076502323d.jpeg",
-"desconto": 10,
 "em": "2026-12-29T18:45",
 "nova": true
 },
@@ -1850,15 +1840,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Boneco Pelúcia Chase Patrulha Canina 1328 Sunny Brinquedos",
-"link": "https://meli.la/2LWhtNJ",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
-"desconto": "",
-"em": "2026-12-24T14:06",
-"nova": true
-},
-{
 "titulo": "Piscina de Bolinha Barbie 25 Bolinhas - Fun",
 "link": "https://magazineluiza.onelink.me/589508454/ppnn12oy",
 "categoria": "Kids",
@@ -2984,14 +2965,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_852463-MLB121932425803_112026-O.webp",
 "desconto": 30,
 "em": "2026-12-18T20:55:35"
-},
-{
-"titulo": "Tabua De Corte Para Cortar Dupla Face Aço Inox 304 Livre Bpa",
-"link": "https://meli.la/1ktJ2or",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_635962-MLB115896499289_082026-O-tabua-de-corte-para-cortar-dupla-face-aco-inox-304-livre-bpa.webp",
-"desconto": 71,
-"em": "2026-12-18T20:27:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
