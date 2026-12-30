@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
+"link": "https://meli.la/1Kb3URm",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
+"desconto": 33,
+"em": "2026-12-30T12:35:45"
+},
+{
 "titulo": "Perfume Rabanne 1 Million Eau de Toilette 30 ml masculino",
 "link": "https://meli.la/16z3wpT",
 "categoria": "Cosméticos",
@@ -1194,15 +1202,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_991488-MLA123127676377_122026-O.webp",
 "desconto": 44,
 "em": "2026-12-27T08:16:40"
-},
-{
-"titulo": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
-"link": "https://meli.la/1Kb3URm",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
-"desconto": "",
-"em": "2026-12-26T21:06",
-"nova": true
 },
 {
 "titulo": "Cortina Rolo Blackout De Medida 1,70x1,40blecaute 0% Luz",
@@ -3056,14 +3055,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_805880-MLA120369579275_102026-O.webp",
 "desconto": 49,
 "em": "2026-12-18T14:53:16"
-},
-{
-"titulo": "Adeforte Turbo + Biotina 3ml Suplemento Alimentar Capilar",
-"link": "https://meli.la/241Uw9r",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_841928-MLA114246142355_072026-O.webp",
-"desconto": 20,
-"em": "2026-12-18T14:21:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
