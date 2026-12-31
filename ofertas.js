@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Hub Usb 4 Portas Usb 3.0 5 Gbps Extensor Adaptador Usb 3.0 Computador Pc Notebook Chrome Technology",
+"link": "https://meli.la/2fwZTzm",
+"categoria": "Informática",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_679252-MLA115896968127_082026-O.webp",
+"desconto": 23,
+"em": "2026-12-31T17:35:04"
+},
+{
 "titulo": "Óleo Capilar Elseve Extraordinário 100ml - L'Oréal Paris",
 "link": "https://magazineluiza.onelink.me/589508454/t2iw1p56",
 "categoria": "Cosméticos",
@@ -829,15 +837,6 @@ window.OFERTAS = [
 "link": "https://meli.la/2wG7GgE",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_772762-MLA116020908288_092026-O.webp",
-"desconto": "",
-"em": "2026-12-28T18:18",
-"nova": true
-},
-{
-"titulo": "Hub Usb 4 Portas Usb 3.0 5 Gbps Extensor Adaptador Usb 3.0 Computador Pc Notebook Chrome Technology",
-"link": "https://meli.la/2fwZTzm",
-"categoria": "Informática",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_679252-MLA115896968127_082026-O.webp",
 "desconto": "",
 "em": "2026-12-28T18:18",
 "nova": true
@@ -2813,14 +2812,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_800207-MLA115045476394_082026-O.webp",
 "desconto": 53,
 "em": "2026-12-20T10:37:38"
-},
-{
-"titulo": "Corda De Pular Speed Rope Ajustável 2,8m Cabo De Aço Revestido PVC Com Rolamento, Pegador PP NBR Para Crossfit HIIT Boxe Academia Treino Fitness Exercício Em Casa",
-"link": "https://meli.la/2Lnn6s7",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_735803-MLA120766235836_112026-O.webp",
-"desconto": 66,
-"em": "2026-12-20T10:20:40"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
