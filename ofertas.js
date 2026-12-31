@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
+"link": "https://meli.la/2nPRdup",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-O.webp",
+"desconto": 41,
+"em": "2026-12-31T15:19:20"
+},
+{
 "titulo": "Rasqueadeira Pet Escova Tira Pelos Massageadora Cachorros E Gato Cães",
 "link": "https://s.shopee.com.br/4fyyH8v1Fm",
 "categoria": "Petshop",
@@ -123,15 +131,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-sache-salmao-85g-embalagem-com-20-unidades/efacil/701576/e1c084ca80d73fb2d75ae1f8e9f4186e.jpeg",
 "desconto": 29,
 "em": "2026-12-30T21:45",
-"nova": true
-},
-{
-"titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
-"link": "https://meli.la/2nPRdup",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-O.webp",
-"desconto": 41,
-"em": "2026-12-30T20:44",
 "nova": true
 },
 {
@@ -2894,14 +2893,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_916023-MLA114927658228_082026-O.webp",
 "desconto": 73,
 "em": "2026-12-19T17:38:19"
-},
-{
-"titulo": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
-"link": "https://s.shopee.com.br/1W1bjlqC7U",
-"categoria": "Ferramentas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mqlbtynbb75tee",
-"desconto": 60,
-"em": "2026-12-19T17:25:26"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
