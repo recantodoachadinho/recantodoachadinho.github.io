@@ -101,6 +101,15 @@ window.OFERTAS = [
 "nova": true
 },
 {
+"titulo": "Ração para Gato Whiskas Sachê Salmão 85g - Embalagem com 20 Unidades",
+"link": "https://magazineluiza.onelink.me/589508454/fr3tmatk",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-sache-salmao-85g-embalagem-com-20-unidades/efacil/701576/e1c084ca80d73fb2d75ae1f8e9f4186e.jpeg",
+"desconto": 29,
+"em": "2026-12-30T21:45",
+"nova": true
+},
+{
 "titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
 "link": "https://meli.la/2nPRdup",
 "categoria": "Casa",
@@ -346,66 +355,12 @@ window.OFERTAS = [
 "em": "2026-12-30T14:50:18"
 },
 {
-"titulo": "Kit Wella Professionals Fusion - Shampoo + Condicionador - Tamanho Profissional",
-"link": "https://magazineluiza.onelink.me/589508454/k4dzy8tp",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-wella-professionals-fusion-shampoo-condicionador-tamanho-profissional/epocacosmeticos-integra/36624/463fd927824f86571b5e558ad4ab5ca8.jpeg",
-"desconto": 28,
-"em": "2026-12-30T14:47",
-"nova": true
-},
-{
-"titulo": "Shiseido BB For Sports FPS 50 Light - Base Líquida 30ml",
-"link": "https://magazineluiza.onelink.me/589508454/ixu2i7md",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/shiseido-bb-for-sports-fps-50-light-base-liquida-30ml/kassioperfumaria/4654614/a1f065b798e05d2534356ae6e697faaf.jpeg",
-"desconto": 21,
-"em": "2026-12-30T14:47",
-"nova": true
-},
-{
-"titulo": "Brae Divine Condicionador Anti-frizz 1000 Ml - Braé",
-"link": "https://magazineluiza.onelink.me/589508454/okq3ih1n",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/brae-divine-condicionador-anti-frizz-1000-ml-brae/amobeleza/3204/e51b1fb01e14d97256af1e16e70820dd.jpeg",
-"desconto": 40,
-"em": "2026-12-30T14:47",
-"nova": true
-},
-{
 "titulo": "Sunga Masculina Com Forro Boxer Praia Piscina Natação Cordão",
 "link": "https://meli.la/2txzgWU",
 "categoria": "Moda praia",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_701783-MLB101252511001_122025-O-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo.webp",
 "desconto": 49,
 "em": "2026-12-30T14:46",
-"nova": true
-},
-{
-"titulo": "Lenço Canga Estampado Cangão Gigante Saida de Praia Poliéster Coloridas - prime",
-"link": "https://magazineluiza.onelink.me/589508454/v4wholsf",
-"categoria": "Moda praia",
-"imagem": "https://a-static.mlcdn.com.br/470x352/lenco-canga-estampado-cangao-gigante-saida-de-praia-poliester-coloridas-prime/magaprimer/10001934-67/7c6600b423cdcff0949f02739518e2dd.jpeg",
-"desconto": 28,
-"em": "2026-12-30T14:45",
-"nova": true
-},
-{
-"titulo": "Biquíni Feminino Plus Size de Aro Sem Bojo Com Calcinha BomBom e Fio Duplo Estampado Canelado - Penelópe Joy",
-"link": "https://magazineluiza.onelink.me/589508454/f8vgg1dn",
-"categoria": "Moda praia",
-"imagem": "https://a-static.mlcdn.com.br/470x352/biquini-feminino-plus-size-de-aro-sem-bojo-com-calcinha-bombom-e-fio-duplo-estampado-canelado-penelope-joy/lojamultmix/15835188453/1855477b2508fcdb639f0eb1c07489f9.jpeg",
-"desconto": 39,
-"em": "2026-12-30T14:45",
-"nova": true
-},
-{
-"titulo": "Ração para Gato Whiskas Adulto Sachê Atum 85g - Embalagem com 20 Unidades",
-"link": "https://magazineluiza.onelink.me/589508454/veuxq3gp",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-adulto-sache-atum-85g-embalagem-com-20-unidades/efacil/701577/16db5395fd3cf3107bf3b1cc2a878cc1.jpeg",
-"desconto": 43,
-"em": "2026-12-30T14:44",
 "nova": true
 },
 {
@@ -659,7 +614,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2Tqnx8J",
 "categoria": "Kids",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_612246-MLA123144266969_122026-O.webp",
-"desconto": 35,
+"desconto": "",
 "em": "2026-12-29T14:32",
 "nova": true
 },
@@ -668,7 +623,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1Ci5gBi",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_831636-MLA89390150240_082025-O.webp",
-"desconto": 20,
+"desconto": "",
 "em": "2026-12-29T14:31",
 "nova": true
 },
@@ -677,7 +632,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2GqtRWq",
 "categoria": "Moda praia",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_844812-MLB115400114678_082026-O-mai-macaquinho-hidroginastica-e-nataco-xtra-life-feminino.webp",
-"desconto": 11,
+"desconto": "",
 "em": "2026-12-29T14:23",
 "nova": true
 },
@@ -686,7 +641,7 @@ window.OFERTAS = [
 "link": "https://meli.la/12ccCRb",
 "categoria": "Moda praia",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_952976-MLB92393247249_092025-O-mai-hidroginastica-nataco-touca-brinde.webp",
-"desconto": 21,
+"desconto": "",
 "em": "2026-12-29T14:23",
 "nova": true
 },
@@ -695,7 +650,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2XGj9kR",
 "categoria": "Moda praia",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_819855-MLB117088031865_092026-O-saida-de-praia-feminina-tule-curta-canga-pareo-verao.webp",
-"desconto": 40,
+"desconto": "",
 "em": "2026-12-29T14:23",
 "nova": true
 },
