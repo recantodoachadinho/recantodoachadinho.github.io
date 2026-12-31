@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Corda De Pular Speed Rope Rolamento Cabo De Aço Profissional Rubber Fit Preto",
+"link": "https://meli.la/2psQdYw",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_726141-MLA110658004725_042026-O.webp",
+"desconto": 44,
+"em": "2026-12-31T13:37:20"
+},
+{
 "titulo": "Soprador Termico 1500w Gamma G1935/br1 Cor Azul",
 "link": "https://meli.la/1KQMxna",
 "categoria": "Ferramentas",
@@ -159,15 +167,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_873057-MLA100043981585_122025-O.webp",
 "desconto": 31,
 "em": "2026-12-30T18:50:16"
-},
-{
-"titulo": "Corda De Pular Speed Rope Rolamento Cabo De Aço Profissional Rubber Fit Preto",
-"link": "https://meli.la/2psQdYw",
-"categoria": "Fitness",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_726141-MLA110658004725_042026-O.webp",
-"desconto": 44,
-"em": "2026-12-30T17:45",
-"nova": true
 },
 {
 "titulo": "Base Líquida MAC Studio Fix FPS15 30ml - Tons Claros",
@@ -2984,14 +2983,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9zgwvc7w6ub7",
 "desconto": 58,
 "em": "2026-12-19T15:08:17"
-},
-{
-"titulo": "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive",
-"link": "https://s.shopee.com.br/7VIosiVRP3",
-"categoria": "Informática",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-82625-mlpgnmk191c515",
-"desconto": 72,
-"em": "2026-12-19T13:50:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
