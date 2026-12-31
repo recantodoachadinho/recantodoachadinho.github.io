@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Escolar Mochila de rodinhas + lancheira + estojo duplo + garrafa Lilica Ripilica Original",
+"link": "https://magazineluiza.onelink.me/589508454/u1f4tdp1",
+"categoria": "Acessórios de moda",
+"imagem": "https://a-static.mlcdn.com.br/470x352/kit-escolar-mochila-de-rodinhas-lancheira-estojo-duplo-garrafa-lilica-ripilica-original/lojasrm/7e15ad5ed29b11f0942a42010a480d47/977603bd24bb4eb9fe19c5cc97643f4a.jpeg",
+"desconto": 27,
+"em": "2026-12-31T13:44:48"
+},
+{
 "titulo": "Corda De Pular Speed Rope Rolamento Cabo De Aço Profissional Rubber Fit Preto",
 "link": "https://meli.la/2psQdYw",
 "categoria": "Fitness",
@@ -278,15 +286,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/serra-tico-tico-philco-force-ptt01-450w-3000gpm/philcooficial/2179/e830cbce23aef1d548d07ac30bf8bea7.jpeg",
 "desconto": 18,
 "em": "2026-12-30T15:47",
-"nova": true
-},
-{
-"titulo": "Kit Escolar Mochila de rodinhas + lancheira + estojo duplo + garrafa Lilica Ripilica Original",
-"link": "https://magazineluiza.onelink.me/589508454/u1f4tdp1",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-escolar-mochila-de-rodinhas-lancheira-estojo-duplo-garrafa-lilica-ripilica-original/lojasrm/7e15ad5ed29b11f0942a42010a480d47/977603bd24bb4eb9fe19c5cc97643f4a.jpeg",
-"desconto": 27,
-"em": "2026-12-30T15:46",
 "nova": true
 },
 {
@@ -2975,14 +2974,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8m2m4pcdng119",
 "desconto": 84,
 "em": "2026-12-19T15:22:16"
-},
-{
-"titulo": "Jogo De Talheres inox Faqueiro Porta Talher Com 25 Peças Preto Branco E Rosa Oliver Home",
-"link": "https://s.shopee.com.br/2Vu99xsBjy",
-"categoria": "Casa",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9zgwvc7w6ub7",
-"desconto": 58,
-"em": "2026-12-19T15:08:17"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
