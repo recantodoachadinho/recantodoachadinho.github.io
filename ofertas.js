@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Rasqueadeira Pet Escova Tira Pelos Massageadora Cachorros E Gato Cães",
+"link": "https://s.shopee.com.br/4fyyH8v1Fm",
+"categoria": "Petshop",
+"imagem": "https://cf.shopee.com.br/file/br-11134201-820ls-mqxe7qjet0xw5d",
+"desconto": 73,
+"em": "2026-12-31T15:08:29"
+},
+{
 "titulo": "Kit 10 Massinhas Modelar + Moldes Brinde Coloridas Infantil",
 "link": "https://meli.la/1Goy8U2",
 "categoria": "Kids",
@@ -2894,14 +2902,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mqlbtynbb75tee",
 "desconto": 60,
 "em": "2026-12-19T17:25:26"
-},
-{
-"titulo": "Blusinha Regata Feminina De Suplex Alcinha Decote Quadrado",
-"link": "https://meli.la/1591PrG",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_854736-MLB84468078676_052025-O-blusinha-regata-feminina-de-suplex-alcinha-decote-quadrado.webp",
-"desconto": 42,
-"em": "2026-12-19T16:45:22"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
