@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Soprador Termico 1500w Gamma G1935/br1 Cor Azul",
+"link": "https://meli.la/1KQMxna",
+"categoria": "Ferramentas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_862222-MLA99483309136_112025-O.webp",
+"desconto": 23,
+"em": "2026-12-31T13:31:23"
+},
+{
 "titulo": "NIVEA Hidratante Labial Original Care 4,8g - Mais de 24 horas de hidratação profunda e lábios sempre macios a qualquer hora do dia",
 "link": "https://meli.la/1Cy1QfA",
 "categoria": "Cosméticos",
@@ -1013,15 +1021,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
 "desconto": 34,
 "em": "2026-12-28T10:22:40"
-},
-{
-"titulo": "Soprador Termico 1500w Gamma G1935/br1 Cor Azul",
-"link": "https://meli.la/1KQMxna",
-"categoria": "Ferramentas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_862222-MLA99483309136_112025-O.webp",
-"desconto": "",
-"em": "2026-12-28T10:19",
-"nova": true
 },
 {
 "titulo": "Short Masculino Bermuda Praia 2 Bolsos Zíper Secagem Rápida",
@@ -2993,14 +2992,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82625-mlpgnmk191c515",
 "desconto": 72,
 "em": "2026-12-19T13:50:19"
-},
-{
-"titulo": "Capinha Para Samsung A54 A55 A56 A34 A16 A35 A14 A15 A07 A16 A07 A17 S24 FE S24 S23 Plus Resistente A Quedas Capinha",
-"link": "https://s.shopee.com.br/6q386DKCYQ",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-msw34nh2g16wec",
-"desconto": 57,
-"em": "2026-12-19T13:33:15"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
