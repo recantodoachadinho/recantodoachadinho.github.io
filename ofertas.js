@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Biscoito Salgado Club Social Original - Embalagem Econômica 288g",
+"link": "https://meli.la/2XxFP7C",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_705070-MLA114906803068_082026-O.webp",
+"desconto": 26,
+"em": "2026-12-31T14:06:16"
+},
+{
 "titulo": "Kit Jogo De Ferramentas Com Maleta 12 Peças Titanium",
 "link": "https://s.shopee.com.br/gSpLTdv26",
 "categoria": "Ferramentas",
@@ -82,15 +90,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/coqueteleira-shakeira-para-whey-protein-600ml-integral-medica/s2nature/coqueteleira02/e75342ddedab3b1e19701e95bf660852.jpeg",
 "desconto": 23,
 "em": "2026-12-30T21:45",
-"nova": true
-},
-{
-"titulo": "Biscoito Salgado Club Social Original - Embalagem Econômica 288g",
-"link": "https://meli.la/2XxFP7C",
-"categoria": "Mercado",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_705070-MLA114906803068_082026-O.webp",
-"desconto": 26,
-"em": "2026-12-30T21:44",
 "nova": true
 },
 {
@@ -2966,14 +2965,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_631327-MLB119249499460_112026-O-calca-jeans-masculina-reta-com-elastano-trabalho-azul-lycra.webp",
 "desconto": 61,
 "em": "2026-12-19T16:07:23"
-},
-{
-"titulo": "Conjunto Feminino Tricot PRIVERA Verão Regata e Shorts Trabalhado Roupa Feminina Conjunto Elegante Feminino",
-"link": "https://s.shopee.com.br/1CnxZhlcP",
-"categoria": "Roupas femininas",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mttov4gw543kdc",
-"desconto": 65,
-"em": "2026-12-19T15:39:21"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
