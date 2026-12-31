@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Jogo De Ferramentas Com Maleta 12 Peças Titanium",
+"link": "https://s.shopee.com.br/gSpLTdv26",
+"categoria": "Ferramentas",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ci7w0imf1u4e",
+"desconto": 75,
+"em": "2026-12-31T13:58:23"
+},
+{
 "titulo": "Kit Escolar Mochila de rodinhas + lancheira + estojo duplo + garrafa Lilica Ripilica Original",
 "link": "https://magazineluiza.onelink.me/589508454/u1f4tdp1",
 "categoria": "Acessórios de moda",
@@ -2966,14 +2974,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mttov4gw543kdc",
 "desconto": 65,
 "em": "2026-12-19T15:39:21"
-},
-{
-"titulo": "Kit c/ Relógio masculino em aço dourado + corrente de 6mm  + pingente e pulseira relogio masculino varias  cores relógio",
-"link": "https://s.shopee.com.br/9V3tGRmbLK",
-"categoria": "Acessórios de moda",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8m2m4pcdng119",
-"desconto": 84,
-"em": "2026-12-19T15:22:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
