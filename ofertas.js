@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Cordão Para Celular Ajustável Alça Cordinha C/ Suporte Gurumania",
+"link": "https://meli.la/2wG7GgE",
+"categoria": "Celular",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_772762-MLA116020908288_092026-O.webp",
+"desconto": 40,
+"em": "2026-12-31T20:37:38"
+},
+{
 "titulo": "Short Masculino Neon Bermuda Praia Mauricinho Jr Rf. 001",
 "link": "https://meli.la/2KSJMMJ",
 "categoria": "Roupas masculinas",
@@ -583,15 +591,6 @@ window.OFERTAS = [
 "em": "2026-12-29T17:58:28"
 },
 {
-"titulo": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
-"link": "https://meli.la/1QmrUXk",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
-"desconto": "",
-"em": "2026-12-29T17:45",
-"nova": true
-},
-{
 "titulo": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
 "link": "https://meli.la/1NDuTuR",
 "categoria": "Roupas femininas",
@@ -846,15 +845,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261a-mmbwyvoby39fa1",
 "desconto": 57,
 "em": "2026-12-28T18:29:15"
-},
-{
-"titulo": "Cordão Para Celular Ajustável Alça Cordinha C/ Suporte Gurumania",
-"link": "https://meli.la/2wG7GgE",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_772762-MLA116020908288_092026-O.webp",
-"desconto": "",
-"em": "2026-12-28T18:18",
-"nova": true
 },
 {
 "titulo": "Power Bank 20000mah Carga Rápida 22.5w Para iPhone E Samsung, Com Cabos Embutidos E Display Preto/branco",
@@ -2786,14 +2776,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_626500-MLA123272733337_122026-O.webp",
 "desconto": 65,
 "em": "2026-12-20T14:05:36"
-},
-{
-"titulo": "Carregador Veicular Turbo USB 3.0 USB-c USB 3.1A Carregamento Rapido 55w-Inclui cabo de carregamento",
-"link": "https://s.shopee.com.br/gSXnmgGvx",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mr62kjvxqzno23",
-"desconto": 27,
-"em": "2026-12-20T13:10:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
