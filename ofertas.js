@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Brinquedo Educativo Labirinto Magnético com Bolinhas Cores e Números Infantil Montessori",
+"link": "https://s.shopee.com.br/115cz6QQeW",
+"categoria": "Kids",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mt36n1iqobuu30",
+"desconto": 48,
+"em": "2026-12-31T17:50:25"
+},
+{
 "titulo": "Hub Usb 4 Portas Usb 3.0 5 Gbps Extensor Adaptador Usb 3.0 Computador Pc Notebook Chrome Technology",
 "link": "https://meli.la/2fwZTzm",
 "categoria": "Informática",
@@ -572,7 +580,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1QmrUXk",
 "categoria": "Celular",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
-"desconto": 16,
+"desconto": "",
 "em": "2026-12-29T17:45",
 "nova": true
 },
@@ -2804,14 +2812,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_758485-MLA120410906575_102026-O.webp",
 "desconto": 74,
 "em": "2026-12-20T11:01:23"
-},
-{
-"titulo": "Kit 5 Saco A Vácuo 40cmx60cm Com Bomba Organizador De Roupas Ideal Para Viagem Casa Mala Otimização De Espaço",
-"link": "https://meli.la/1TxWjF3",
-"categoria": "Casa",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_800207-MLA115045476394_082026-O.webp",
-"desconto": 53,
-"em": "2026-12-20T10:37:38"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
