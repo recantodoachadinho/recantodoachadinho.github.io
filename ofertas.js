@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit 10 Massinhas Modelar + Moldes Brinde Coloridas Infantil",
+"link": "https://meli.la/1Goy8U2",
+"categoria": "Kids",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_951658-MLB112570132813_062026-O-kit-10-massinhas-modelar-moldes-brinde-coloridas-infantil.webp",
+"desconto": 30,
+"em": "2026-12-31T15:00:25"
+},
+{
 "titulo": "Arranhador Para Gatos Poste Duplo Brinquedo Interativo Cor Vermelho",
 "link": "https://meli.la/2915ebN",
 "categoria": "Petshop",
@@ -1072,15 +1080,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_779603-MLA114031722530_072026-O.webp",
 "desconto": 11,
 "em": "2026-12-27T17:40:37"
-},
-{
-"titulo": "Kit 10 Massinhas Modelar + Moldes Brinde Coloridas Infantil",
-"link": "https://meli.la/1Goy8U2",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_951658-MLB112570132813_062026-O-kit-10-massinhas-modelar-moldes-brinde-coloridas-infantil.webp",
-"desconto": "",
-"em": "2026-12-27T17:09",
-"nova": true
 },
 {
 "titulo": "Óculos Sol Polarizado Masculino Pesca Esportivo Uv400 + Case",
@@ -2903,14 +2902,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_854736-MLB84468078676_052025-O-blusinha-regata-feminina-de-suplex-alcinha-decote-quadrado.webp",
 "desconto": 42,
 "em": "2026-12-19T16:45:22"
-},
-{
-"titulo": "Suporte impermeável para celular com alto-falante Bluetooth, suporte para celular, adequado para banheiros, cozinhas,",
-"link": "https://s.shopee.com.br/6AnRIyRXhu",
-"categoria": "Celular",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mtrswvre5kao4b",
-"desconto": 76,
-"em": "2026-12-19T16:19:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
