@@ -1,5 +1,23 @@
 window.OFERTAS = [
 {
+"titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
+"link": "https://meli.la/2nPRdup",
+"categoria": "Casa",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-O.webp",
+"desconto": 41,
+"em": "2026-12-30T20:44",
+"nova": true
+},
+{
+"titulo": "Café em Grãos Espresso Gourmet 1kg Coffshore 100% Arábica - Coffshore Linha Gourmet",
+"link": "https://magazineluiza.onelink.me/589508454/7guign09",
+"categoria": "Mercado",
+"imagem": "https://a-static.mlcdn.com.br/470x352/cafe-em-graos-espresso-gourmet-1kg-coffshore-100-arabica-coffshore-linha-gourmet/coffshore/2b7606422b7611f09fd042010a480843/bd9131d35ff8389acfa21979b1fc1066.jpeg",
+"desconto": 11,
+"em": "2026-12-30T20:44",
+"nova": true
+},
+{
 "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
 "link": "https://s.shopee.com.br/AKdBaUjZ13",
 "categoria": "Roupas femininas",
