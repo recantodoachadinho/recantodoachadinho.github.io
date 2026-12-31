@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Tapete Higiênico Blue Premium 82x60 Cm - 30 Unidades - Mimo",
+"link": "https://magazineluiza.onelink.me/589508454/34znaxql",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/tapete-higienico-blue-premium-82x60-cm-30-unidades-mimo/lbpet/lb-02301/6e26f3e6054fff96cb6ea0915864f0be.jpeg",
+"desconto": 39,
+"em": "2026-12-31T15:35:42"
+},
+{
 "titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
 "link": "https://meli.la/2nPRdup",
 "categoria": "Casa",
@@ -298,15 +306,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/macacao-feminino-pantacourt-plus-size-soltinho-moda-verao-saruel-feminina-moda-grande-macacao-feminino-lindo-m-n/sgmodas1/macpantacmcvrdb/a66b03dcafe8cb44958004fc75ecefbc.jpeg",
 "desconto": 31,
 "em": "2026-12-30T15:49",
-"nova": true
-},
-{
-"titulo": "Tapete Higiênico Blue Premium 82x60 Cm - 30 Unidades - Mimo",
-"link": "https://magazineluiza.onelink.me/589508454/34znaxql",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/tapete-higienico-blue-premium-82x60-cm-30-unidades-mimo/lbpet/lb-02301/6e26f3e6054fff96cb6ea0915864f0be.jpeg",
-"desconto": 39,
-"em": "2026-12-30T15:48",
 "nova": true
 },
 {
@@ -2885,14 +2884,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_800339-MLB118450670563_092026-O-camisa-polo-masculina-canelada-sem-botao-tricot-texturizada.webp",
 "desconto": 52,
 "em": "2026-12-19T18:44:16"
-},
-{
-"titulo": "Carrinho De Controle Remoto Infantil Acrobático Recarregável Led",
-"link": "https://meli.la/1ervvNg",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_916023-MLA114927658228_082026-O.webp",
-"desconto": 73,
-"em": "2026-12-19T17:38:19"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
