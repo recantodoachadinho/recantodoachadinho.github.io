@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Arranhador Para Gatos Poste Duplo Brinquedo Interativo Cor Vermelho",
+"link": "https://meli.la/2915ebN",
+"categoria": "Petshop",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_931361-MLA118635310282_102026-O.webp",
+"desconto": 12,
+"em": "2026-12-31T14:19:17"
+},
+{
 "titulo": "Biscoito Salgado Club Social Original - Embalagem Econômica 288g",
 "link": "https://meli.la/2XxFP7C",
 "categoria": "Mercado",
@@ -397,15 +405,6 @@ window.OFERTAS = [
 "categoria": "Petshop",
 "imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-adulto-sache-atum-85g-embalagem-com-20-unidades/efacil/701577/16db5395fd3cf3107bf3b1cc2a878cc1.jpeg",
 "desconto": 43,
-"em": "2026-12-30T14:44",
-"nova": true
-},
-{
-"titulo": "Arranhador Para Gatos Poste Duplo Brinquedo Interativo Cor Vermelho",
-"link": "https://meli.la/2915ebN",
-"categoria": "Petshop",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_931361-MLA118635310282_102026-O.webp",
-"desconto": 12,
 "em": "2026-12-30T14:44",
 "nova": true
 },
@@ -2957,14 +2956,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mtrswvre5kao4b",
 "desconto": 76,
 "em": "2026-12-19T16:19:18"
-},
-{
-"titulo": "Calça Jeans Masculina Reta Com Elastano Trabalho Azul Lycra",
-"link": "https://meli.la/22BC32b",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_631327-MLB119249499460_112026-O-calca-jeans-masculina-reta-com-elastano-trabalho-azul-lycra.webp",
-"desconto": 61,
-"em": "2026-12-19T16:07:23"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
