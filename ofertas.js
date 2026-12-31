@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Kit Gota de Colágeno Pele de Porcelana Kokeshi Hidratação e Firmeza",
+"link": "https://s.shopee.com.br/8poX6XsJzc",
+"categoria": "Fitness",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mq7yn0qc2vib9e",
+"desconto": 27,
+"em": "2026-12-31T15:41:17"
+},
+{
 "titulo": "Tapete Higiênico Blue Premium 82x60 Cm - 30 Unidades - Mimo",
 "link": "https://magazineluiza.onelink.me/589508454/34znaxql",
 "categoria": "Petshop",
@@ -2876,14 +2884,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_781870-MLA114056787892_072026-O.webp",
 "desconto": 62,
 "em": "2026-12-19T18:56:18"
-},
-{
-"titulo": "Camisa Polo Masculina Canelada Sem Botão Tricot Texturizada",
-"link": "https://meli.la/1K7aeGX",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_800339-MLB118450670563_092026-O-camisa-polo-masculina-canelada-sem-botao-tricot-texturizada.webp",
-"desconto": 52,
-"em": "2026-12-19T18:44:16"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
