@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Short Masculino Neon Bermuda Praia Mauricinho Jr Rf. 001",
+"link": "https://meli.la/2KSJMMJ",
+"categoria": "Roupas masculinas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_834426-MLB115002725630_082026-O-short-masculino-neon-bermuda-praia-mauricinho-jr-rf-001.webp",
+"desconto": 43,
+"em": "2026-12-31T18:26:39"
+},
+{
 "titulo": "Suporte Para Notebook Base Dobrável de Alumínio Ergonômico Ajustável Fino Portátil Com Estojo-Rich",
 "link": "https://s.shopee.com.br/BWX5Y3fRo",
 "categoria": "Informática",
@@ -527,15 +535,6 @@ window.OFERTAS = [
 "em": "2026-12-29T20:08:16"
 },
 {
-"titulo": "Short Masculino Neon Bermuda Praia Mauricinho Jr Rf. 001",
-"link": "https://meli.la/2KSJMMJ",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_834426-MLB115002725630_082026-O-short-masculino-neon-bermuda-praia-mauricinho-jr-rf-001.webp",
-"desconto": 43,
-"em": "2026-12-29T19:44",
-"nova": true
-},
-{
 "titulo": "Sachê Golden Gourmet p/ Gatos - Caixa c/ 20 un 70g– Alimento Úmido de Sabores Diversos - Validade Longa",
 "link": "https://s.shopee.com.br/gSm5a1OVp",
 "categoria": "Petshop",
@@ -986,15 +985,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_751291-MLA122685538874_122026-O.webp",
 "desconto": 34,
 "em": "2026-12-28T10:22:40"
-},
-{
-"titulo": "Short Masculino Bermuda Praia 2 Bolsos Zíper Secagem Rápida",
-"link": "https://meli.la/1J8X5s6",
-"categoria": "Roupas masculinas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-O-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-"desconto": "",
-"em": "2026-12-28T10:19",
-"nova": true
 },
 {
 "titulo": "Kit 2 Boné Básico Liso Aba Curva Ajustável Unissex Baseball",
@@ -2804,14 +2794,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mr62kjvxqzno23",
 "desconto": 27,
 "em": "2026-12-20T13:10:19"
-},
-{
-"titulo": "Memória Kingston RAM DDR4 8GB HYPERX 3200MHz HX432C16FB3/8",
-"link": "https://s.shopee.com.br/30qQeXhgxv",
-"categoria": "Informática",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3mizq1f8",
-"desconto": 20,
-"em": "2026-12-20T12:07:25"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
