@@ -1,5 +1,41 @@
 window.OFERTAS = [
 {
+"titulo": "Óleo Capilar Elseve Extraordinário 100ml - L'Oréal Paris",
+"link": "https://magazineluiza.onelink.me/589508454/t2iw1p56",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/oleo-capilar-elseve-extraordinario-100ml-l-oreal-paris/farmaciaindiana/59580/fa206c29873df6b3bc791b1cc51f50b9.jpg",
+"desconto": 22,
+"em": "2026-12-30T21:47",
+"nova": true
+},
+{
+"titulo": "Coleira Antipulgas Seresto Cães acima de 8 kg - 8 meses de proteção - Elanco",
+"link": "https://magazineluiza.onelink.me/589508454/t82bl3rj",
+"categoria": "Petshop",
+"imagem": "https://a-static.mlcdn.com.br/470x352/coleira-antipulgas-seresto-caes-acima-de-8-kg-8-meses-de-protecao-elanco/aquapetstore/39p/cb0c7c72af83a7bceeb7670b0d580bb1.jpeg",
+"desconto": 21,
+"em": "2026-12-30T21:46",
+"nova": true
+},
+{
+"titulo": "Tripé Profissional Para Câmera E Celular Tomate Mtg-3011 Universal 1,10m",
+"link": "https://magazineluiza.onelink.me/589508454/x7xp7ee7",
+"categoria": "Celular",
+"imagem": "https://a-static.mlcdn.com.br/470x352/tripe-profissional-para-camera-e-celular-tomate-mtg-3011-universal-110m/lojascharadas/13293895452/2b478fad9131cc649a92a538258eacb0.jpeg",
+"desconto": 31,
+"em": "2026-12-30T21:46",
+"nova": true
+},
+{
+"titulo": "Coqueteleira Shakeira Para Whey Protein 600ml - Integral Médica",
+"link": "https://magazineluiza.onelink.me/589508454/kkr9tsxc",
+"categoria": "Fitness",
+"imagem": "https://a-static.mlcdn.com.br/470x352/coqueteleira-shakeira-para-whey-protein-600ml-integral-medica/s2nature/coqueteleira02/e75342ddedab3b1e19701e95bf660852.jpeg",
+"desconto": 23,
+"em": "2026-12-30T21:45",
+"nova": true
+},
+{
 "titulo": "Biscoito Salgado Club Social Original - Embalagem Econômica 288g",
 "link": "https://meli.la/2XxFP7C",
 "categoria": "Mercado",
