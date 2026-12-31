@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Biscoito Salgado Club Social Original - Embalagem Econômica 288g",
+"link": "https://meli.la/2XxFP7C",
+"categoria": "Mercado",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_705070-MLA114906803068_082026-O.webp",
+"desconto": 26,
+"em": "2026-12-30T21:44",
+"nova": true
+},
+{
 "titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
 "link": "https://meli.la/2nPRdup",
 "categoria": "Casa",
@@ -431,15 +440,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_894534-MLA122256176840_122026-O.webp",
 "desconto": 25,
 "em": "2026-12-30T10:54:43"
-},
-{
-"titulo": "Luminária de Mesa Estudo Abajur Quarto Articulada Direcionável Escritório Home Office Porta Lápis Caneta Bivolt E27 - GQE",
-"link": "https://magazineluiza.onelink.me/589508454/r8l354nu",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/luminaria-de-mesa-estudo-abajur-quarto-articulada-direcionavel-escritorio-home-office-porta-lapis-caneta-bivolt-e27-gqe/gqecomercio/15955332383/440499518bd4271a173186c2a22105a3.jpeg",
-"desconto": 16,
-"em": "2026-12-29T21:44",
-"nova": true
 },
 {
 "titulo": "Sunga Speedo Natação Masculina Ajustável Praia Performance",
