@@ -1,5 +1,40 @@
 window.OFERTAS = [
 {
+"titulo": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
+"link": "https://meli.la/15MRHaz",
+"categoria": "Roupas femininas",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_981662-MLB120564782035_102026-O-calca-legging-trifil-lupo-feminina-fitness-academia-original.webp",
+"desconto": 33,
+"em": "2026-12-31T16:08:25"
+},
+{
+"titulo": "Trena a Laser Bosch GLM 25-23 25m com Bateria",
+"link": "https://magazineluiza.onelink.me/589508454/fnbk9gh6",
+"categoria": "Ferramentas",
+"imagem": "https://a-static.mlcdn.com.br/470x352/trena-a-laser-bosch-glm-25-23-25m-com-bateria/efacil/508304/bfb8d31ee24298840e889040ccc530ff.jpeg",
+"desconto": 35,
+"em": "2026-12-31T16:03",
+"nova": true
+},
+{
+"titulo": "Garrafa Térmica 500ML Roma Unitermi Garrafinha Pequena Ampola vidro Café Chá Suco Tereré Chimarrão",
+"link": "https://magazineluiza.onelink.me/589508454/am7fm8o7",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/garrafa-termica-500ml-roma-unitermi-garrafinha-pequena-ampola-vidro-cafe-cha-suco-terere-chimarrao/byamendoeira/15929687129/c1b6c838e476fbd78616fbf37e421191.jpeg",
+"desconto": 38,
+"em": "2026-12-31T16:02",
+"nova": true
+},
+{
+"titulo": "Esteira Elétrica Plana Residencial Preta Cor Preto Bluetooth Preto 127v",
+"link": "https://meli.la/2jVpynU",
+"categoria": "Fitness",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_828266-MLB123529224863_122026-O.webp",
+"desconto": 46,
+"em": "2026-12-31T16:01",
+"nova": true
+},
+{
 "titulo": "Kit Gota de Colágeno Pele de Porcelana Kokeshi Hidratação e Firmeza",
 "link": "https://s.shopee.com.br/8poX6XsJzc",
 "categoria": "Fitness",
@@ -299,60 +334,6 @@ window.OFERTAS = [
 "em": "2026-12-30T16:14:18"
 },
 {
-"titulo": "Cabo Micro USB Universal 1m Geonav Essential Espacial",
-"link": "https://magazineluiza.onelink.me/589508454/p6eniick",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/cabo-micro-usb-universal-1m-geonav-essential-espacial/magazineluiza/218465500/24377e40c4830f60efadefc5dbcabac0.jpg",
-"desconto": 35,
-"em": "2026-12-30T15:50",
-"nova": true
-},
-{
-"titulo": "Macacão Feminino Pantacourt Plus Size Soltinho Moda Verão Saruel Feminina Moda Grande Macacão Feminino Lindo - M&N",
-"link": "https://magazineluiza.onelink.me/589508454/hk4hbldy",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/macacao-feminino-pantacourt-plus-size-soltinho-moda-verao-saruel-feminina-moda-grande-macacao-feminino-lindo-m-n/sgmodas1/macpantacmcvrdb/a66b03dcafe8cb44958004fc75ecefbc.jpeg",
-"desconto": 31,
-"em": "2026-12-30T15:49",
-"nova": true
-},
-{
-"titulo": "Ventilador Mondial Super Power 40cm 6 Pas 3 Velocidades 140W",
-"link": "https://magazineluiza.onelink.me/589508454/wwnydf4h",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/ventilador-mondial-super-power-40cm-6-pas-3-velocidades-140w/magazineluiza/231203900/ab6e90496a4d9f602916d4ce7283772a.jpg",
-"desconto": 11,
-"em": "2026-12-30T15:47",
-"nova": true
-},
-{
-"titulo": "Serra Tico-Tico Philco Force PTT01 450W 3000GPM",
-"link": "https://magazineluiza.onelink.me/589508454/42acw838",
-"categoria": "Ferramentas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/serra-tico-tico-philco-force-ptt01-450w-3000gpm/philcooficial/2179/e830cbce23aef1d548d07ac30bf8bea7.jpeg",
-"desconto": 18,
-"em": "2026-12-30T15:47",
-"nova": true
-},
-{
-"titulo": "Mochila Masculina Impermeável Faculdade Alça Reforçada Grande - Dazzore",
-"link": "https://magazineluiza.onelink.me/589508454/wghji2o4",
-"categoria": "Acessórios de moda",
-"imagem": "https://a-static.mlcdn.com.br/470x352/mochila-masculina-impermeavel-faculdade-alca-reforcada-grande-dazzore/ifast/a800/8bb12dff24470a4af2d627e1cd85a69b.jpeg",
-"desconto": 34,
-"em": "2026-12-30T15:46",
-"nova": true
-},
-{
-"titulo": "SSD Rise Mode Gamer Line, 120GB, 2.5\", SATA III, Leitura: 530 MB/s, Gravação: 520 MB/s, Preto - RM-SSD-120",
-"link": "https://magazineluiza.onelink.me/589508454/jnbmsypz",
-"categoria": "Informática",
-"imagem": "https://a-static.mlcdn.com.br/470x352/ssd-rise-mode-gamer-line-120gb-2-5-sata-iii-leitura-530-mb-s-gravacao-520-mb-s-preto-rm-ssd-120/kabum/105104/ebb75b1cc01f6ff04607ceebf1bf0ff8.jpeg",
-"desconto": 10,
-"em": "2026-12-30T15:44",
-"nova": true
-},
-{
 "titulo": "Promoção Camiseta Dry Fit Masculina Lisa - Casual Treino Academia Esportes Exercícios Corrida",
 "link": "https://s.shopee.com.br/AKd8Mbj9MC",
 "categoria": "Roupas masculinas",
@@ -556,15 +537,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
 "desconto": 28,
 "em": "2026-12-29T18:57:38"
-},
-{
-"titulo": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
-"link": "https://meli.la/15MRHaz",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_981662-MLB120564782035_102026-O-calca-legging-trifil-lupo-feminina-fitness-academia-original.webp",
-"desconto": 33,
-"em": "2026-12-29T18:44",
-"nova": true
 },
 {
 "titulo": "Smartphone Motorola Moto g06 128GB 4GB RAM +8GB Ram Boost Azul Marinho 6,9\" Câm. 50MP + Selfie 8MP",
@@ -2876,14 +2848,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mlb9r1fpw4jqb8",
 "desconto": 22,
 "em": "2026-12-19T19:10:34"
-},
-{
-"titulo": "Carteira Masculina Slim Porta Cartões Rfid Antifurto Fininha Porta Cartão de Credito",
-"link": "https://meli.la/2EPzV9u",
-"categoria": "Acessórios de moda",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_781870-MLA114056787892_072026-O.webp",
-"desconto": 62,
-"em": "2026-12-19T18:56:18"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
