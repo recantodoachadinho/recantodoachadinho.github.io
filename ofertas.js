@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "FluxArco Shampoo Antiqueda Ginseng e Gengibre 300ml Fortalecedor dos Fios Controle Oleosidade Cuidado Capilar Diário",
+"link": "https://s.shopee.com.br/4LM7e6wi1V",
+"categoria": "Cosméticos",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mswk9y7r1ngma3",
+"desconto": 71,
+"em": "2026-12-31T16:32:45"
+},
+{
 "titulo": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
 "link": "https://meli.la/15MRHaz",
 "categoria": "Roupas femininas",
@@ -2840,14 +2848,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_936436-MLB109367944904_042026-O-macacao-feminino-longo-acinturado-regata-bolsos-moda-social.webp",
 "desconto": 63,
 "em": "2026-12-19T20:38:24"
-},
-{
-"titulo": "Torre Arranhador para Gatos 1.80m com Carpete e Prateleiras - Arranhador de Carpete e Prateleiras Espaçosas",
-"link": "https://s.shopee.com.br/3B9pirRa2y",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mlb9r1fpw4jqb8",
-"desconto": 22,
-"em": "2026-12-19T19:10:34"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
