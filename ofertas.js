@@ -717,7 +717,7 @@ window.OFERTAS = [
 "link": "https://meli.la/27xEPh8",
 "categoria": "Acessórios de moda",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_711062-MLA120699274504_112026-O.webp",
-"desconto": 15,
+"desconto": "",
 "em": "2026-12-29T12:45",
 "nova": true
 },
@@ -726,7 +726,7 @@ window.OFERTAS = [
 "link": "https://meli.la/1csZFfY",
 "categoria": "Fitness",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
-"desconto": 47,
+"desconto": "",
 "em": "2026-12-29T12:44",
 "nova": true
 },
@@ -743,7 +743,7 @@ window.OFERTAS = [
 "link": "https://meli.la/2AUj4QK",
 "categoria": "Petshop",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_808081-MLA99823828421_112025-O.webp",
-"desconto": 44,
+"desconto": "",
 "em": "2026-12-29T12:39",
 "nova": true
 },
