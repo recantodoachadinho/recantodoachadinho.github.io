@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Óleo Capilar Elseve Extraordinário 100ml - L'Oréal Paris",
+"link": "https://magazineluiza.onelink.me/589508454/t2iw1p56",
+"categoria": "Cosméticos",
+"imagem": "https://a-static.mlcdn.com.br/470x352/oleo-capilar-elseve-extraordinario-100ml-l-oreal-paris/farmaciaindiana/59580/fa206c29873df6b3bc791b1cc51f50b9.jpg",
+"desconto": 22,
+"em": "2026-12-31T17:16:39"
+},
+{
 "titulo": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
 "link": "https://s.shopee.com.br/6AnmKMqNnb",
 "categoria": "Casa",
@@ -153,15 +161,6 @@ window.OFERTAS = [
 "imagem": "https://a-static.mlcdn.com.br/470x352/air-fryer-com-cesto-de-vidro-4l-1500w-afv101-fritadeira-eletrica-com-tampa-kian/bumpermagazine/afv101-127v/cc8e1e1efd8f6e9aafa19e5fbdcd4fcf.jpeg",
 "desconto": 29,
 "em": "2026-12-30T22:44",
-"nova": true
-},
-{
-"titulo": "Óleo Capilar Elseve Extraordinário 100ml - L'Oréal Paris",
-"link": "https://magazineluiza.onelink.me/589508454/t2iw1p56",
-"categoria": "Cosméticos",
-"imagem": "https://a-static.mlcdn.com.br/470x352/oleo-capilar-elseve-extraordinario-100ml-l-oreal-paris/farmaciaindiana/59580/fa206c29873df6b3bc791b1cc51f50b9.jpg",
-"desconto": 22,
-"em": "2026-12-30T21:47",
 "nova": true
 },
 {
@@ -2822,14 +2821,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_735803-MLA120766235836_112026-O.webp",
 "desconto": 66,
 "em": "2026-12-20T10:20:40"
-},
-{
-"titulo": "Toddler Arreios De Mochila Coleira Guia Mochila + Pulseira 2 Em1 C/cordão",
-"link": "https://s.shopee.com.br/AUwRgXDxD5",
-"categoria": "Petshop",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mri8e4n0g74409",
-"desconto": 64,
-"em": "2026-12-20T10:05:36"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
