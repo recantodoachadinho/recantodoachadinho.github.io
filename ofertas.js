@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "NIVEA Hidratante Labial Original Care 4,8g - Mais de 24 horas de hidratação profunda e lábios sempre macios a qualquer hora do dia",
+"link": "https://meli.la/1Cy1QfA",
+"categoria": "Cosméticos",
+"imagem": "https://http2.mlstatic.com/D_NQ_NP_732978-MLA122053440106_122026-O.webp",
+"desconto": 44,
+"em": "2026-12-31T13:23:18"
+},
+{
 "titulo": "Air Fryer com Cesto de Vidro 4L 1500W AFV101 Fritadeira Elétrica com Tampa Kian",
 "link": "https://magazineluiza.onelink.me/589508454/v945bhnv",
 "categoria": "Casa",
@@ -559,15 +567,6 @@ window.OFERTAS = [
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_846450-MLB116537557981_082026-O-pijama-masculino-hering-curto-vero-promoco-dia-dos-pais.webp",
 "desconto": 28,
 "em": "2026-12-29T18:57:38"
-},
-{
-"titulo": "NIVEA Hidratante Labial Original Care 4,8g - Mais de 24 horas de hidratação profunda e lábios sempre macios a qualquer hora do dia",
-"link": "https://meli.la/1Cy1QfA",
-"categoria": "Cosméticos",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_732978-MLA122053440106_122026-O.webp",
-"desconto": 44,
-"em": "2026-12-29T18:45",
-"nova": true
 },
 {
 "titulo": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
@@ -3002,14 +3001,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-msw34nh2g16wec",
 "desconto": 57,
 "em": "2026-12-19T13:33:15"
-},
-{
-"titulo": "Jogo De Tabuleiro Galápagos Setup Recomendado 8+ Anos 2 A 4 Jogadores",
-"link": "https://meli.la/1ELREy9",
-"categoria": "Kids",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_968587-MLA99023167394_112025-O.webp",
-"desconto": 63,
-"em": "2026-12-19T13:22:39"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
