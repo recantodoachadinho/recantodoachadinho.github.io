@@ -1,5 +1,14 @@
 window.OFERTAS = [
 {
+"titulo": "Air Fryer com Cesto de Vidro 4L 1500W AFV101 Fritadeira Elétrica com Tampa Kian",
+"link": "https://magazineluiza.onelink.me/589508454/v945bhnv",
+"categoria": "Casa",
+"imagem": "https://a-static.mlcdn.com.br/470x352/air-fryer-com-cesto-de-vidro-4l-1500w-afv101-fritadeira-eletrica-com-tampa-kian/bumpermagazine/afv101-127v/cc8e1e1efd8f6e9aafa19e5fbdcd4fcf.jpeg",
+"desconto": 29,
+"em": "2026-12-30T22:44",
+"nova": true
+},
+{
 "titulo": "Óleo Capilar Elseve Extraordinário 100ml - L'Oréal Paris",
 "link": "https://magazineluiza.onelink.me/589508454/t2iw1p56",
 "categoria": "Cosméticos",
