@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Suporte Para Notebook Base Dobrável de Alumínio Ergonômico Ajustável Fino Portátil Com Estojo-Rich",
+"link": "https://s.shopee.com.br/BWX5Y3fRo",
+"categoria": "Informática",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgo8hndm5ukn6e",
+"desconto": 38,
+"em": "2026-12-31T18:00:22"
+},
+{
 "titulo": "Brinquedo Educativo Labirinto Magnético com Bolinhas Cores e Números Infantil Montessori",
 "link": "https://s.shopee.com.br/115cz6QQeW",
 "categoria": "Kids",
@@ -2804,14 +2812,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3mizq1f8",
 "desconto": 20,
 "em": "2026-12-20T12:07:25"
-},
-{
-"titulo": "Tripé Para Celular Rmira Bastão De Selfie Bluetooth Com 1,7m e Controle Remoto",
-"link": "https://meli.la/2b4c5GK",
-"categoria": "Celular",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_758485-MLA120410906575_102026-O.webp",
-"desconto": 74,
-"em": "2026-12-20T11:01:23"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
