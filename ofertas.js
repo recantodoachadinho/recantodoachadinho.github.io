@@ -1,5 +1,13 @@
 window.OFERTAS = [
 {
+"titulo": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+"link": "https://s.shopee.com.br/6AnmKMqNnb",
+"categoria": "Casa",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+"desconto": 53,
+"em": "2026-12-31T17:09:36"
+},
+{
 "titulo": "FluxArco Shampoo Antiqueda Ginseng e Gengibre 300ml Fortalecedor dos Fios Controle Oleosidade Cuidado Capilar Diário",
 "link": "https://s.shopee.com.br/4LM7e6wi1V",
 "categoria": "Cosméticos",
@@ -299,29 +307,11 @@ window.OFERTAS = [
 "em": "2026-12-30T16:59:16"
 },
 {
-"titulo": "Pijama Infantil Menino Brilha No Escuro Kappes Azul",
-"link": "https://magazineluiza.onelink.me/589508454/39p5adph",
-"categoria": "Kids",
-"imagem": "https://a-static.mlcdn.com.br/470x352/pijama-infantil-menino-brilha-no-escuro-kappes-azul/rovitex/420373/3fd28cf87bd9803e3f3dc6421e6f4a77.jpeg",
-"desconto": 61,
-"em": "2026-12-30T16:46",
-"nova": true
-},
-{
 "titulo": "L'Oréal Paris Dermo Expertise BB Cream, Creme Milagroso 5 em 1, Cobertura Natural, Hidrata e Uniformiza a Pele, Oil Free, FPS 20 e Acabamento Matte, 30ml",
 "link": "https://meli.la/1JgaZRz",
 "categoria": "Cosméticos",
 "imagem": "https://http2.mlstatic.com/D_NQ_NP_986027-MLA116432890539_082026-O.webp",
 "desconto": 21,
-"em": "2026-12-30T16:44",
-"nova": true
-},
-{
-"titulo": "Kit 4 Conjunto Pijama Suede Longo Algodão Inverno Feminino Conforto - Lelu Modas",
-"link": "https://magazineluiza.onelink.me/589508454/g55mj7wp",
-"categoria": "Roupas femininas",
-"imagem": "https://a-static.mlcdn.com.br/470x352/kit-4-conjunto-pijama-suede-longo-algodao-inverno-feminino-conforto-lelu-modas/modaslelu/lelu-kit4-psl-sortido-gg/cc9b11d2cbef65ebcb63cb98846e170b.jpeg",
-"desconto": 36,
 "em": "2026-12-30T16:44",
 "nova": true
 },
@@ -2840,14 +2830,6 @@ window.OFERTAS = [
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mri8e4n0g74409",
 "desconto": 64,
 "em": "2026-12-20T10:05:36"
-},
-{
-"titulo": "Macacão Feminino Longo Acinturado Regata Bolsos Moda Social",
-"link": "https://meli.la/2myPicN",
-"categoria": "Roupas femininas",
-"imagem": "https://http2.mlstatic.com/D_NQ_NP_936436-MLB109367944904_042026-O-macacao-feminino-longo-acinturado-regata-bolsos-moda-social.webp",
-"desconto": 63,
-"em": "2026-12-19T20:38:24"
 },
 {
 "titulo": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
