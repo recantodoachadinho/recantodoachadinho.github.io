@@ -222,24 +222,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Coqueteleira Shakeira Para Whey Protein 600ml - Integral Médica",
-"link": "https://magazineluiza.onelink.me/589508454/kkr9tsxc",
-"categoria": "Fitness",
-"imagem": "https://a-static.mlcdn.com.br/470x352/coqueteleira-shakeira-para-whey-protein-600ml-integral-medica/s2nature/coqueteleira02/e75342ddedab3b1e19701e95bf660852.jpeg",
-"desconto": 23,
-"em": "2026-12-30T21:45",
-"nova": true
-},
-{
-"titulo": "Ração para Gato Whiskas Sachê Salmão 85g - Embalagem com 20 Unidades",
-"link": "https://magazineluiza.onelink.me/589508454/fr3tmatk",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/racao-para-gato-whiskas-sache-salmao-85g-embalagem-com-20-unidades/efacil/701576/e1c084ca80d73fb2d75ae1f8e9f4186e.jpeg",
-"desconto": 29,
-"em": "2026-12-30T21:45",
-"nova": true
-},
-{
 "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
 "link": "https://s.shopee.com.br/AKdBaUjZ13",
 "categoria": "Roupas femininas",
