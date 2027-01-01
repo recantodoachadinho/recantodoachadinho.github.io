@@ -195,15 +195,6 @@ window.OFERTAS = [
 "em": "2026-12-31T13:23:18"
 },
 {
-"titulo": "Air Fryer com Cesto de Vidro 4L 1500W AFV101 Fritadeira Elétrica com Tampa Kian",
-"link": "https://magazineluiza.onelink.me/589508454/v945bhnv",
-"categoria": "Casa",
-"imagem": "https://a-static.mlcdn.com.br/470x352/air-fryer-com-cesto-de-vidro-4l-1500w-afv101-fritadeira-eletrica-com-tampa-kian/bumpermagazine/afv101-127v/cc8e1e1efd8f6e9aafa19e5fbdcd4fcf.jpeg",
-"desconto": 29,
-"em": "2026-12-30T22:44",
-"nova": true
-},
-{
 "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
 "link": "https://s.shopee.com.br/AKdBaUjZ13",
 "categoria": "Roupas femininas",
