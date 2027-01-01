@@ -204,24 +204,6 @@ window.OFERTAS = [
 "nova": true
 },
 {
-"titulo": "Coleira Antipulgas Seresto Cães acima de 8 kg - 8 meses de proteção - Elanco",
-"link": "https://magazineluiza.onelink.me/589508454/t82bl3rj",
-"categoria": "Petshop",
-"imagem": "https://a-static.mlcdn.com.br/470x352/coleira-antipulgas-seresto-caes-acima-de-8-kg-8-meses-de-protecao-elanco/aquapetstore/39p/cb0c7c72af83a7bceeb7670b0d580bb1.jpeg",
-"desconto": 21,
-"em": "2026-12-30T21:46",
-"nova": true
-},
-{
-"titulo": "Tripé Profissional Para Câmera E Celular Tomate Mtg-3011 Universal 1,10m",
-"link": "https://magazineluiza.onelink.me/589508454/x7xp7ee7",
-"categoria": "Celular",
-"imagem": "https://a-static.mlcdn.com.br/470x352/tripe-profissional-para-camera-e-celular-tomate-mtg-3011-universal-110m/lojascharadas/13293895452/2b478fad9131cc649a92a538258eacb0.jpeg",
-"desconto": 31,
-"em": "2026-12-30T21:46",
-"nova": true
-},
-{
 "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
 "link": "https://s.shopee.com.br/AKdBaUjZ13",
 "categoria": "Roupas femininas",
